@@ -1,96 +1,133 @@
 {
-  "generatedAt": "2026-11-29T07:37:41.646Z",
+  "generatedAt": "2026-11-30T08:36:05.128Z",
   "windowHours": 24,
   "timezone": "Asia/Shanghai",
   "status": "fresh",
   "events": [
     {
       "rank": 1,
-      "titleZh": "以色列政坛对手举行关键谈判，试图打破组阁僵局",
-      "summaryZh": "以色列看守总理本雅明·内塔尼亚胡将与加迪·艾森科特会面，后者有一周时间组建政府。此前内塔尼亚胡提出轮换总理方案，艾森科特邀请其进行联合政府谈判。",
+      "titleZh": "西班牙大选为何如此重要",
+      "summaryZh": "数百万西班牙人参与投票，这场选举可能使极右翼重返权力。西班牙保守派人民党与极右翼Vox赢得联合多数，结束佩德罗·桑切斯的左翼领导。",
       "category": "政治",
       "regions": [
-        "以色列",
-        "中东"
+        "西班牙",
+        "欧洲"
       ],
       "heat": {
-        "score": 93,
-        "sourceCount": 2,
-        "regionCount": 1,
-        "reasonZh": "共有2个来源、1个地区信号，且报道集中在过去24小时内。"
+        "score": 100,
+        "sourceCount": 3,
+        "regionCount": 2,
+        "reasonZh": "共有3个来源、2个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-11-29T07:19:21.000Z"
+          "publishedAt": "2026-11-29T08:41:47.000Z"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-11-29T23:19:13.000Z"
         },
         {
           "name": "DW",
-          "url": "https://www.dw.com/en/israel-netanyahu-eisenkot-to-meet-for-coalition-talks-after-rotating-premiership-offer/a-80088422?maca=en-rss-en-all-1573-rdf",
+          "url": "https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-rdf",
           "language": "en",
-          "publishedAt": "2026-11-28T20:39:00.000Z"
+          "publishedAt": "2026-11-29T23:16:00.000Z"
         }
       ]
     },
     {
       "rank": 2,
-      "titleZh": "黑客新闻提醒：不要用人工智能写评论，否则会被自动清除",
-      "summaryZh": "黑客新闻上的帖子称，使用人工智能撰写评论会被自动清除。该帖子获得18分、24条评论，由用户nathan_f77发布。",
+      "titleZh": "黄仁勋赴美国国会作证面临三大问题",
+      "summaryZh": "英伟达首席执行官黄仁勋将在美国国会两院闭门作证，接受议员质询。报道提到，他预计将面临关于其与疑似中国间谍Alice Huang的关系，以及公司向可能走私芯片到中国的中间商销售芯片的尖锐提问。",
       "category": "科技",
       "regions": [
-        "全球"
+        "美国"
       ],
       "heat": {
-        "score": 64,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+        "score": 99,
+        "sourceCount": 2,
+        "regionCount": 2,
+        "reasonZh": "共有2个来源、2个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50685061",
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-11-29T04:43:45.000Z"
+          "publishedAt": "2026-11-30T06:02:15.000Z"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+          "language": "en",
+          "publishedAt": "2026-11-29T21:43:48.000Z"
         }
       ]
     },
     {
       "rank": 3,
-      "titleZh": "施奈尔：近期服务中断有经济原因",
-      "summaryZh": "黑客新闻上的帖子引述施奈尔的观点，认为近期服务中断存在经济成因。该帖子获得19分、2条评论，由用户Skyfall106发布。",
+      "titleZh": "美国经济如何运作——交互式地图",
+      "summaryZh": "Hacker News上发布了一张交互式地图，展示美国经济如何运作。该帖子获得130分和53条评论。",
       "category": "财经",
       "regions": [
+        "美国"
+      ],
+      "heat": {
+        "score": 61,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内；Hacker News热度为130分、53条评论。"
+      },
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://economy.fogpier.com/",
+          "language": "en",
+          "publishedAt": "2026-11-29T20:16:21.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "titleZh": "橄榄球国家锦标赛首年：失败还是起飞？",
+      "summaryZh": "橄榄球国家锦标赛的首年以新赛制和一场精彩决赛为标志。报道回顾了该赛事在 debut 年的表现。",
+      "category": "体育",
+      "regions": [
+        "欧洲",
         "全球"
       ],
       "heat": {
-        "score": 64,
+        "score": 61,
         "sourceCount": 1,
         "regionCount": 1,
         "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "Hacker News",
-          "url": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8dvrq9q032o?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-11-29T05:35:06.000Z"
+          "publishedAt": "2026-11-30T07:52:13.000Z"
         }
       ]
     },
     {
-      "rank": 4,
-      "titleZh": "马斯克“斯塔明德”百万卫星计划获批，引发太空影响担忧",
-      "summaryZh": "美国当局已批准马斯克再向轨道部署100万颗“斯塔明德”卫星。该项目旨在在太空建立数据中心，报道指出其多重影响和风险仍难以完全评估。报道还称，这可能使人类无法像今天这样看到星空。",
+      "rank": 5,
+      "titleZh": "以色列批准加沙部署停火计划中的稳定部队",
+      "summaryZh": "以色列批准国际稳定部队（ISF）的“试点部署”，该部队由唐纳德·特朗普的加沙和平计划提出。该计划还规定以色列军队逐步撤出加沙地带，但以色列拒绝在哈马斯完全解除武装前撤军。",
       "category": "国际",
       "regions": [
-        "美国",
-        "全球"
+        "以色列",
+        "加沙",
+        "中东"
       ],
       "heat": {
-        "score": 58,
+        "score": 52,
         "sourceCount": 1,
         "regionCount": 1,
         "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
@@ -98,45 +135,115 @@
       "sources": [
         {
           "name": "France 24 Francais",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261129-million-satellites-starmind-elon-musk-lance-opa-stratosph%C3%A9rique-sur-espace",
+          "url": "https://www.france24.com/fr/moyen-orient/20261129-isra%C3%ABl-autorise-le-d%C3%A9ploiement-%C3%A0-gaza-de-la-force-de-stabilisation-pr%C3%A9vue-par-le-cessez-le-feu",
           "language": "fr",
-          "publishedAt": "2026-11-29T05:37:47.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "titleZh": "电动滑板车闯入波兰足球赛导致比赛中止",
-      "summaryZh": "一名闯入者骑电动滑板车进入波兰斯塔洛瓦沃拉一场第三级别足球赛场地，中断了比赛。",
-      "category": "体育",
-      "regions": [
-        "波兰"
-      ],
-      "heat": {
-        "score": 56,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/electric-scooter-interrupts-polish-football-match?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-11-29T01:32:06.000Z"
+          "publishedAt": "2026-11-29T21:42:24.000Z"
         }
       ]
     },
     {
       "rank": 6,
-      "titleZh": "拉丁美洲新闻业面临悄然压制",
-      "summaryZh": "记者不仅面临暴力，还承受日益增长的政治和经济压力，这些压力使他们噤声。文章认为，拉丁美洲新闻业正受到悄然压制。",
-      "category": "财经",
+      "titleZh": "自托管软件开发工厂",
+      "summaryZh": "Hacker News上讨论自托管软件开发工厂，帖子获得163分和70条评论。另有提问讨论自托管大语言模型设备使用哪些软件和硬件。",
+      "category": "科技",
       "regions": [
-        "拉丁美洲"
+        "全球"
       ],
       "heat": {
-        "score": 63,
+        "score": 81,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内；相关帖子热度为163分、70条评论和20分、6条评论。"
+      },
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+          "language": "en",
+          "publishedAt": "2026-11-29T23:36:19.000Z"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50695664",
+          "language": "en",
+          "publishedAt": "2026-11-30T04:12:57.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "titleZh": "百美元以下网络星期一优惠精选",
+      "summaryZh": "The Verge汇总了100美元以下的网络星期一优惠，包括降噪耳机、便携蓝牙音箱、口袋电子阅读器、照片打印机、游戏和乐高套装等。报道还列出Disney Plus、Hulu、HBO Max等流媒体订阅折扣。",
+      "category": "科技",
+      "regions": [
+        "美国"
+      ],
+      "heat": {
+        "score": 75,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
+          "language": "en",
+          "publishedAt": "2026-11-29T19:48:46.000Z"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
+          "language": "en",
+          "publishedAt": "2026-11-29T17:53:06.000Z"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
+          "language": "en",
+          "publishedAt": "2026-11-29T17:46:36.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "titleZh": "西班牙极右翼Vox领导人庆祝桑切斯败选",
+      "summaryZh": "极右翼Vox领导人圣地亚哥·阿巴斯卡尔在首相佩德罗·桑切斯承认败选后不久，庆祝其选举失败。相关报道还提到桑切斯承认在西班牙大选中失败。",
+      "category": "政治",
+      "regions": [
+        "西班牙"
+      ],
+      "heat": {
+        "score": 73,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内；同一来源另有桑切斯承认败选的报道。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-far-right-vox-leader-celebrates-sanchez-defeat?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-11-30T00:14:34.000Z"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pedro-sanchez-concedes-defeat-in-spanish-election?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-11-29T23:57:36.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "titleZh": "印尼总统普拉博沃称前警察总长曾想“杀害”他",
+      "summaryZh": "印度尼西亚总统普拉博沃声称，一名前警察总长曾想“杀害”他。上述指控提出之际，其政府正因经济处理和大规模野火问题受到批评。",
+      "category": "政治",
+      "regions": [
+        "印度尼西亚"
+      ],
+      "heat": {
+        "score": 64,
         "sourceCount": 1,
         "regionCount": 1,
         "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
@@ -144,16 +251,16 @@
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/opinions/2026/11/29/journalism-is-quietly-stifled-across-latin-america?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2026/11/30/indonesias-prabowo-claims-former-police-chief-wanted-to-kill-him?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-11-29T06:41:06.000Z"
+          "publishedAt": "2026-11-30T07:19:10.000Z"
         }
       ]
     },
     {
-      "rank": 7,
-      "titleZh": "西班牙举行投票，极右翼有望半世纪来首次进入政府",
-      "summaryZh": "西班牙社会主义首相寻求新任期，但民调显示保守党可能获胜，且需要极右翼政党支持才能执政。报道称，极右翼正争取半个世纪以来首次进入政府。",
+      "rank": 10,
+      "titleZh": "西班牙大选暴露围绕桑切斯遗产的深刻分歧",
+      "summaryZh": "半岛电视台记者Virginia Pietromarchi在马德里报道，西班牙民众对选举结果作出反应。报道称，这场选举暴露了围绕佩德罗·桑切斯政治遗产的深刻分歧。",
       "category": "政治",
       "regions": [
         "西班牙"
@@ -167,80 +274,9 @@
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spain-election-exposes-deep-divisions-over-sanchezs-legacy?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-11-29T04:50:30.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "titleZh": "美国贸易逆差过去12个月翻倍以上",
-      "summaryZh": "黑客新闻上的帖子称，美国贸易缺口在过去12个月增加了一倍以上。该帖子获得22分、5条评论，由用户mandeepj发布。",
-      "category": "财经",
-      "regions": [
-        "美国"
-      ],
-      "heat": {
-        "score": 63,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-economy-loser-trade-tariffs-peter-schiff-b3093030.html",
-          "language": "en",
-          "publishedAt": "2026-11-29T03:28:51.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "titleZh": "台湾执政党选举得票增长后，中国重申坚持“统一”",
-      "summaryZh": "台湾执政党在选举中取得进展后，中国坚持“统一”立场。台北回应称，敦促北京对选举结果采取务实态度并展开对话。",
-      "category": "政治",
-      "regions": [
-        "中国",
-        "台湾"
-      ],
-      "heat": {
-        "score": 62,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-11-29T04:14:06.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "titleZh": "埃米莉·柯尼希受审，讲述前往叙利亚的混乱经历",
-      "summaryZh": "法国最受关注的圣战分子之一埃米莉·柯尼希在巴黎特别重罪法院接受审讯超过五小时。她讲述了自己从伊斯兰激进化解到在叙利亚参与圣战的经历。",
-      "category": "政治",
-      "regions": [
-        "法国",
-        "叙利亚"
-      ],
-      "heat": {
-        "score": 62,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "France 24 Francais",
-          "url": "https://www.france24.com/fr/france/20261129-a-son-proc%C3%A8s-le-r%C3%A9cit-chaotique-d-emilie-k%C3%B6nig-sur-son-parcours-jusqu-en-syrie",
-          "language": "fr",
-          "publishedAt": "2026-11-29T07:14:36.000Z"
+          "publishedAt": "2026-11-30T05:47:11.000Z"
         }
       ]
     }
