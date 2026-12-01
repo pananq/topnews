@@ -1,55 +1,20 @@
 {
-  "generatedAt": "2026-11-30T08:36:05.128Z",
+  "generatedAt": "2026-12-01T16:12:42.592Z",
   "windowHours": 24,
   "timezone": "Asia/Shanghai",
   "status": "fresh",
   "events": [
     {
       "rank": 1,
-      "titleZh": "西班牙大选为何如此重要",
-      "summaryZh": "数百万西班牙人参与投票，这场选举可能使极右翼重返权力。西班牙保守派人民党与极右翼Vox赢得联合多数，结束佩德罗·桑切斯的左翼领导。",
+      "titleZh": "菲律宾前总统杜特尔特为何在国际刑事法院受审？",
+      "summaryZh": "杜特尔特在海牙对指控表示不认罪，这是国际刑事法院审理的最受关注案件之一。毒品战争受害者关注庭审进展。",
       "category": "政治",
       "regions": [
-        "西班牙",
-        "欧洲"
+        "菲律宾",
+        "荷兰"
       ],
       "heat": {
         "score": 100,
-        "sourceCount": 3,
-        "regionCount": 2,
-        "reasonZh": "共有3个来源、2个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
-          "language": "en",
-          "publishedAt": "2026-11-29T08:41:47.000Z"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-11-29T23:19:13.000Z"
-        },
-        {
-          "name": "DW",
-          "url": "https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-rdf",
-          "language": "en",
-          "publishedAt": "2026-11-29T23:16:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "titleZh": "黄仁勋赴美国国会作证面临三大问题",
-      "summaryZh": "英伟达首席执行官黄仁勋将在美国国会两院闭门作证，接受议员质询。报道提到，他预计将面临关于其与疑似中国间谍Alice Huang的关系，以及公司向可能走私芯片到中国的中间商销售芯片的尖锐提问。",
-      "category": "科技",
-      "regions": [
-        "美国"
-      ],
-      "heat": {
-        "score": 99,
         "sourceCount": 2,
         "regionCount": 2,
         "reasonZh": "共有2个来源、2个地区信号，且报道集中在过去24小时内。"
@@ -57,49 +22,86 @@
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/videos/c6wy45jpp0gxo?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-11-30T06:02:15.000Z"
+          "publishedAt": "2026-11-30T20:30:14.000Z"
         },
         {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/victims-of-rodrigo-dutertes-drug-war-watch-his-icc-trial?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-11-29T21:43:48.000Z"
+          "publishedAt": "2026-12-01T13:59:18.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "titleZh": "乌兹别克斯坦棋手辛达罗夫在世界国际象棋锦标赛中以4比2领先古克什",
+      "summaryZh": "在瑞士举行的世界国际象棋锦标赛中，乌兹别克斯坦的辛达罗夫连续获胜，以4比2领先印度卫冕冠军古克什。",
+      "category": "体育",
+      "regions": [
+        "乌兹别克斯坦",
+        "印度",
+        "瑞士"
+      ],
+      "heat": {
+        "score": 92,
+        "sourceCount": 2,
+        "regionCount": 2,
+        "reasonZh": "共有2个来源、2个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/12/1/uzbekistans-sindarov-leads-gukesh-4-2-in-world-chess-championship?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-01T10:22:49.000Z"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/chess-world-championship-challenger-sindarov-wins-back-to-back-games-takes-pole-position-versus-gukesh/a-80100989?maca=en-rss-en-all-1573-rdf",
+          "language": "en",
+          "publishedAt": "2026-11-30T18:29:00.000Z"
         }
       ]
     },
     {
       "rank": 3,
-      "titleZh": "美国经济如何运作——交互式地图",
-      "summaryZh": "Hacker News上发布了一张交互式地图，展示美国经济如何运作。该帖子获得130分和53条评论。",
-      "category": "财经",
+      "titleZh": "Threads将允许用户提议并投票创建新社区",
+      "summaryZh": "Threads推出新功能，用户可提出新社区建议并由其他用户投票。Meta称话题互动达到临界规模即可成为社区。",
+      "category": "科技",
       "regions": [
-        "美国"
+        "美国",
+        "全球"
       ],
       "heat": {
-        "score": 61,
-        "sourceCount": 1,
+        "score": 90,
+        "sourceCount": 2,
         "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内；Hacker News热度为130分、53条评论。"
+        "reasonZh": "共有2个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "Hacker News",
-          "url": "https://economy.fogpier.com/",
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1048128/threads-vote-new-communities",
           "language": "en",
-          "publishedAt": "2026-11-29T20:16:21.000Z"
+          "publishedAt": "2026-12-01T16:10:38.000Z"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/threads-now-lets-users-propose-and-vote-on-new-communities-adds-recommendations/",
+          "language": "en",
+          "publishedAt": "2026-12-01T15:00:00.000Z"
         }
       ]
     },
     {
       "rank": 4,
-      "titleZh": "橄榄球国家锦标赛首年：失败还是起飞？",
-      "summaryZh": "橄榄球国家锦标赛的首年以新赛制和一场精彩决赛为标志。报道回顾了该赛事在 debut 年的表现。",
-      "category": "体育",
+      "titleZh": "伊朗通胀失控是否引发营养危机？",
+      "summaryZh": "伊朗社会大量民众难以获得面包、鸡肉、鸡蛋、肉类、大米、食用油和乳制品等基本食品。",
+      "category": "财经",
       "regions": [
-        "欧洲",
-        "全球"
+        "伊朗"
       ],
       "heat": {
         "score": 61,
@@ -109,25 +111,23 @@
       },
       "sources": [
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8dvrq9q032o?at_medium=RSS&at_campaign=rss",
+          "name": "DW",
+          "url": "https://www.dw.com/en/is-iran-s-out-of-control-inflation-leading-to-a-nutrition-crisis/a-80108647?maca=en-rss-en-all-1573-rdf",
           "language": "en",
-          "publishedAt": "2026-11-30T07:52:13.000Z"
+          "publishedAt": "2026-12-01T14:58:00.000Z"
         }
       ]
     },
     {
       "rank": 5,
-      "titleZh": "以色列批准加沙部署停火计划中的稳定部队",
-      "summaryZh": "以色列批准国际稳定部队（ISF）的“试点部署”，该部队由唐纳德·特朗普的加沙和平计划提出。该计划还规定以色列军队逐步撤出加沙地带，但以色列拒绝在哈马斯完全解除武装前撤军。",
+      "titleZh": "艾滋病：一场即将结束的抗争？",
+      "summaryZh": "艾滋病疫情已发现45年，造成近4500万人死亡。联合国艾滋病规划署称全球每天仍有近1600人死亡，但死亡率处于20年来最低，预算削减、不平等和偏见威胁进展。",
       "category": "国际",
       "regions": [
-        "以色列",
-        "加沙",
-        "中东"
+        "全球"
       ],
       "heat": {
-        "score": 52,
+        "score": 56,
         "sourceCount": 1,
         "regionCount": 1,
         "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
@@ -135,112 +135,130 @@
       "sources": [
         {
           "name": "France 24 Francais",
-          "url": "https://www.france24.com/fr/moyen-orient/20261129-isra%C3%ABl-autorise-le-d%C3%A9ploiement-%C3%A0-gaza-de-la-force-de-stabilisation-pr%C3%A9vue-par-le-cessez-le-feu",
+          "url": "https://www.france24.com/fr/%C3%A9missions/parlons-en-les-invit%C3%A9s/20261201-vih-un-combat-bient%C3%B4t-fini",
           "language": "fr",
-          "publishedAt": "2026-11-29T21:42:24.000Z"
+          "publishedAt": "2026-12-01T12:12:47.000Z"
         }
       ]
     },
     {
       "rank": 6,
-      "titleZh": "自托管软件开发工厂",
-      "summaryZh": "Hacker News上讨论自托管软件开发工厂，帖子获得163分和70条评论。另有提问讨论自托管大语言模型设备使用哪些软件和硬件。",
-      "category": "科技",
+      "titleZh": "朝鲜金正恩为何此时访华？",
+      "summaryZh": "分析人士认为此访是朝鲜借中国帮助重启对美外交的机会。金正恩在北京与习近平会面。",
+      "category": "政治",
       "regions": [
-        "全球"
+        "朝鲜",
+        "中国"
       ],
       "heat": {
-        "score": 81,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内；相关帖子热度为163分、70条评论和20分、6条评论。"
+        "score": 100,
+        "sourceCount": 2,
+        "regionCount": 2,
+        "reasonZh": "共有2个来源、2个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "Hacker News",
-          "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/why-is-north-koreas-kim-jong-un-visiting-china-now?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-11-29T23:36:19.000Z"
+          "publishedAt": "2026-12-01T11:17:08.000Z"
         },
         {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50695664",
+          "name": "DW",
+          "url": "https://www.dw.com/en/north-korea-s-kim-jong-un-meets-china-s-xi-in-beijing/a-80103010?maca=en-rss-en-all-1573-rdf",
           "language": "en",
-          "publishedAt": "2026-11-30T04:12:57.000Z"
+          "publishedAt": "2026-12-01T12:25:00.000Z"
         }
       ]
     },
     {
       "rank": 7,
-      "titleZh": "百美元以下网络星期一优惠精选",
-      "summaryZh": "The Verge汇总了100美元以下的网络星期一优惠，包括降噪耳机、便携蓝牙音箱、口袋电子阅读器、照片打印机、游戏和乐高套装等。报道还列出Disney Plus、Hulu、HBO Max等流媒体订阅折扣。",
+      "titleZh": "AI现已成为全球金融的最大威胁",
+      "summaryZh": "黑客新闻上有关AI成为全球金融最大威胁的讨论受到关注。同一聚合下还有关于软件行业现状的讨论。",
       "category": "科技",
       "regions": [
-        "美国"
+        "全球"
       ],
       "heat": {
-        "score": 75,
+        "score": 79,
         "sourceCount": 1,
         "regionCount": 1,
         "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
+          "name": "Hacker News",
+          "url": "https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202",
           "language": "en",
-          "publishedAt": "2026-11-29T19:48:46.000Z"
+          "publishedAt": "2026-12-01T14:21:36.000Z"
         },
         {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
+          "name": "Hacker News",
+          "url": "https://x.com/awilkinson/article/2127434438682542350",
           "language": "en",
-          "publishedAt": "2026-11-29T17:53:06.000Z"
-        },
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
-          "language": "en",
-          "publishedAt": "2026-11-29T17:46:36.000Z"
+          "publishedAt": "2026-12-01T11:13:32.000Z"
         }
       ]
     },
     {
       "rank": 8,
-      "titleZh": "西班牙极右翼Vox领导人庆祝桑切斯败选",
-      "summaryZh": "极右翼Vox领导人圣地亚哥·阿巴斯卡尔在首相佩德罗·桑切斯承认败选后不久，庆祝其选举失败。相关报道还提到桑切斯承认在西班牙大选中失败。",
+      "titleZh": "南苏丹筹备2011年以来首次选举",
+      "summaryZh": "南苏丹完成选民登记，为独立15年来首次总统和立法选举做准备，投票定于2月11日。但观察人士怀疑是否具备可信选举条件。",
       "category": "政治",
       "regions": [
-        "西班牙"
+        "南苏丹"
       ],
       "heat": {
         "score": 73,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内；同一来源另有桑切斯承认败选的报道。"
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-far-right-vox-leader-celebrates-sanchez-defeat?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-11-30T00:14:34.000Z"
+          "name": "France 24 Francais",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261201-soudan-du-sud-le-pays-se-pr%C3%A9pare-%C3%A0-ses-premi%C3%A8res-%C3%A9lections-depuis-2011",
+          "language": "fr",
+          "publishedAt": "2026-12-01T15:01:39.000Z"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pedro-sanchez-concedes-defeat-in-spanish-election?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-11-29T23:57:36.000Z"
+          "name": "France 24 Francais",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261201-soudan-du-sud-fin-du-recensement-pour-les-premi%C3%A8res-%C3%A9lections-du-pays",
+          "language": "fr",
+          "publishedAt": "2026-12-01T14:29:05.000Z"
         }
       ]
     },
     {
       "rank": 9,
-      "titleZh": "印尼总统普拉博沃称前警察总长曾想“杀害”他",
-      "summaryZh": "印度尼西亚总统普拉博沃声称，一名前警察总长曾想“杀害”他。上述指控提出之际，其政府正因经济处理和大规模野火问题受到批评。",
+      "titleZh": "Squashfs修复大量AI相关问题及AI风格问题",
+      "summaryZh": "黑客新闻讨论Squashfs项目修复大量AI相关问题和AI风格问题，获得184分和136条评论。",
+      "category": "科技",
+      "regions": [
+        "全球"
+      ],
+      "heat": {
+        "score": 67,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+          "language": "en",
+          "publishedAt": "2026-12-01T12:13:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "titleZh": "莫迪政府扩大议会法案通过首道关卡",
+      "summaryZh": "法案已在议会下院通过，将提交上院批准。",
       "category": "政治",
       "regions": [
-        "印度尼西亚"
+        "印度"
       ],
       "heat": {
         "score": 64,
@@ -250,33 +268,10 @@
       },
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/30/indonesias-prabowo-claims-former-police-chief-wanted-to-kill-him?traffic_source=rss",
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-11-30T07:19:10.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "titleZh": "西班牙大选暴露围绕桑切斯遗产的深刻分歧",
-      "summaryZh": "半岛电视台记者Virginia Pietromarchi在马德里报道，西班牙民众对选举结果作出反应。报道称，这场选举暴露了围绕佩德罗·桑切斯政治遗产的深刻分歧。",
-      "category": "政治",
-      "regions": [
-        "西班牙"
-      ],
-      "heat": {
-        "score": 63,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spain-election-exposes-deep-divisions-over-sanchezs-legacy?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-11-30T05:47:11.000Z"
+          "publishedAt": "2026-12-01T13:35:54.000Z"
         }
       ]
     }
