@@ -1,81 +1,52 @@
 {
-  "generatedAt": "2026-12-01T16:12:42.592Z",
+  "generatedAt": "2026-12-02T21:39:55.879Z",
   "windowHours": 24,
   "timezone": "Asia/Shanghai",
   "status": "fresh",
   "events": [
     {
       "rank": 1,
-      "titleZh": "菲律宾前总统杜特尔特为何在国际刑事法院受审？",
-      "summaryZh": "杜特尔特在海牙对指控表示不认罪，这是国际刑事法院审理的最受关注案件之一。毒品战争受害者关注庭审进展。",
+      "titleZh": "俄罗斯袭击乌克兰致24人死亡，德国驻基辅大使馆受损",
+      "summaryZh": "乌克兰官员称，俄罗斯对乌克兰多地发动袭击，造成至少24人死亡，基辅的德国大使馆在无人机袭击中受损。乌克兰总统泽连斯基称这些袭击是“蓄意、无耻且恶劣的俄罗斯恐怖行为”，哈尔科夫等地也遭到连夜袭击。",
       "category": "政治",
       "regions": [
-        "菲律宾",
-        "荷兰"
+        "乌克兰",
+        "基辅",
+        "哈尔科夫",
+        "德国"
       ],
       "heat": {
-        "score": 100,
+        "score": 95,
         "sourceCount": 2,
-        "regionCount": 2,
-        "reasonZh": "共有2个来源、2个地区信号，且报道集中在过去24小时内。"
+        "regionCount": 1,
+        "reasonZh": "共有2个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/videos/c6wy45jpp0gxo?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-11-30T20:30:14.000Z"
+          "publishedAt": "2026-12-02T21:23:48.000Z"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/victims-of-rodrigo-dutertes-drug-war-watch-his-icc-trial?traffic_source=rss",
+          "name": "DW",
+          "url": "https://www.dw.com/en/ukraine-drone-strike-sparks-fire-near-german-embassy-in-kyiv/a-80116890?maca=en-rss-en-all-1573-rdf",
           "language": "en",
-          "publishedAt": "2026-12-01T13:59:18.000Z"
+          "publishedAt": "2026-12-02T15:14:00.000Z"
         }
       ]
     },
     {
       "rank": 2,
-      "titleZh": "乌兹别克斯坦棋手辛达罗夫在世界国际象棋锦标赛中以4比2领先古克什",
-      "summaryZh": "在瑞士举行的世界国际象棋锦标赛中，乌兹别克斯坦的辛达罗夫连续获胜，以4比2领先印度卫冕冠军古克什。",
-      "category": "体育",
-      "regions": [
-        "乌兹别克斯坦",
-        "印度",
-        "瑞士"
-      ],
-      "heat": {
-        "score": 92,
-        "sourceCount": 2,
-        "regionCount": 2,
-        "reasonZh": "共有2个来源、2个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2026/12/1/uzbekistans-sindarov-leads-gukesh-4-2-in-world-chess-championship?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-01T10:22:49.000Z"
-        },
-        {
-          "name": "DW",
-          "url": "https://www.dw.com/en/chess-world-championship-challenger-sindarov-wins-back-to-back-games-takes-pole-position-versus-gukesh/a-80100989?maca=en-rss-en-all-1573-rdf",
-          "language": "en",
-          "publishedAt": "2026-11-30T18:29:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "titleZh": "Threads将允许用户提议并投票创建新社区",
-      "summaryZh": "Threads推出新功能，用户可提出新社区建议并由其他用户投票。Meta称话题互动达到临界规模即可成为社区。",
+      "titleZh": "Twitch首席执行官丹·克兰西将卸任",
+      "summaryZh": "Twitch首席执行官丹·克兰西宣布将卸任，结束约四年任期。他在博客中表示尚未公布继任者，自己会留任至新首席执行官接任并协助过渡。克兰西2019年加入Twitch，2023年接替联合创始人埃米特·希尔出任首席执行官。",
       "category": "科技",
       "regions": [
         "美国",
         "全球"
       ],
       "heat": {
-        "score": 90,
+        "score": 88,
         "sourceCount": 2,
         "regionCount": 1,
         "reasonZh": "共有2个来源、1个地区信号，且报道集中在过去24小时内。"
@@ -83,185 +54,29 @@
       "sources": [
         {
           "name": "The Verge",
-          "url": "https://www.theverge.com/tech/1048128/threads-vote-new-communities",
+          "url": "https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down",
           "language": "en",
-          "publishedAt": "2026-12-01T16:10:38.000Z"
+          "publishedAt": "2026-12-02T17:47:21.000Z"
         },
         {
           "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/01/threads-now-lets-users-propose-and-vote-on-new-communities-adds-recommendations/",
+          "url": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/",
           "language": "en",
-          "publishedAt": "2026-12-01T15:00:00.000Z"
+          "publishedAt": "2026-12-02T18:35:45.000Z"
         }
       ]
     },
     {
-      "rank": 4,
-      "titleZh": "伊朗通胀失控是否引发营养危机？",
-      "summaryZh": "伊朗社会大量民众难以获得面包、鸡肉、鸡蛋、肉类、大米、食用油和乳制品等基本食品。",
+      "rank": 3,
+      "titleZh": "沃伦·巴菲特的巨额财富将流向何处",
+      "summaryZh": "被视为全球最成功投资者的沃伦·巴菲特承诺将超过99%的财富捐给慈善事业。其巨额财富的最终去向引发关注。",
       "category": "财经",
       "regions": [
-        "伊朗"
-      ],
-      "heat": {
-        "score": 61,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "DW",
-          "url": "https://www.dw.com/en/is-iran-s-out-of-control-inflation-leading-to-a-nutrition-crisis/a-80108647?maca=en-rss-en-all-1573-rdf",
-          "language": "en",
-          "publishedAt": "2026-12-01T14:58:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "titleZh": "艾滋病：一场即将结束的抗争？",
-      "summaryZh": "艾滋病疫情已发现45年，造成近4500万人死亡。联合国艾滋病规划署称全球每天仍有近1600人死亡，但死亡率处于20年来最低，预算削减、不平等和偏见威胁进展。",
-      "category": "国际",
-      "regions": [
+        "美国",
         "全球"
       ],
       "heat": {
-        "score": 56,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "France 24 Francais",
-          "url": "https://www.france24.com/fr/%C3%A9missions/parlons-en-les-invit%C3%A9s/20261201-vih-un-combat-bient%C3%B4t-fini",
-          "language": "fr",
-          "publishedAt": "2026-12-01T12:12:47.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "titleZh": "朝鲜金正恩为何此时访华？",
-      "summaryZh": "分析人士认为此访是朝鲜借中国帮助重启对美外交的机会。金正恩在北京与习近平会面。",
-      "category": "政治",
-      "regions": [
-        "朝鲜",
-        "中国"
-      ],
-      "heat": {
-        "score": 100,
-        "sourceCount": 2,
-        "regionCount": 2,
-        "reasonZh": "共有2个来源、2个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/1/why-is-north-koreas-kim-jong-un-visiting-china-now?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-01T11:17:08.000Z"
-        },
-        {
-          "name": "DW",
-          "url": "https://www.dw.com/en/north-korea-s-kim-jong-un-meets-china-s-xi-in-beijing/a-80103010?maca=en-rss-en-all-1573-rdf",
-          "language": "en",
-          "publishedAt": "2026-12-01T12:25:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "titleZh": "AI现已成为全球金融的最大威胁",
-      "summaryZh": "黑客新闻上有关AI成为全球金融最大威胁的讨论受到关注。同一聚合下还有关于软件行业现状的讨论。",
-      "category": "科技",
-      "regions": [
-        "全球"
-      ],
-      "heat": {
-        "score": 79,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202",
-          "language": "en",
-          "publishedAt": "2026-12-01T14:21:36.000Z"
-        },
-        {
-          "name": "Hacker News",
-          "url": "https://x.com/awilkinson/article/2127434438682542350",
-          "language": "en",
-          "publishedAt": "2026-12-01T11:13:32.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "titleZh": "南苏丹筹备2011年以来首次选举",
-      "summaryZh": "南苏丹完成选民登记，为独立15年来首次总统和立法选举做准备，投票定于2月11日。但观察人士怀疑是否具备可信选举条件。",
-      "category": "政治",
-      "regions": [
-        "南苏丹"
-      ],
-      "heat": {
-        "score": 73,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "France 24 Francais",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261201-soudan-du-sud-le-pays-se-pr%C3%A9pare-%C3%A0-ses-premi%C3%A8res-%C3%A9lections-depuis-2011",
-          "language": "fr",
-          "publishedAt": "2026-12-01T15:01:39.000Z"
-        },
-        {
-          "name": "France 24 Francais",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261201-soudan-du-sud-fin-du-recensement-pour-les-premi%C3%A8res-%C3%A9lections-du-pays",
-          "language": "fr",
-          "publishedAt": "2026-12-01T14:29:05.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "titleZh": "Squashfs修复大量AI相关问题及AI风格问题",
-      "summaryZh": "黑客新闻讨论Squashfs项目修复大量AI相关问题和AI风格问题，获得184分和136条评论。",
-      "category": "科技",
-      "regions": [
-        "全球"
-      ],
-      "heat": {
-        "score": 67,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-          "language": "en",
-          "publishedAt": "2026-12-01T12:13:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "titleZh": "莫迪政府扩大议会法案通过首道关卡",
-      "summaryZh": "法案已在议会下院通过，将提交上院批准。",
-      "category": "政治",
-      "regions": [
-        "印度"
-      ],
-      "heat": {
-        "score": 64,
+        "score": 59,
         "sourceCount": 1,
         "regionCount": 1,
         "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
@@ -269,9 +84,191 @@
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-12-01T13:35:54.000Z"
+          "publishedAt": "2026-12-02T13:11:25.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "titleZh": "福特因一氧化碳风险召回近80万辆SUV",
+      "summaryZh": "美国汽车制造商福特召回近80万辆SUV，涉及部分Bronco Sport和Escape车型。美国监管机构表示，该缺陷可能与两起死亡事件有关。",
+      "category": "体育",
+      "regions": [
+        "美国"
+      ],
+      "heat": {
+        "score": 58,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/2/us-carmaker-ford-recalls-nearly-800000-suvs-over-carbon-monoxide-risk?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-02T17:38:01.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "titleZh": "阿联酋退出苏丹问题“四方”调解小组",
+      "summaryZh": "阿布扎比表示，其推动“立即”且无条件停火的愿景在小组内未获共识，因此不再参与有关苏丹的谈判。阿联酋已退出苏丹问题“四方”调解小组。",
+      "category": "国际",
+      "regions": [
+        "阿联酋",
+        "苏丹"
+      ],
+      "heat": {
+        "score": 53,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/uae-pulls-out-of-sudan-quad-mediation-group/a-80115079?maca=en-rss-en-all-1573-rdf",
+          "language": "en",
+          "publishedAt": "2026-12-02T10:39:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "titleZh": "金正恩首次国事访问 朝中承诺加强关系",
+      "summaryZh": "朝鲜最高领导人金正恩首次国事访问期间，朝鲜与中国承诺加强双边关系。金正恩对北京的罕见国事访问凸显朝鲜重视其最重要盟友，也发生在有关朝美幕后外交的猜测之中。报道提到，美国总统特朗普希望与金正恩会面，但朝方迄今未接受。",
+      "category": "政治",
+      "regions": [
+        "朝鲜",
+        "中国",
+        "美国"
+      ],
+      "heat": {
+        "score": 87,
+        "sourceCount": 2,
+        "regionCount": 1,
+        "reasonZh": "共有2个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+          "language": "en",
+          "publishedAt": "2026-12-02T05:04:02.000Z"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/north-korea-s-kim-jong-un-seeks-stronger-strategic-ties-with-china/a-80113986?maca=en-rss-en-all-1573-rdf",
+          "language": "en",
+          "publishedAt": "2026-12-02T09:53:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "titleZh": "Instagram禁止未标注的逼真人工智能内容进入推荐",
+      "summaryZh": "Meta推出新规，帮助Instagram和Facebook用户避免在信息流中看到未清晰标注的人工智能伪造内容。Meta将人工智能标注要求扩大到逼真图像，并使“未标注的逼真人工智能内容”无法出现在推荐中。此前已要求创作者披露使用人工智能生成的逼真视频或听起来真实的声音。",
+      "category": "科技",
+      "regions": [
+        "全球"
+      ],
+      "heat": {
+        "score": 86,
+        "sourceCount": 2,
+        "regionCount": 1,
+        "reasonZh": "共有2个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "language": "en",
+          "publishedAt": "2026-12-02T16:00:00.000Z"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+          "language": "en",
+          "publishedAt": "2026-12-02T16:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "titleZh": "人工智能采用是组织设计问题",
+      "summaryZh": "Hacker News上的一篇讨论文章认为，人工智能采用本质上是组织设计问题，获得63分和36条评论。同组另一篇关于中期人工智能“准备”的文章获得140分和168条评论。",
+      "category": "科技",
+      "regions": [
+        "全球"
+      ],
+      "heat": {
+        "score": 86,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个全球地区信号，且讨论集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+          "language": "en",
+          "publishedAt": "2026-12-02T18:22:32.000Z"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://anil.recoil.org/notes/ai-prepping",
+          "language": "en",
+          "publishedAt": "2026-12-02T16:04:33.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "titleZh": "Truss：面向智能体编写软件优化的编程语言",
+      "summaryZh": "Hacker News上的一篇帖子介绍Truss，称其是一种为智能体编写软件而优化的编程语言。该帖子获得68分和38条评论。",
+      "category": "科技",
+      "regions": [
+        "全球"
+      ],
+      "heat": {
+        "score": 66,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个全球地区信号，且讨论集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://github.com/finiteloop/truss",
+          "language": "en",
+          "publishedAt": "2026-12-02T18:51:35.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "titleZh": "GameMaker采用Godot的人工智能政策以寻求一致性",
+      "summaryZh": "Hacker News上的一篇讨论称，GameMaker采用Godot的人工智能政策，希望建立一致性。该帖子获得181分和176条评论。",
+      "category": "科技",
+      "regions": [
+        "全球"
+      ],
+      "heat": {
+        "score": 65,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个全球地区信号，且讨论集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+          "language": "en",
+          "publishedAt": "2026-12-02T14:48:05.000Z"
         }
       ]
     }
