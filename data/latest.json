@@ -1,156 +1,134 @@
 {
-  "generatedAt": "2026-12-04T01:10:11.372Z",
+  "generatedAt": "2026-12-05T07:57:31.665Z",
   "windowHours": 24,
   "timezone": "Asia/Shanghai",
   "status": "partial",
   "events": [
     {
       "rank": 1,
-      "titleZh": "黄仁勋首次在美国参议院公开作证：关键瞬间",
-      "summaryZh": "英伟达（Nvidia）CEO 黄仁勋首次在美国参议院公开作证，围绕 AI 芯片被转运至中国、国家安全担忧，以及他与被指中国间谍 Alice Huang 的婚外情接受质询。多家报道称，他承认芯片供应链存在“泄漏”，部分受限芯片可能经此流入中国，并为婚外情道歉。听证还涉及可能被追责、被要求辞职等情节。",
-      "category": "科技",
+      "titleZh": "特朗普为黄仁勋辩护，称芯片是“世界上最强大的武器”",
+      "summaryZh": "美国总统特朗普在英伟达首席执行官黄仁勋于国会接受连续两天质询后为其辩护，称听证中“肯定没有犯罪行为”。特朗普还称芯片是“世界上最强大的武器”，并表示黄仁勋必须受到保护。此前一天他曾对《纽约时报》表示共和党人可自行决定如何质询黄仁勋，引发外界对其立场变化的猜测。",
+      "category": "政治",
       "regions": [
         "美国",
-        "中国",
-        "全球"
+        "欧洲"
       ],
       "heat": {
-        "score": 100,
-        "sourceCount": 5,
-        "regionCount": 3,
-        "reasonZh": "共有 5 个来源、3 个地区信号，且报道集中在过去 24 小时内。"
+        "score": 99,
+        "sourceCount": 2,
+        "regionCount": 2,
+        "reasonZh": "共有2个来源、2个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-12-03T17:17:29.000Z"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-apologises-for-affair-amid-chinese-chip-smuggling-senate-probe?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-03T22:12:15.000Z"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-03T20:45:35.000Z"
-        },
-        {
-          "name": "DW",
-          "url": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-all-1573-rdf",
-          "language": "en",
-          "publishedAt": "2026-12-03T14:57:00.000Z"
+          "publishedAt": "2026-12-05T02:34:15.000Z"
         },
         {
           "name": "The Verge",
-          "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+          "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
           "language": "en",
-          "publishedAt": "2026-12-03T21:47:18.000Z"
+          "publishedAt": "2026-12-04T18:45:03.000Z"
         }
       ]
     },
     {
       "rank": 2,
-      "titleZh": "埃塞俄比亚支持总理阿比转任总统的计划",
-      "summaryZh": "埃塞俄比亚支持让总理阿比·艾哈迈德转为总统的计划。根据改革，他将于明年 4 月宣誓就任，任期六年，并可竞选连任一次；埃塞俄比亚将在 2027 年采用总统制，取代现行议会共和制。",
-      "category": "政治",
+      "titleZh": "黄仁勋国会作证未能平息质疑，英伟达风波扩大",
+      "summaryZh": "英伟达首席执行官黄仁勋本周在华盛顿国会作答，包括一场马拉松式闭门会议和周四公开听证会，但议员对其个人事务、公司在华业务及与特朗普政府的政治关系仍有疑问。The Verge播客与TechCrunch报道称，听证不仅未澄清芯片走私说法，反而让英伟达的麻烦更大。",
+      "category": "科技",
       "regions": [
-        "埃塞俄比亚"
+        "美国"
       ],
       "heat": {
-        "score": 100,
+        "score": 80,
         "sourceCount": 2,
-        "regionCount": 2,
-        "reasonZh": "共有 2 个来源、2 个地区信号，且报道集中在过去 24 小时内。"
+        "regionCount": 1,
+        "reasonZh": "共有2个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
+          "name": "The Verge",
+          "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
           "language": "en",
-          "publishedAt": "2026-12-03T18:50:25.000Z"
+          "publishedAt": "2026-12-04T15:03:43.000Z"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul?traffic_source=rss",
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
           "language": "en",
-          "publishedAt": "2026-12-03T19:04:01.000Z"
+          "publishedAt": "2026-12-04T18:52:15.000Z"
         }
       ]
     },
     {
       "rank": 3,
-      "titleZh": "曼联危机：英超降级代价有多大？",
-      "summaryZh": "曼联周六对阵考文垂，被视为保级关键战。报道讨论若从英超降级可能带来的财务代价，凸显俱乐部面临的危机。",
-      "category": "体育",
+      "titleZh": "比特币跌破4.2万美元，30分钟内约19亿美元遭清算",
+      "summaryZh": "Hacker News 帖子称，比特币价格跌破4.2万美元，市场在30分钟内发生约19亿美元清算。该帖获得56分和19条评论。",
+      "category": "财经",
       "regions": [
-        "英国"
+        "全球"
       ],
       "heat": {
-        "score": 57,
+        "score": 62,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2026/12/3/manchester-united-crisis-how-much-would-premier-league-relegation-cost?traffic_source=rss",
+          "name": "Hacker News",
+          "url": "https://twitter.com/WatcherGuru/status/2128990513831494106",
           "language": "en",
-          "publishedAt": "2026-12-03T20:02:09.000Z"
+          "publishedAt": "2026-12-04T23:20:43.000Z"
         }
       ]
     },
     {
       "rank": 4,
-      "titleZh": "AI 巨头发出加密警告后比特币与加密股下跌",
-      "summaryZh": "在美国安全机构和科技巨头就加密货币所依赖的加密标准发出警告后，投资者周四加快抛售加密货币资产。比特币和加密相关股票随之下跌。",
-      "category": "财经",
+      "titleZh": "特朗普任命大使迈克·沃尔兹为白宫新发言人",
+      "summaryZh": "法国24报道，在四个月没有固定发言人后，白宫将于1月1日迎来新发言人。特朗普宣布任命现任美国驻联合国大使、前阿富汗特种部队军官迈克·沃尔兹担任这一高曝光职位。",
+      "category": "国际",
       "regions": [
-        "全球",
         "美国"
       ],
       "heat": {
-        "score": 55,
+        "score": 57,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "DW",
-          "url": "https://www.dw.com/en/bitcoin-crypto-shares-tumble-after-ai-giants-encryption-warning/a-80129587?maca=en-rss-en-all-1573-rdf",
-          "language": "en",
-          "publishedAt": "2026-12-03T13:45:00.000Z"
+          "name": "France 24 Francais",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261205-donald-trump-nomme-l-ambassadreur-mike-waltz-nouveau-porte-parole-de-la-maison-blanche",
+          "language": "fr",
+          "publishedAt": "2026-12-05T05:17:31.000Z"
         }
       ]
     },
     {
       "rank": 5,
-      "titleZh": "乌克兰：德国防长就使馆附近“挑衅性”袭击警告普京",
-      "summaryZh": "德国召见俄罗斯大使，此前德国驻基辅使馆在俄罗斯无人机袭击中受损。报道称，新一轮俄罗斯袭击还击中基辅一处购物中心，造成至少四人死亡；德国防长 Pistorius 就“挑衅性”袭击警告普京。",
-      "category": "国际",
+      "titleZh": "国际象棋重塑自身，但代价何在？",
+      "summaryZh": "2026年世界国际象棋锦标赛在日内瓦一座图书馆举行，但国际象棋有更大雄心。报道指出赛事峰值观众达50万，国际棋联正推动更快赛制，力图让这项古老运动在线上获得关注。",
+      "category": "体育",
       "regions": [
-        "乌克兰",
-        "德国",
-        "俄罗斯"
+        "欧洲"
       ],
       "heat": {
-        "score": 53,
+        "score": 47,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
           "name": "DW",
-          "url": "https://www.dw.com/en/ukraine-pistorius-warns-putin-over-provocative-strike-near-embassy/live-80126045?maca=en-rss-en-all-1573-rdf",
+          "url": "https://www.dw.com/en/chess-reinvents-itself-but-at-what-cost/a-80141613?maca=en-rss-en-all-1573-rdf",
           "language": "en",
-          "publishedAt": "2026-12-03T14:03:00.000Z"
+          "publishedAt": "2026-12-04T13:10:00.000Z"
         }
       ]
     },
@@ -163,7 +141,7 @@
         "全球"
       ],
       "heat": {
-        "score": 85,
+        "score": 77,
         "sourceCount": 1,
         "regionCount": 1,
         "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
@@ -171,68 +149,22 @@
       "sources": [
         {
           "name": "Hacker News",
-          "url": "https://harmful.cat-v.org/software/",
+          "url": "https://roadmap.terraformindustries.com",
           "language": "en",
-          "publishedAt": "2026-12-03T13:16:56.000Z"
+          "publishedAt": "2026-12-05T04:20:35.000Z"
         },
         {
           "name": "Hacker News",
-          "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+          "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
           "language": "en",
-          "publishedAt": "2026-12-04T00:23:05.000Z"
+          "publishedAt": "2026-12-04T19:20:57.000Z"
         }
       ]
     },
     {
       "rank": 7,
-      "titleZh": "雷德蒙德警方被指秘密实施 AI 大规模监控",
-      "summaryZh": "Hacker News 帖子称，华盛顿州雷德蒙德警方秘密实施了 AI 大规模监控。该帖获得 218 分和 201 条评论。",
-      "category": "科技",
-      "regions": [
-        "美国"
-      ],
-      "heat": {
-        "score": 67,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-          "language": "en",
-          "publishedAt": "2026-12-03T20:58:47.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "titleZh": "委内瑞拉反对派人物 Edmundo Gonzalez 结束流亡返回",
-      "summaryZh": "委内瑞拉反对派人物 Edmundo Gonzalez 结束流亡返回。2024 年他曾与马杜罗竞选总统，并被广泛认为才是合法获胜者。",
-      "category": "政治",
-      "regions": [
-        "委内瑞拉"
-      ],
-      "heat": {
-        "score": 63,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-03T22:45:20.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "titleZh": "离开大科技公司转向 AI 创业：末日论与炒作派都错了",
-      "summaryZh": "一篇 Hacker News 帖子讲述作者离开大科技公司、转向用 AI 创业，并认为“末日论者”和“炒作派”都错了。该帖获得 8 分和 1 条评论。",
+      "titleZh": "Anthropic 投资者警告：必须让 AI 处于人类控制之下，否则面临灭绝风险",
+      "summaryZh": "一位亿万富翁、Anthropic 投资者对 BBC 表示，如果各国政府不对人工智能采取行动，他预计“未来几年内人类将面临灭绝”。报道聚焦 AI 失控风险与监管紧迫性。",
       "category": "科技",
       "regions": [
         "全球"
@@ -241,38 +173,83 @@
         "score": 63,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "Hacker News",
-          "url": "https://drawsolve.com/blog/building-with-ai",
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-12-04T00:55:48.000Z"
+          "publishedAt": "2026-12-05T06:57:02.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "titleZh": "走红 AI 聊天机器人背后的真人面孔",
+      "summaryZh": "BBC 报道，一个以真实女性为原型打造的 AI 聊天机器人走红，部分片段观看量超过7000万次。报道介绍其背后的真人面孔。",
+      "category": "科技",
+      "regions": [
+        "全球"
+      ],
+      "heat": {
+        "score": 63,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
+          "language": "en",
+          "publishedAt": "2026-12-05T06:56:25.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "titleZh": "欧洲为何难以遏制极右翼崛起",
+      "summaryZh": "半岛电视台评论称，西班牙选举暴露了主流政党迎合极右翼并采纳其立场的危险。文章分析欧洲在遏制极右翼上升方面面临的困难。",
+      "category": "政治",
+      "regions": [
+        "欧洲"
+      ],
+      "heat": {
+        "score": 63,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/opinions/2026/12/5/why-europe-is-struggling-to-contain-the-rise-of-the-far-right?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-05T06:08:25.000Z"
         }
       ]
     },
     {
       "rank": 10,
-      "titleZh": "黄仁勋称 AI 芯片被走私进入中国，参议院听证交锋激烈",
-      "summaryZh": "英伟达 CEO 黄仁勋在美国参议院一场激烈听证中表示，AI 芯片曾被走私进入中国。他就 AI 芯片走私、与一名被指中国间谍的婚外情以及国家安全担忧接受议员严厉质询。",
-      "category": "科技",
+      "titleZh": "特朗普嘲讽加州一县，并以约翰·韦恩重新命名森林",
+      "summaryZh": "半岛电视台报道，美国总统特朗普签署行政命令，以约翰·韦恩重新命名加州地标。报道称特朗普还嘲讽了加州一个县。",
+      "category": "政治",
       "regions": [
-        "美国",
-        "中国"
+        "美国"
       ],
       "heat": {
         "score": 62,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-mocks-california-county-renames-forest-after-john-wayne?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-03T23:02:31.000Z"
+          "publishedAt": "2026-12-05T05:03:35.000Z"
         }
       ]
     }
