@@ -1,264 +1,293 @@
 {
-  "generatedAt": "2026-12-06T07:43:39.804Z",
+  "generatedAt": "2026-12-07T08:26:48.152Z",
   "windowHours": 24,
   "timezone": "Asia/Shanghai",
-  "status": "partial",
+  "status": "fresh",
   "events": [
     {
       "rank": 1,
-      "titleZh": "第一条财经要闻",
-      "summaryZh": "自动摘要：该事件已有来源报道。当前保留来源链接供继续阅读。",
-      "category": "财经",
-      "regions": [
-        "全球"
-      ],
-      "heat": {
-        "score": 83,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://github.com/ActionRetro/nugget-linux",
-          "language": "en",
-          "publishedAt": "2026-12-06T00:37:45.000Z"
-        },
-        {
-          "name": "Hacker News",
-          "url": "https://openexecutive.ai",
-          "language": "en",
-          "publishedAt": "2026-12-06T03:58:28.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "titleZh": "OpenAI 与 Anthropic 称发现互联网加密弱点",
-      "summaryZh": "OpenAI 和 Anthropic 发布联合声明，称双方分别识别出互联网安全所依赖的加密技术存在弱点，并已向美国政府披露。两家公司承认自己是美国国家安全局 12 月 2 日公告中提到的“前沿 SI 公司”；TechCrunch 报道称，它们表示这些漏洞“不是立即威胁”。",
-      "category": "科技",
-      "regions": [
-        "美国",
-        "全球"
-      ],
-      "heat": {
-        "score": 82,
-        "sourceCount": 2,
-        "regionCount": 1,
-        "reasonZh": "共有 2 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-          "language": "en",
-          "publishedAt": "2026-12-05T19:49:32.000Z"
-        },
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-          "language": "en",
-          "publishedAt": "2026-12-05T20:22:40.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "titleZh": "美国 F-16 在伊朗附近坠毁 飞行员获救",
-      "summaryZh": "法国24台报道，一架美国 F-16 在霍尔木兹海峡附近、伊朗周边坠毁，飞行员已获救。美国总统特朗普宣布了这一消息；伊朗指挥部门称该机被美国火力击中，五角大楼已展开调查，另有报道称伊朗认为可能是友军火力所致。",
-      "category": "政治",
-      "regions": [
-        "美国",
-        "伊朗",
-        "中东"
-      ],
-      "heat": {
-        "score": 63,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "France 24 Francais",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-un-pilote-am%C3%A9ricain-de-f-16-secouru-apr%C3%A8s-un-crash-pr%C3%A8s-de-l-iran",
-          "language": "fr",
-          "publishedAt": "2026-12-05T16:32:54.000Z"
-        },
-        {
-          "name": "France 24 Francais",
-          "url": "https://www.france24.com/fr/moyen-orient/20261205-un-pilote-am%C3%A9ricain-de-f-16-secouru-apr%C3%A8s-un-crash-pr%C3%A8s-de-l-iran",
-          "language": "fr",
-          "publishedAt": "2026-12-05T15:17:30.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "titleZh": "女足世界杯欧洲区预选赛：英格兰领跑，冰岛首次晋级",
-      "summaryZh": "欧洲冠军英格兰在女足世界杯欧洲区预选赛中以 3-0 击败乌克兰。爱尔兰在主场满场观众面前战胜波兰，锁定一个席位；冰岛则首次获得参赛资格。",
-      "category": "体育",
-      "regions": [
-        "欧洲"
-      ],
-      "heat": {
-        "score": 60,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2026/12/6/womens-world-cup-england-lead-european-qualifiers-as-iceland-seal-debut?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-06T07:15:07.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "titleZh": "越来越多伊朗女性因政治原因被判处死刑",
-      "summaryZh": "法国24台报道，至少九名年龄在 21 至 68 岁之间的伊朗女性因政治原因面临绞刑。随着 2026 年 1 月抗议一周年临近，死刑判决增多，女性也未能幸免；多个人权组织和联合国记录称拘留条件恶化，并存在酷刑逼供。",
-      "category": "国际",
-      "regions": [
-        "伊朗"
-      ],
-      "heat": {
-        "score": 59,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "France 24 Francais",
-          "url": "https://www.france24.com/fr/moyen-orient/20261206-taraneh-sevda-najmeh-plus-plus-iraniennes-condamn%C3%A9es-mort-pour-motifs-politiques",
-          "language": "fr",
-          "publishedAt": "2026-12-06T07:41:35.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "titleZh": "六位专家谈为公共利益重夺 AI",
-      "summaryZh": "Hacker News 上出现“六位专家谈为公共利益重夺 AI”的讨论，获得 16 分和 1 条评论。同一聚类还包括“集中式 AI 游戏、集中式 AI 奖项”的帖子，获得 6 分和 2 条评论。",
-      "category": "科技",
-      "regions": [
-        "全球"
-      ],
-      "heat": {
-        "score": 75,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/",
-          "language": "en",
-          "publishedAt": "2026-12-06T02:04:16.000Z"
-        },
-        {
-          "name": "Hacker News",
-          "url": "https://www.pond.is/p/centralized-ai-games-centralized",
-          "language": "en",
-          "publishedAt": "2026-12-06T01:31:19.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "titleZh": "巴西就 YouTube 虚假 AI 医生问题向谷歌追责",
-      "summaryZh": "Hacker News 上一条帖子称，巴西就 YouTube 上的虚假 AI 医生问题向谷歌追责。该帖子获得 179 分和 70 条评论。",
-      "category": "科技",
-      "regions": [
-        "巴西"
-      ],
-      "heat": {
-        "score": 62,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-          "language": "en",
-          "publishedAt": "2026-12-05T21:20:56.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "titleZh": "Ask HN：PR 仍是审查 AI 编写代码的合适方式吗？",
-      "summaryZh": "Hacker News 上有人提问：拉取请求（PR）是否仍是审查 AI 编写代码的合适方式。该讨论获得 14 分和 8 条评论。",
-      "category": "科技",
-      "regions": [
-        "全球"
-      ],
-      "heat": {
-        "score": 62,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50780860",
-          "language": "en",
-          "publishedAt": "2026-12-06T04:08:14.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "titleZh": "以色列极端正统派领导人讨论艾森科特联盟提议",
-      "summaryZh": "以色列极端正统派领导人正在讨论艾森科特提出的联盟方案。围绕军事服役豁免的谈判仍在继续，艾森科特面临组建新政府的截止期限。",
+      "titleZh": "艾森科特称已组建政府以取代内塔尼亚胡",
+      "summaryZh": "以色列前军方负责人加迪·艾森科特表示，他已组建一个“紧急政府”以取代内塔尼亚胡，并将继续谈判以扩大联盟。他仍需在议会获得投票通过才能成为总理。多家媒体报道称，这一进展可能结束内塔尼亚胡的执政。",
       "category": "政治",
       "regions": [
         "以色列",
         "中东"
       ],
       "heat": {
-        "score": 61,
+        "score": 100,
+        "sourceCount": 3,
+        "regionCount": 2,
+        "reasonZh": "共有3个来源、2个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+          "language": "en",
+          "publishedAt": "2026-12-07T01:32:32.000Z"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-07T01:22:26.000Z"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-07T01:14:39.000Z"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/israel-gadi-eisenkot-tells-president-he-can-form-government/a-80110414?maca=en-rss-en-all-1573-rdf",
+          "language": "en",
+          "publishedAt": "2026-12-06T19:20:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "titleZh": "泽连斯基警告英国称俄罗斯“恨你们”",
+      "summaryZh": "乌克兰总统泽连斯基在访问英国期间警告称，俄罗斯“恨你们”，并将加大混合攻击力度、瞄准金融市场。相关报道来自BBC World，聚焦欧洲地区。",
+      "category": "财经",
+      "regions": [
+        "英国",
+        "乌克兰",
+        "俄罗斯",
+        "欧洲"
+      ],
+      "heat": {
+        "score": 64,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+          "language": "en",
+          "publishedAt": "2026-12-07T07:41:57.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "titleZh": "美国国家安全局权衡限制人工智能驱动的密码学工作",
+      "summaryZh": "美国国家安全局正权衡对人工智能驱动的密码学工作施加限制。该消息在Hacker News上获得296分和289条评论，引发技术社区关注。",
+      "category": "科技",
+      "regions": [
+        "美国",
+        "全球"
+      ],
+      "heat": {
+        "score": 63,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内；Hacker News显示296分、289条评论。"
+      },
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+          "language": "en",
+          "publishedAt": "2026-12-06T20:29:13.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "titleZh": "美国公民称被以色列拘留，美国大使馆拒绝提供帮助",
+      "summaryZh": "一名美国天主教援助工作者莱克斯·普利奥特称，她在前往伯利恒途中被以色列官员拘留七小时。报道称美国大使馆拒绝提供帮助。",
+      "category": "国际",
+      "regions": [
+        "以色列",
+        "美国",
+        "中东"
+      ],
+      "heat": {
+        "score": 58,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/american-detained-by-israel-us-embassy-refused-to-help?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-06T02:28:16.000Z"
+          "publishedAt": "2026-12-07T02:42:51.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "titleZh": "冈比亚总统在激烈选举中赢得第三个任期",
+      "summaryZh": "冈比亚总统阿达马·巴罗在激烈选举中赢得第三个任期，以微弱优势击败主要对手、前副总统乌赛努·达博。尽管他此前曾承诺不寻求第三个任期，结果仍显示其胜选。",
+      "category": "政治",
+      "regions": [
+        "冈比亚",
+        "非洲"
+      ],
+      "heat": {
+        "score": 100,
+        "sourceCount": 3,
+        "regionCount": 2,
+        "reasonZh": "共有3个来源、2个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+          "language": "en",
+          "publishedAt": "2026-12-06T18:53:33.000Z"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/gambias-barrow-wins-third-term-despite-broken-term-limit-pledge?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-07T07:09:40.000Z"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/gambia-president-adama-barrow-wins-re-election/a-80153819?maca=en-rss-en-all-1573-rdf",
+          "language": "en",
+          "publishedAt": "2026-12-06T18:11:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "titleZh": "艾森科特成为以色列下一任总理仍面临哪些障碍",
+      "summaryZh": "加迪·艾森科特告诉以色列总统赫尔佐格，他已准备好组建政府，但仍有障碍需要克服。BBC分析称，他仍需面对议会投票等程序；DW介绍称这位前以色列国防军总长可能接任总理，但未必与内塔尼亚胡路线彻底不同。",
+      "category": "政治",
+      "regions": [
+        "以色列",
+        "中东"
+      ],
+      "heat": {
+        "score": 89,
+        "sourceCount": 2,
+        "regionCount": 1,
+        "reasonZh": "共有2个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+          "language": "en",
+          "publishedAt": "2026-12-06T22:51:59.000Z"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-next-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf",
+          "language": "en",
+          "publishedAt": "2026-12-06T19:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "titleZh": "美国参议院民主党领袖舒默将不在2028年寻求连任",
+      "summaryZh": "美国参议院民主党领袖查克·舒默表示不会在2028年寻求连任。报道称，他自1974年首次当选，并表示“这是我传递接力棒的时候”；其计划离任将开启纽约席位和参议院民主党领导层之争。",
+      "category": "政治",
+      "regions": [
+        "美国"
+      ],
+      "heat": {
+        "score": 86,
+        "sourceCount": 2,
+        "regionCount": 1,
+        "reasonZh": "共有2个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+          "language": "en",
+          "publishedAt": "2026-12-06T18:02:44.000Z"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/chuck-schumer-to-retire-from-us-senate-in-2029/a-80153184?maca=en-rss-en-all-1573-rdf",
+          "language": "en",
+          "publishedAt": "2026-12-06T15:55:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "titleZh": "塞内加尔抗议者要求欧盟签证更易获取",
+      "summaryZh": "塞内加尔抗议者要求政府向欧盟施压，使签证程序透明且更易获得。此前发生移民船悲剧，抗议者呼吁改善欧盟签证准入。",
+      "category": "政治",
+      "regions": [
+        "塞内加尔",
+        "欧盟",
+        "非洲",
+        "欧洲"
+      ],
+      "heat": {
+        "score": 65,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
+          "language": "en",
+          "publishedAt": "2026-12-07T07:11:13.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "titleZh": "艾森科特领导的以色列政府难给巴勒斯坦人带来改变希望",
+      "summaryZh": "分析人士称，由艾森科特领导的以色列新政府可能只是“受管理的占领”，对巴勒斯坦人带来的改变希望不大。报道认为，这一政府组建对巴勒斯坦人而言几乎没有希望。",
+      "category": "政治",
+      "regions": [
+        "以色列",
+        "巴勒斯坦",
+        "中东"
+      ],
+      "heat": {
+        "score": 64,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/7/an-eisenkot-israeli-govt-offers-little-hope-of-change-for-palestinians?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-07T07:47:59.000Z"
         }
       ]
     },
     {
       "rank": 10,
-      "titleZh": "冈比亚总统选举：巴罗寻求第三个任期",
-      "summaryZh": "冈比亚举行总统选举，现任总统阿达马·巴罗寻求第三个任期。民调显示他有望第三次胜选，尽管选民对通货膨胀和该国不稳定的电力供应日益担忧。",
-      "category": "财经",
+      "titleZh": "本-格维尔指责艾森科特与“恐怖支持者”联合",
+      "summaryZh": "以色列政治人物本-格维尔指责候任总理艾森科特与“恐怖支持者”联合组阁。报道称，这一指责针对艾森科特正在组建的政府。",
+      "category": "政治",
       "regions": [
-        "冈比亚"
+        "以色列",
+        "中东"
       ],
       "heat": {
-        "score": 61,
+        "score": 64,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "DW",
-          "url": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-all-1573-rdf",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/ben-gvir-accuses-eisenkot-of-joining-with-terror?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-06T05:56:00.000Z"
+          "publishedAt": "2026-12-07T07:26:23.000Z"
         }
       ]
     }
