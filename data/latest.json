@@ -1,276 +1,265 @@
 {
-  "generatedAt": "2026-12-08T10:59:25.403Z",
+  "generatedAt": "2026-12-09T11:36:05.457Z",
   "windowHours": 24,
   "timezone": "Asia/Shanghai",
   "status": "fresh",
   "events": [
     {
       "rank": 1,
-      "titleZh": "英国将于2027年5月起实施16岁以下社交媒体禁令",
-      "summaryZh": "英国政府宣布，从2027年5月起禁止16岁以下人群使用多个社交媒体平台。未合规平台可能面临最高达其合格全球营收10%的罚款。报道称多国已实施或正在考虑类似禁令。",
-      "category": "政治",
+      "titleZh": "Anthropic 阻止 Claude 被用于破解安全系统",
+      "summaryZh": "Anthropic 更新使用政策，禁止 Claude 研究新的破解广泛使用加密技术的方法，涉及对现有标准算法、后量子替代方案及安全通信协议设计的攻击。该限制适用于 Claude Opus 5.5、Fable 5.2 和 Mythos 5.2。BBC 报道称，科技巨头敦促组织加强网络安全措施，以应对 AI 攻击担忧。",
+      "category": "科技",
       "regions": [
-        "英国"
+        "欧洲",
+        "美洲"
       ],
       "heat": {
-        "score": 100,
+        "score": 98,
         "sourceCount": 2,
         "regionCount": 2,
-        "reasonZh": "共有2个来源、2个地区信号，且报道集中在过去24小时内。"
+        "reasonZh": "共有 2 个来源（BBC World、The Verge）、2 个地区信号，报道集中在过去 24 小时内。"
       },
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss",
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-12-08T03:26:32.000Z"
+          "publishedAt": "2026-12-09T09:49:37.000Z"
         },
         {
-          "name": "DW",
-          "url": "https://www.dw.com/en/uk-youth-social-media-ban-set-to-start-in-may/a-80164039?maca=en-rss-en-all-1573-rdf",
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
           "language": "en",
-          "publishedAt": "2026-12-08T08:04:00.000Z"
+          "publishedAt": "2026-12-08T21:31:00.000Z"
         }
       ]
     },
     {
       "rank": 2,
-      "titleZh": "黑客新闻讨论：人工智能“技能”是否已无关紧要？",
-      "summaryZh": "黑客新闻上一条题为“Ask HN: Is AI 'Skill' Irrelevant?”的帖子获得377分和338条评论。同集群另一篇“Beyond the Theorem Economy”获得97分和30条评论。两篇帖子均发布于过去24小时内。",
-      "category": "科技",
+      "titleZh": "马克龙要求努涅斯就 2027 年总统选举日期进行新一轮磋商",
+      "summaryZh": "法国总统马克龙已要求内政部长洛朗·努涅斯就 2027 年总统选举两轮投票的日期进行“新的磋商”。政府发言人称，努涅斯负责组织选举工作。",
+      "category": "政治",
       "regions": [
-        "全球"
+        "法国",
+        "欧洲"
       ],
       "heat": {
-        "score": 80,
+        "score": 73,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+        "reasonZh": "共有 1 个来源（France 24 Francais）、1 个地区信号，报道集中在过去 24 小时内。"
       },
       "sources": [
         {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50796504",
-          "language": "en",
-          "publishedAt": "2026-12-07T15:39:06.000Z"
-        },
-        {
-          "name": "Hacker News",
-          "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
-          "language": "en",
-          "publishedAt": "2026-12-07T23:56:19.000Z"
+          "name": "France 24 Francais",
+          "url": "https://www.france24.com/fr/france/20261209-france-pr%C3%A9sidentielle-2027-macron-a-demand%C3%A9-nu%C3%B1ez-nouvelles-consultations-sur-dates-%C3%A9lection",
+          "language": "fr",
+          "publishedAt": "2026-12-09T10:33:29.000Z"
         }
       ]
     },
     {
       "rank": 3,
-      "titleZh": "华尔街延长交易时间以吸引国际投资者",
-      "summaryZh": "美国五家证券交易所正推动每周五天、每天23小时交易。此举旨在吸引国际投资者。",
+      "titleZh": "美国对伊朗石油贸易实施新制裁：内容与目标",
+      "summaryZh": "美国对伊朗石油贸易实施新的制裁，华盛顿指认一个航运网络绕过其封锁走私伊朗石油。报道称，这些制裁针对该航运网络。",
       "category": "财经",
       "regions": [
-        "美国"
+        "美国",
+        "伊朗",
+        "中东"
       ],
       "heat": {
-        "score": 62,
+        "score": 63,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+        "reasonZh": "共有 1 个来源（Al Jazeera）、1 个地区信号，报道集中在过去 24 小时内。"
       },
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/wall-street-extends-trading-hours-in-appeal-to-international-investors?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-08T09:19:49.000Z"
+          "publishedAt": "2026-12-09T10:46:41.000Z"
         }
       ]
     },
     {
       "rank": 4,
-      "titleZh": "国际特赦组织表彰指责加沙“种族灭绝”的人士",
-      "summaryZh": "国际特赦组织将2026年“良心大使”奖授予多名指责以色列在加沙实施“种族灭绝”的人士。获奖者包括联合国巴勒斯坦事务特别报告员弗兰切斯卡·阿尔巴内塞和西班牙演员哈维尔·巴登。",
-      "category": "国际",
+      "titleZh": "曼城财务违规案：10 项最受关注的发现",
+      "summaryZh": "曼城在 115 项违反英超财务规则的指控中，除一项外其余均被裁定有罪。Al Jazeera 梳理了该事件中最受关注的 10 项发现。",
+      "category": "体育",
       "regions": [
-        "加沙地带",
-        "以色列"
+        "英国",
+        "欧洲"
       ],
       "heat": {
-        "score": 57,
+        "score": 59,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+        "reasonZh": "共有 1 个来源（Al Jazeera）、1 个地区信号，报道集中在过去 24 小时内。"
       },
       "sources": [
         {
-          "name": "France 24 Francais",
-          "url": "https://www.france24.com/fr/moyen-orient/20261208-amnesty-international-r%C3%A9compense-voix-d%C3%A9non%C3%A7ant-g%C3%A9nocide-gaza-israel",
-          "language": "fr",
-          "publishedAt": "2026-12-08T07:41:28.000Z"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/12/9/manchester-city-financial-breaches-scandal-top-10-interesting-findings?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-09T09:31:37.000Z"
         }
       ]
     },
     {
       "rank": 5,
-      "titleZh": "梅西称将“逐年”考虑足球未来",
-      "summaryZh": "梅西表示将在经历艰难时期后“逐年”考虑自己的足球未来。报道提到他今年7月率领阿根廷队打入世界杯决赛，次月父亲豪尔赫去世。",
-      "category": "体育",
+      "titleZh": "微软警告：世界在 AI 安全上已时日无多",
+      "summaryZh": "微软总裁布拉德·史密斯警告，世界在 AI 安全上已时日无多，不应等到发生“真正灾难性”事件才行动。他称“人类集体失去了对所创建 AI 的控制”，并呼吁迅速立法；报道还提到网络攻击速率上升、加密技术面临威胁。",
+      "category": "科技",
       "regions": [
-        "阿根廷"
+        "全球",
+        "欧洲",
+        "美洲"
       ],
       "heat": {
-        "score": 57,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+        "score": 92,
+        "sourceCount": 2,
+        "regionCount": 2,
+        "reasonZh": "共有 2 个来源（BBC World、The Verge）、2 个地区信号，报道集中在过去 24 小时内。"
       },
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2026/12/8/lionel-messi-argentina-football-future-inter-miami-major-league-soccer-mls?traffic_source=rss",
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-12-08T06:23:15.000Z"
+          "publishedAt": "2026-12-08T17:47:05.000Z"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+          "language": "en",
+          "publishedAt": "2026-12-08T18:21:20.000Z"
         }
       ]
     },
     {
       "rank": 6,
-      "titleZh": "美国防部准备在政府停摆时从欧洲撤军并暂停对乌援助",
-      "summaryZh": "若美国政府因预算僵局停摆，五角大楼准备从欧洲撤出驻军并暂停对乌克兰援助。报道称此举旨在施压民主党和共和党在12月11日截止日前达成预算协议。特朗普也警告政府停摆将导致对乌援助削减。",
-      "category": "政治",
-      "regions": [
-        "美国",
-        "欧洲",
-        "乌克兰"
-      ],
-      "heat": {
-        "score": 95,
-        "sourceCount": 2,
-        "regionCount": 1,
-        "reasonZh": "共有2个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-          "language": "en",
-          "publishedAt": "2026-12-08T10:21:37.000Z"
-        },
-        {
-          "name": "DW",
-          "url": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-rdf",
-          "language": "en",
-          "publishedAt": "2026-12-08T04:53:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "titleZh": "阿萨德倒台两年后叙利亚重建艰难",
-      "summaryZh": "阿萨德政权倒台两年后，叙利亚重建仍受经济凋敝和资金缺乏制约。大马士革郊区一些居民自行重建住房，但成千上万家庭仍无法返回家园。叙利亚总统艾哈迈德·沙拉阿承诺重建国家，“与所付出的牺牲相称”。",
-      "category": "政治",
-      "regions": [
-        "叙利亚"
-      ],
-      "heat": {
-        "score": 83,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "France 24 Francais",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-deux-ans-apr%C3%A8s-la-chute-d-assad-la-syrie-peine-toujours-%C3%A0-se-reconstruire",
-          "language": "fr",
-          "publishedAt": "2026-12-08T09:54:49.000Z"
-        },
-        {
-          "name": "France 24 Francais",
-          "url": "https://www.france24.com/fr/moyen-orient/20261208-pr%C3%A9sident-charaa-s-engage-reconstruire-syrie-deux-ans-apr%C3%A8s-chute-assad",
-          "language": "fr",
-          "publishedAt": "2026-12-08T08:53:02.000Z"
-        },
-        {
-          "name": "France 24 Francais",
-          "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261207-syrie-2-ans-apr%C3%A8s-assad-qu-est-ce-qui-a-vraiment-chang%C3%A9",
-          "language": "fr",
-          "publishedAt": "2026-12-07T23:37:14.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "titleZh": "Kindle电子书推出“作者笔记”功能",
-      "summaryZh": "亚马逊为Kindle电子书推出“作者笔记”功能，可在书中展示作者评论，例如最喜欢的引语或某个场景的灵感来源。首批支持该功能的包括科琳·胡佛、亚历克斯·迈克尔利德斯等作者的作品。该功能已在苹果Kindle应用以测试版上线，明年将登陆安卓应用。",
+      "titleZh": "英特尔 8087 芯片的对数算法与网络交换 ASIC 芯片讨论",
+      "summaryZh": "Hacker News 上，一篇帖子讨论英特尔 8087 芯片的对数算法，获得 73 分和 13 条评论。另一篇帖子讨论构建网络交换 ASIC 芯片，获得 78 分和 7 条评论。",
       "category": "科技",
       "regions": [
         "全球"
       ],
       "heat": {
-        "score": 79,
-        "sourceCount": 2,
+        "score": 81,
+        "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有2个来源、1个地区信号，且报道集中在过去24小时内。"
+        "reasonZh": "共有 1 个来源（Hacker News）、1 个地区信号，相关帖子集中在过去 24 小时内。"
       },
       "sources": [
         {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries",
+          "name": "Hacker News",
+          "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
           "language": "en",
-          "publishedAt": "2026-12-07T19:58:19.000Z"
+          "publishedAt": "2026-12-09T06:28:47.000Z"
         },
         {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/",
+          "name": "Hacker News",
+          "url": "https://essenceia.github.io/projects/expresso/",
           "language": "en",
-          "publishedAt": "2026-12-07T16:46:51.000Z"
+          "publishedAt": "2026-12-09T03:59:54.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "titleZh": "TikTok 成为澳大利亚社媒禁令下首家被罚公司",
+      "summaryZh": "TikTok 因被指违反针对 16 岁以下用户的限制，被澳大利亚罚款 18.4 万英镑。这是澳大利亚社交媒体禁令下首次有公司被罚款。",
+      "category": "政治",
+      "regions": [
+        "澳大利亚",
+        "欧洲"
+      ],
+      "heat": {
+        "score": 65,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有 1 个来源（BBC World）、1 个地区信号，报道集中在过去 24 小时内。"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+          "language": "en",
+          "publishedAt": "2026-12-09T11:01:36.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "titleZh": "伊朗外长阿拉格齐访问伊拉克，讨论边界、石油与库尔德团体",
+      "summaryZh": "相关报道关注伊朗外长阿拉格齐访问伊拉克，议题涉及边界、石油和库尔德团体。报道还提到在巴格达和埃尔比勒与伊拉克及库尔德官员举行会谈。",
+      "category": "政治",
+      "regions": [
+        "伊朗",
+        "伊拉克",
+        "中东"
+      ],
+      "heat": {
+        "score": 64,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有 1 个来源（Al Jazeera）、1 个地区信号，报道集中在过去 24 小时内。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/iran-fm-araghchis-iraq-visit-to-discuss-borders-oil-and-kurdish-groups?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-09T11:23:48.000Z"
         }
       ]
     },
     {
       "rank": 9,
-      "titleZh": "德国选择党在东部州接近执政",
-      "summaryZh": "德国东部萨克森-安哈尔特州议员举行关键投票，德国选择党接近组建其首个州政府。反对者正努力阻止德国选择党执政。",
+      "titleZh": "以色列议会将对新艾森科特政府进行信任投票",
+      "summaryZh": "以色列议会将于周四就新艾森科特政府举行信任投票。报道称，在数天紧张的跨党派谈判后，投票结果可能取决于一名议员。",
       "category": "政治",
       "regions": [
-        "德国"
+        "以色列",
+        "中东"
       ],
       "heat": {
-        "score": 65,
+        "score": 63,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+        "reasonZh": "共有 1 个来源（Al Jazeera）、1 个地区信号，报道集中在过去 24 小时内。"
       },
       "sources": [
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-08T10:06:54.000Z"
+          "publishedAt": "2026-12-09T09:51:31.000Z"
         }
       ]
     },
     {
       "rank": 10,
-      "titleZh": "肯尼亚法院裁定25亿美元美国卫生协议违宪",
-      "summaryZh": "肯尼亚法院裁定肯尼亚政府与美国达成的25亿美元卫生协议违宪。法院认定肯尼亚政府违反公众参与和数据保护规定。",
-      "category": "政治",
+      "titleZh": "医生就 AI 发出警告：有家庭将儿子死亡归咎于 ChatGPT",
+      "summaryZh": "有医生就 AI 风险发出警告，相关家庭将儿子的死亡归咎于 ChatGPT。该话题在 Hacker News 上获得 8 分和 6 条评论。",
+      "category": "科技",
       "regions": [
-        "肯尼亚",
-        "美国"
+        "全球"
       ],
       "heat": {
-        "score": 65,
+        "score": 63,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+        "reasonZh": "共有 1 个来源（Hacker News）、1 个地区信号，相关帖子集中在过去 24 小时内。"
       },
       "sources": [
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
+          "name": "Hacker News",
+          "url": "https://www.bbc.com/news/articles/cq33gp6jex61o",
           "language": "en",
-          "publishedAt": "2026-12-08T09:21:13.000Z"
+          "publishedAt": "2026-12-09T09:31:54.000Z"
         }
       ]
     }
