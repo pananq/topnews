@@ -1,265 +1,274 @@
 {
-  "generatedAt": "2026-12-09T11:36:05.457Z",
+  "generatedAt": "2026-12-10T14:33:01.033Z",
   "windowHours": 24,
   "timezone": "Asia/Shanghai",
   "status": "fresh",
   "events": [
     {
       "rank": 1,
-      "titleZh": "Anthropic 阻止 Claude 被用于破解安全系统",
-      "summaryZh": "Anthropic 更新使用政策，禁止 Claude 研究新的破解广泛使用加密技术的方法，涉及对现有标准算法、后量子替代方案及安全通信协议设计的攻击。该限制适用于 Claude Opus 5.5、Fable 5.2 和 Mythos 5.2。BBC 报道称，科技巨头敦促组织加强网络安全措施，以应对 AI 攻击担忧。",
-      "category": "科技",
+      "titleZh": "德国极右翼AfD在东部掌权后能做什么？",
+      "summaryZh": "德国选择党（AfD）公布了长篇宣言和执政百日行动计划。在萨克森-安哈特州，AfD任命了全男性内阁，其中多名新州部长有 neo-Nazi 背景或被指过去与极右翼极端组织有联系。专家称不满和匮乏感是推动德国极右翼势力上升的因素。",
+      "category": "政治",
       "regions": [
-        "欧洲",
-        "美洲"
+        "德国",
+        "欧洲"
       ],
       "heat": {
-        "score": 98,
-        "sourceCount": 2,
+        "score": 100,
+        "sourceCount": 3,
         "regionCount": 2,
-        "reasonZh": "共有 2 个来源（BBC World、The Verge）、2 个地区信号，报道集中在过去 24 小时内。"
+        "reasonZh": "共有3个来源、2个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-12-09T09:49:37.000Z"
+          "publishedAt": "2026-12-10T00:26:50.000Z"
         },
         {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/germanys-far-right-afd-now-has-a-state-government-whats-next?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-08T21:31:00.000Z"
+          "publishedAt": "2026-12-10T14:12:10.000Z"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/afd-in-saxony-anhalt-how-far-right-is-the-new-government/a-80183494?maca=en-rss-en-all-1573-rdf",
+          "language": "en",
+          "publishedAt": "2026-12-09T16:42:00.000Z"
         }
       ]
     },
     {
       "rank": 2,
-      "titleZh": "马克龙要求努涅斯就 2027 年总统选举日期进行新一轮磋商",
-      "summaryZh": "法国总统马克龙已要求内政部长洛朗·努涅斯就 2027 年总统选举两轮投票的日期进行“新的磋商”。政府发言人称，努涅斯负责组织选举工作。",
-      "category": "政治",
+      "titleZh": "英伟达将黄仁勋薪资降至1美元",
+      "summaryZh": "英伟达CEO黄仁勋将放弃奖金和新股票奖励直至2028年，其薪资在财年末前降至1美元。公司在一份8-K文件中宣布了这一调整，同时仍奖励其他高管。",
+      "category": "财经",
       "regions": [
-        "法国",
-        "欧洲"
+        "美国",
+        "全球"
       ],
       "heat": {
-        "score": 73,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源（France 24 Francais）、1 个地区信号，报道集中在过去 24 小时内。"
+        "score": 97,
+        "sourceCount": 2,
+        "regionCount": 2,
+        "reasonZh": "共有2个来源、2个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "France 24 Francais",
-          "url": "https://www.france24.com/fr/france/20261209-france-pr%C3%A9sidentielle-2027-macron-a-demand%C3%A9-nu%C3%B1ez-nouvelles-consultations-sur-dates-%C3%A9lection",
-          "language": "fr",
-          "publishedAt": "2026-12-09T10:33:29.000Z"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-10T10:35:26.000Z"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+          "language": "en",
+          "publishedAt": "2026-12-09T21:48:56.000Z"
         }
       ]
     },
     {
       "rank": 3,
-      "titleZh": "美国对伊朗石油贸易实施新制裁：内容与目标",
-      "summaryZh": "美国对伊朗石油贸易实施新的制裁，华盛顿指认一个航运网络绕过其封锁走私伊朗石油。报道称，这些制裁针对该航运网络。",
-      "category": "财经",
-      "regions": [
-        "美国",
-        "伊朗",
-        "中东"
-      ],
-      "heat": {
-        "score": 63,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源（Al Jazeera）、1 个地区信号，报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-09T10:46:41.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "titleZh": "曼城财务违规案：10 项最受关注的发现",
-      "summaryZh": "曼城在 115 项违反英超财务规则的指控中，除一项外其余均被裁定有罪。Al Jazeera 梳理了该事件中最受关注的 10 项发现。",
-      "category": "体育",
-      "regions": [
-        "英国",
-        "欧洲"
-      ],
-      "heat": {
-        "score": 59,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源（Al Jazeera）、1 个地区信号，报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2026/12/9/manchester-city-financial-breaches-scandal-top-10-interesting-findings?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-09T09:31:37.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "titleZh": "微软警告：世界在 AI 安全上已时日无多",
-      "summaryZh": "微软总裁布拉德·史密斯警告，世界在 AI 安全上已时日无多，不应等到发生“真正灾难性”事件才行动。他称“人类集体失去了对所创建 AI 的控制”，并呼吁迅速立法；报道还提到网络攻击速率上升、加密技术面临威胁。",
-      "category": "科技",
-      "regions": [
-        "全球",
-        "欧洲",
-        "美洲"
-      ],
-      "heat": {
-        "score": 92,
-        "sourceCount": 2,
-        "regionCount": 2,
-        "reasonZh": "共有 2 个来源（BBC World、The Verge）、2 个地区信号，报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-          "language": "en",
-          "publishedAt": "2026-12-08T17:47:05.000Z"
-        },
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-          "language": "en",
-          "publishedAt": "2026-12-08T18:21:20.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "titleZh": "英特尔 8087 芯片的对数算法与网络交换 ASIC 芯片讨论",
-      "summaryZh": "Hacker News 上，一篇帖子讨论英特尔 8087 芯片的对数算法，获得 73 分和 13 条评论。另一篇帖子讨论构建网络交换 ASIC 芯片，获得 78 分和 7 条评论。",
+      "titleZh": "一项为前沿人工智能提供联邦监管的法案",
+      "summaryZh": "Hacker News 上讨论一项关于为前沿人工智能提供联邦监管的法案（PDF）。该帖子获得389分和284条评论。",
       "category": "科技",
       "regions": [
         "全球"
       ],
       "heat": {
-        "score": 81,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源（Hacker News）、1 个地区信号，相关帖子集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
-          "language": "en",
-          "publishedAt": "2026-12-09T06:28:47.000Z"
-        },
-        {
-          "name": "Hacker News",
-          "url": "https://essenceia.github.io/projects/expresso/",
-          "language": "en",
-          "publishedAt": "2026-12-09T03:59:54.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "titleZh": "TikTok 成为澳大利亚社媒禁令下首家被罚公司",
-      "summaryZh": "TikTok 因被指违反针对 16 岁以下用户的限制，被澳大利亚罚款 18.4 万英镑。这是澳大利亚社交媒体禁令下首次有公司被罚款。",
-      "category": "政治",
-      "regions": [
-        "澳大利亚",
-        "欧洲"
-      ],
-      "heat": {
-        "score": 65,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源（BBC World）、1 个地区信号，报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-          "language": "en",
-          "publishedAt": "2026-12-09T11:01:36.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "titleZh": "伊朗外长阿拉格齐访问伊拉克，讨论边界、石油与库尔德团体",
-      "summaryZh": "相关报道关注伊朗外长阿拉格齐访问伊拉克，议题涉及边界、石油和库尔德团体。报道还提到在巴格达和埃尔比勒与伊拉克及库尔德官员举行会谈。",
-      "category": "政治",
-      "regions": [
-        "伊朗",
-        "伊拉克",
-        "中东"
-      ],
-      "heat": {
         "score": 64,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有 1 个来源（Al Jazeera）、1 个地区信号，报道集中在过去 24 小时内。"
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/9/iran-fm-araghchis-iraq-visit-to-discuss-borders-oil-and-kurdish-groups?traffic_source=rss",
+          "name": "Hacker News",
+          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
           "language": "en",
-          "publishedAt": "2026-12-09T11:23:48.000Z"
+          "publishedAt": "2026-12-10T04:24:35.000Z"
         }
       ]
     },
     {
-      "rank": 9,
-      "titleZh": "以色列议会将对新艾森科特政府进行信任投票",
-      "summaryZh": "以色列议会将于周四就新艾森科特政府举行信任投票。报道称，在数天紧张的跨党派谈判后，投票结果可能取决于一名议员。",
+      "rank": 4,
+      "titleZh": "研究：女足每5名球员中有1人代表国家队无报酬",
+      "summaryZh": "在FIFA筹备明年女足世界杯抽签之际，一项调查显示绝大多数球员仍对薪酬和条件不满，尤其是在国际赛事中。研究称，每5名球员中就有1人代表国家队参赛没有报酬。",
+      "category": "体育",
+      "regions": [
+        "全球"
+      ],
+      "heat": {
+        "score": 58,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/women-s-football-study-finds-1-in-5-players-unpaid-for-country/a-80188745?maca=en-rss-en-all-1573-rdf",
+          "language": "en",
+          "publishedAt": "2026-12-10T12:23:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "titleZh": "俄乌战争如何改变加里宁格勒的生活",
+      "summaryZh": "加里宁格勒长期被视为俄罗斯最“欧洲”的部分，但自俄罗斯全面入侵乌克兰以来，该地区日益孤立。社交媒体上，居民谈及恐惧和财务困难。",
+      "category": "国际",
+      "regions": [
+        "俄罗斯",
+        "欧洲"
+      ],
+      "heat": {
+        "score": 54,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-all-1573-rdf",
+          "language": "en",
+          "publishedAt": "2026-12-10T05:46:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "titleZh": "以色列议会预计批准新政府，艾森科特将接替内塔尼亚胡任总理",
+      "summaryZh": "加迪·艾森科特只需在周四的信任投票中获得简单多数，就能取代以色列任职时间最长的总理内塔尼亚胡。他在选举六周多后寻求信任投票，以组建少数政府。",
       "category": "政治",
       "regions": [
         "以色列",
         "中东"
       ],
       "heat": {
-        "score": 63,
+        "score": 100,
+        "sourceCount": 2,
+        "regionCount": 2,
+        "reasonZh": "共有2个来源、2个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+          "language": "en",
+          "publishedAt": "2026-12-10T05:49:20.000Z"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-10T12:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "titleZh": "哥伦比亚总统称其直升机遭无人机袭击，一名女子死亡",
+      "summaryZh": "哥伦比亚总统阿贝拉多·德拉埃斯普列利亚称其直升机成为“恐怖袭击”目标。一架无人机在帕斯托撞入一所房屋，导致一名女子死亡、另一人受伤。美国国务卿马尔科·卢比奥表达了关切。",
+      "category": "政治",
+      "regions": [
+        "哥伦比亚",
+        "拉丁美洲"
+      ],
+      "heat": {
+        "score": 90,
+        "sourceCount": 2,
+        "regionCount": 1,
+        "reasonZh": "共有2个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+          "language": "en",
+          "publishedAt": "2026-12-10T06:07:39.000Z"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-all-1573-rdf",
+          "language": "en",
+          "publishedAt": "2026-12-10T04:04:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "titleZh": "英国围绕BBC资金的“奈飞税”争议是什么？",
+      "summaryZh": "BBC面临资金危机，英国政府提出解决该广播机构资金短缺的计划。争议焦点是所谓的“奈飞税”。",
+      "category": "政治",
+      "regions": [
+        "英国"
+      ],
+      "heat": {
+        "score": 64,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有 1 个来源（Al Jazeera）、1 个地区信号，报道集中在过去 24 小时内。"
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2026/12/10/what-is-the-netflix-tax-row-brewing-in-the-uk-over-bbc-funding?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-09T09:51:31.000Z"
+          "publishedAt": "2026-12-10T14:09:42.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "titleZh": "黎巴嫩抗议直播：真主党支持者在贝鲁特街头示威",
+      "summaryZh": "真主党支持者在首都贝鲁特街头示威，称这是一场针对政府的“生存性”斗争。",
+      "category": "政治",
+      "regions": [
+        "黎巴嫩",
+        "中东"
+      ],
+      "heat": {
+        "score": 64,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/lebanon-protests-live-hezbollah-supporters-take-to-the-streets-of-beirut?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-10T14:04:49.000Z"
         }
       ]
     },
     {
       "rank": 10,
-      "titleZh": "医生就 AI 发出警告：有家庭将儿子死亡归咎于 ChatGPT",
-      "summaryZh": "有医生就 AI 风险发出警告，相关家庭将儿子的死亡归咎于 ChatGPT。该话题在 Hacker News 上获得 8 分和 6 条评论。",
-      "category": "科技",
+      "titleZh": "美乌紧张关系加剧的背后是什么？",
+      "summaryZh": "乌克兰总统泽连斯基认为特朗普没有结束战争的“意愿”，而这位美国领导人正与俄罗斯走近。",
+      "category": "政治",
       "regions": [
-        "全球"
+        "美国",
+        "乌克兰",
+        "俄罗斯"
       ],
       "heat": {
-        "score": 63,
+        "score": 64,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有 1 个来源（Hacker News）、1 个地区信号，相关帖子集中在过去 24 小时内。"
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "Hacker News",
-          "url": "https://www.bbc.com/news/articles/cq33gp6jex61o",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/whats-behind-growing-us-ukraine-tensions?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-09T09:31:54.000Z"
+          "publishedAt": "2026-12-10T13:47:01.000Z"
         }
       ]
     }
