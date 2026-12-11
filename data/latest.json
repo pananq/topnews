@@ -1,152 +1,17 @@
 {
-  "generatedAt": "2026-12-10T14:33:01.033Z",
+  "generatedAt": "2026-12-11T15:17:32.916Z",
   "windowHours": 24,
   "timezone": "Asia/Shanghai",
   "status": "fresh",
   "events": [
     {
       "rank": 1,
-      "titleZh": "德国极右翼AfD在东部掌权后能做什么？",
-      "summaryZh": "德国选择党（AfD）公布了长篇宣言和执政百日行动计划。在萨克森-安哈特州，AfD任命了全男性内阁，其中多名新州部长有 neo-Nazi 背景或被指过去与极右翼极端组织有联系。专家称不满和匮乏感是推动德国极右翼势力上升的因素。",
-      "category": "政治",
-      "regions": [
-        "德国",
-        "欧洲"
-      ],
-      "heat": {
-        "score": 100,
-        "sourceCount": 3,
-        "regionCount": 2,
-        "reasonZh": "共有3个来源、2个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
-          "language": "en",
-          "publishedAt": "2026-12-10T00:26:50.000Z"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/10/germanys-far-right-afd-now-has-a-state-government-whats-next?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-10T14:12:10.000Z"
-        },
-        {
-          "name": "DW",
-          "url": "https://www.dw.com/en/afd-in-saxony-anhalt-how-far-right-is-the-new-government/a-80183494?maca=en-rss-en-all-1573-rdf",
-          "language": "en",
-          "publishedAt": "2026-12-09T16:42:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "titleZh": "英伟达将黄仁勋薪资降至1美元",
-      "summaryZh": "英伟达CEO黄仁勋将放弃奖金和新股票奖励直至2028年，其薪资在财年末前降至1美元。公司在一份8-K文件中宣布了这一调整，同时仍奖励其他高管。",
-      "category": "财经",
-      "regions": [
-        "美国",
-        "全球"
-      ],
-      "heat": {
-        "score": 97,
-        "sourceCount": 2,
-        "regionCount": 2,
-        "reasonZh": "共有2个来源、2个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-10T10:35:26.000Z"
-        },
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-          "language": "en",
-          "publishedAt": "2026-12-09T21:48:56.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "titleZh": "一项为前沿人工智能提供联邦监管的法案",
-      "summaryZh": "Hacker News 上讨论一项关于为前沿人工智能提供联邦监管的法案（PDF）。该帖子获得389分和284条评论。",
-      "category": "科技",
-      "regions": [
-        "全球"
-      ],
-      "heat": {
-        "score": 64,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-          "language": "en",
-          "publishedAt": "2026-12-10T04:24:35.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "titleZh": "研究：女足每5名球员中有1人代表国家队无报酬",
-      "summaryZh": "在FIFA筹备明年女足世界杯抽签之际，一项调查显示绝大多数球员仍对薪酬和条件不满，尤其是在国际赛事中。研究称，每5名球员中就有1人代表国家队参赛没有报酬。",
-      "category": "体育",
-      "regions": [
-        "全球"
-      ],
-      "heat": {
-        "score": 58,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "DW",
-          "url": "https://www.dw.com/en/women-s-football-study-finds-1-in-5-players-unpaid-for-country/a-80188745?maca=en-rss-en-all-1573-rdf",
-          "language": "en",
-          "publishedAt": "2026-12-10T12:23:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "titleZh": "俄乌战争如何改变加里宁格勒的生活",
-      "summaryZh": "加里宁格勒长期被视为俄罗斯最“欧洲”的部分，但自俄罗斯全面入侵乌克兰以来，该地区日益孤立。社交媒体上，居民谈及恐惧和财务困难。",
-      "category": "国际",
-      "regions": [
-        "俄罗斯",
-        "欧洲"
-      ],
-      "heat": {
-        "score": 54,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "DW",
-          "url": "https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-all-1573-rdf",
-          "language": "en",
-          "publishedAt": "2026-12-10T05:46:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "titleZh": "以色列议会预计批准新政府，艾森科特将接替内塔尼亚胡任总理",
-      "summaryZh": "加迪·艾森科特只需在周四的信任投票中获得简单多数，就能取代以色列任职时间最长的总理内塔尼亚胡。他在选举六周多后寻求信任投票，以组建少数政府。",
+      "titleZh": "特朗普祝贺以色列新总理艾森科特，内塔尼亚胡誓言继续抗争",
+      "summaryZh": "以色列新政府上台并取代内塔尼亚胡后，美国总统特朗普祝贺加迪·艾森科特，并邀请其访问白宫。被赶下台的内塔尼亚胡呼吁针对艾森科特举行抗议，并誓言推翻其所称“邪恶、左翼且危险”的政府。",
       "category": "政治",
       "regions": [
         "以色列",
+        "美国",
         "中东"
       ],
       "heat": {
@@ -158,26 +23,26 @@
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-12-10T05:49:20.000Z"
+          "publishedAt": "2026-12-11T11:40:39.000Z"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-10T12:30:00.000Z"
+          "publishedAt": "2026-12-11T11:26:09.000Z"
         }
       ]
     },
     {
-      "rank": 7,
-      "titleZh": "哥伦比亚总统称其直升机遭无人机袭击，一名女子死亡",
-      "summaryZh": "哥伦比亚总统阿贝拉多·德拉埃斯普列利亚称其直升机成为“恐怖袭击”目标。一架无人机在帕斯托撞入一所房屋，导致一名女子死亡、另一人受伤。美国国务卿马尔科·卢比奥表达了关切。",
-      "category": "政治",
+      "rank": 2,
+      "titleZh": "黄仁勋作证激怒美国议员，英伟达承诺改革芯片销售",
+      "summaryZh": "英伟达的黄仁勋向美国议员作证，尽管承诺改革公司芯片销售，仍引发议员不满。此前他承认公司AI芯片被走私到中国，加剧了国家安全担忧。英伟达称计划保留部分海外供应AI系统的所有权以追踪使用者，但议员仍追问先进芯片如何流入中国。",
+      "category": "科技",
       "regions": [
-        "哥伦比亚",
-        "拉丁美洲"
+        "美国",
+        "中国"
       ],
       "heat": {
         "score": 90,
@@ -188,25 +53,155 @@
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-12-10T06:07:39.000Z"
+          "publishedAt": "2026-12-11T11:15:53.000Z"
         },
         {
           "name": "DW",
-          "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-all-1573-rdf",
+          "url": "https://www.dw.com/en/us-lawmakers-blast-nvidia-as-it-outlines-new-chip-controls/a-80196000?maca=en-rss-en-all-1573-rdf",
           "language": "en",
-          "publishedAt": "2026-12-10T04:04:00.000Z"
+          "publishedAt": "2026-12-11T04:43:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "titleZh": "中国希望在特朗普的G20峰会上实现什么？",
+      "summaryZh": "下周在迈阿密举行的G20峰会将为中国提供一个重要舞台，以突出其对全球经济秩序未来的愿景。报道关注中国在此次峰会上的目标。",
+      "category": "财经",
+      "regions": [
+        "中国",
+        "美国"
+      ],
+      "heat": {
+        "score": 61,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/what-does-china-want-to-achieve-at-trump-s-g20-summit/a-80200191?maca=en-rss-en-all-1573-rdf",
+          "language": "en",
+          "publishedAt": "2026-12-11T13:29:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "titleZh": "曼城主帅马雷斯卡在重逢切尔西前避谈离任",
+      "summaryZh": "曼城将在英超对阵切尔西，曼城主帅恩佐·马雷斯卡在赛前无法详谈他在切尔西经历的“最糟糕的48小时”。报道称他避谈离开切尔西的话题。",
+      "category": "体育",
+      "regions": [
+        "英国"
+      ],
+      "heat": {
+        "score": 60,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/12/11/man-city-boss-maresca-cannot-speak-about-chelsea-exit-ahead-of-reunion?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-11T14:03:39.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "titleZh": "刚果（金）埃博拉疫苗候选带来希望",
+      "summaryZh": "在刚果民主共和国，埃博拉疫情未见放缓迹象，世界卫生组织呼吁该国南部停火六个月，以便卫生团队组织应对。与此同时，疫苗候选相关进展带来希望。",
+      "category": "国际",
+      "regions": [
+        "刚果民主共和国",
+        "非洲"
+      ],
+      "heat": {
+        "score": 58,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "France 24 Francais",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261211-ebola-l-espoir-des-candidats-vaccins-en-rdc",
+          "language": "fr",
+          "publishedAt": "2026-12-11T14:19:30.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "titleZh": "你的儿子是开源AI黑客吗？开源AI模型永久档案引关注",
+      "summaryZh": "Hacker News讨论“你的儿子是开源AI黑客吗？”以及OpenFace开源AI模型永久档案。两条帖子分别获得774分、140条评论和219分、58条评论，反映社区对开源AI与模型存档的关注。",
+      "category": "科技",
+      "regions": [
+        "全球"
+      ],
+      "heat": {
+        "score": 86,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个全球地区信号，且报道集中在过去24小时内；两条帖子互动量较高。"
+      },
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+          "language": "en",
+          "publishedAt": "2026-12-11T05:00:21.000Z"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://openface.co/",
+          "language": "en",
+          "publishedAt": "2026-12-11T08:57:01.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "titleZh": "Hacker News关注“不安全AI机构”与语音AI情商基准",
+      "summaryZh": "Hacker News帖子“幕后：不安全的AI机构”引发讨论，另一条Show HN介绍Cekura用于评测语音AI的情商。两条内容分别获得20分、12条评论和78分、41条评论。",
+      "category": "科技",
+      "regions": [
+        "全球"
+      ],
+      "heat": {
+        "score": 71,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个全球地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.axios.com/2026/12/10/ai-nsa-safety-offices",
+          "language": "en",
+          "publishedAt": "2026-12-10T19:12:12.000Z"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50840628",
+          "language": "en",
+          "publishedAt": "2026-12-10T16:47:56.000Z"
         }
       ]
     },
     {
       "rank": 8,
-      "titleZh": "英国围绕BBC资金的“奈飞税”争议是什么？",
-      "summaryZh": "BBC面临资金危机，英国政府提出解决该广播机构资金短缺的计划。争议焦点是所谓的“奈飞税”。",
+      "titleZh": "加纳总统称“殖民统治时代已经结束”，呼吁非洲受益于自身矿产财富",
+      "summaryZh": "加纳总统约翰·马哈马表示“殖民统治时代已经结束”，并敦促非洲从自身矿产财富中获益。",
       "category": "政治",
       "regions": [
-        "英国"
+        "加纳",
+        "非洲"
       ],
       "heat": {
         "score": 64,
@@ -217,58 +212,55 @@
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/10/what-is-the-netflix-tax-row-brewing-in-the-uk-over-bbc-funding?traffic_source=rss",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/the-era-of-colonial-domination-is-over-says-ghanas-president?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-10T14:09:42.000Z"
+          "publishedAt": "2026-12-11T14:55:38.000Z"
         }
       ]
     },
     {
       "rank": 9,
-      "titleZh": "黎巴嫩抗议直播：真主党支持者在贝鲁特街头示威",
-      "summaryZh": "真主党支持者在首都贝鲁特街头示威，称这是一场针对政府的“生存性”斗争。",
-      "category": "政治",
+      "titleZh": "更新8月风险报告中的对齐与AI研发风险评估",
+      "summaryZh": "Hacker News帖子讨论更新自8月风险报告中的AI对齐与AI研发风险评估，获得104分和83条评论。",
+      "category": "科技",
       "regions": [
-        "黎巴嫩",
-        "中东"
+        "全球"
       ],
       "heat": {
         "score": 64,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+        "reasonZh": "共有1个来源、1个全球地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/lebanon-protests-live-hezbollah-supporters-take-to-the-streets-of-beirut?traffic_source=rss",
+          "name": "Hacker News",
+          "url": "https://www.anthropic.com/news/risk-report-updates",
           "language": "en",
-          "publishedAt": "2026-12-10T14:04:49.000Z"
+          "publishedAt": "2026-12-11T09:13:04.000Z"
         }
       ]
     },
     {
       "rank": 10,
-      "titleZh": "美乌紧张关系加剧的背后是什么？",
-      "summaryZh": "乌克兰总统泽连斯基认为特朗普没有结束战争的“意愿”，而这位美国领导人正与俄罗斯走近。",
-      "category": "政治",
+      "titleZh": "如何用AI制作真正的像素艺术游戏",
+      "summaryZh": "Hacker News帖子介绍如何借助AI制作真正的像素艺术游戏，获得218分和123条评论。",
+      "category": "科技",
       "regions": [
-        "美国",
-        "乌克兰",
-        "俄罗斯"
+        "全球"
       ],
       "heat": {
-        "score": 64,
+        "score": 63,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+        "reasonZh": "共有1个来源、1个全球地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/10/whats-behind-growing-us-ukraine-tensions?traffic_source=rss",
+          "name": "Hacker News",
+          "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
           "language": "en",
-          "publishedAt": "2026-12-10T13:47:01.000Z"
+          "publishedAt": "2026-12-11T06:19:26.000Z"
         }
       ]
     }
