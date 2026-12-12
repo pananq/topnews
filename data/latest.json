@@ -1,266 +1,264 @@
 {
-  "generatedAt": "2026-12-11T15:17:32.916Z",
+  "generatedAt": "2026-12-12T14:53:08.750Z",
   "windowHours": 24,
   "timezone": "Asia/Shanghai",
-  "status": "fresh",
+  "status": "partial",
   "events": [
     {
       "rank": 1,
-      "titleZh": "特朗普祝贺以色列新总理艾森科特，内塔尼亚胡誓言继续抗争",
-      "summaryZh": "以色列新政府上台并取代内塔尼亚胡后，美国总统特朗普祝贺加迪·艾森科特，并邀请其访问白宫。被赶下台的内塔尼亚胡呼吁针对艾森科特举行抗议，并誓言推翻其所称“邪恶、左翼且危险”的政府。",
+      "titleZh": "乌克兰战争：圣诞节停火谈判进行中",
+      "summaryZh": "乌克兰总统泽连斯基12月12日表示支持在待商定日期实施圣诞节停火。美国总统与克里姆林宫称，俄罗斯总统普京同意在年底节日期间沿整个接触线实施两次短时间停火，并交换囚犯；特朗普称停火分别为12月31日至1月2日、1月6日至8日。",
       "category": "政治",
       "regions": [
-        "以色列",
+        "乌克兰",
+        "俄罗斯",
         "美国",
-        "中东"
+        "欧洲"
       ],
       "heat": {
-        "score": 100,
-        "sourceCount": 2,
-        "regionCount": 2,
-        "reasonZh": "共有2个来源、2个地区信号，且报道集中在过去24小时内。"
+        "score": 70,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "France 24 同一事件有两篇报道，共 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
       },
       "sources": [
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-          "language": "en",
-          "publishedAt": "2026-12-11T11:40:39.000Z"
+          "name": "France 24 Francais",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-guerre-en-ukraine-tr%C3%AAves-de-no%C3%ABl-en-discussion",
+          "language": "fr",
+          "publishedAt": "2026-12-12T10:20:32.000Z"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-11T11:26:09.000Z"
+          "name": "France 24 Francais",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-guerre-en-ukraine-des-tr%C3%AAves-pour-les-f%C3%AAtes-et-un-%C3%A9change-de-prisonniers-en-discussion",
+          "language": "fr",
+          "publishedAt": "2026-12-12T06:40:40.000Z"
         }
       ]
     },
     {
       "rank": 2,
-      "titleZh": "黄仁勋作证激怒美国议员，英伟达承诺改革芯片销售",
-      "summaryZh": "英伟达的黄仁勋向美国议员作证，尽管承诺改革公司芯片销售，仍引发议员不满。此前他承认公司AI芯片被走私到中国，加剧了国家安全担忧。英伟达称计划保留部分海外供应AI系统的所有权以追踪使用者，但议员仍追问先进芯片如何流入中国。",
+      "titleZh": "第二条科技要闻",
+      "summaryZh": "自动摘要：该事件已有来源报道。当前保留来源链接供继续阅读。",
       "category": "科技",
       "regions": [
-        "美国",
-        "中国"
+        "全球"
       ],
       "heat": {
-        "score": 90,
-        "sourceCount": 2,
+        "score": 64,
+        "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有2个来源、1个地区信号，且报道集中在过去24小时内。"
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
       },
       "sources": [
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+          "name": "Hacker News",
+          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
           "language": "en",
-          "publishedAt": "2026-12-11T11:15:53.000Z"
-        },
-        {
-          "name": "DW",
-          "url": "https://www.dw.com/en/us-lawmakers-blast-nvidia-as-it-outlines-new-chip-controls/a-80196000?maca=en-rss-en-all-1573-rdf",
-          "language": "en",
-          "publishedAt": "2026-12-11T04:43:00.000Z"
+          "publishedAt": "2026-12-12T06:09:21.000Z"
         }
       ]
     },
     {
       "rank": 3,
-      "titleZh": "中国希望在特朗普的G20峰会上实现什么？",
-      "summaryZh": "下周在迈阿密举行的G20峰会将为中国提供一个重要舞台，以突出其对全球经济秩序未来的愿景。报道关注中国在此次峰会上的目标。",
+      "titleZh": "德黑兰反击美国借能源短缺嘲讽伊朗",
+      "summaryZh": "伊朗政府称，华盛顿乐见全面经济惩罚对伊朗民众造成“残酷”影响。此前美国就伊朗能源短缺和停电问题嘲讽伊朗。",
       "category": "财经",
       "regions": [
-        "中国",
-        "美国"
+        "伊朗",
+        "美国",
+        "中东"
       ],
       "heat": {
-        "score": 61,
+        "score": 62,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+        "reasonZh": "Al Jazeera 共 1 个来源、1 个中东地区信号，且报道集中在过去 24 小时内。"
       },
       "sources": [
         {
-          "name": "DW",
-          "url": "https://www.dw.com/en/what-does-china-want-to-achieve-at-trump-s-g20-summit/a-80200191?maca=en-rss-en-all-1573-rdf",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/12/tehran-hits-back-after-us-taunts-iran-over-energy-shortages-and-blackouts?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-11T13:29:00.000Z"
+          "publishedAt": "2026-12-12T13:23:02.000Z"
         }
       ]
     },
     {
       "rank": 4,
-      "titleZh": "曼城主帅马雷斯卡在重逢切尔西前避谈离任",
-      "summaryZh": "曼城将在英超对阵切尔西，曼城主帅恩佐·马雷斯卡在赛前无法详谈他在切尔西经历的“最糟糕的48小时”。报道称他避谈离开切尔西的话题。",
-      "category": "体育",
+      "titleZh": "俄乌同意节日停火：能否维持？",
+      "summaryZh": "莫斯科和基辅支持两次短暂停火以及3404人换囚，此前特朗普与普京和泽连斯基通话。报道质疑停火能否维持。",
+      "category": "国际",
       "regions": [
-        "英国"
+        "俄罗斯",
+        "乌克兰",
+        "美国"
       ],
       "heat": {
         "score": 60,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+        "reasonZh": "Al Jazeera 共 1 个来源、1 个中东地区信号，且报道集中在过去 24 小时内。"
       },
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2026/12/11/man-city-boss-maresca-cannot-speak-about-chelsea-exit-ahead-of-reunion?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-11T14:03:39.000Z"
+          "publishedAt": "2026-12-12T12:14:09.000Z"
         }
       ]
     },
     {
       "rank": 5,
-      "titleZh": "刚果（金）埃博拉疫苗候选带来希望",
-      "summaryZh": "在刚果民主共和国，埃博拉疫情未见放缓迹象，世界卫生组织呼吁该国南部停火六个月，以便卫生团队组织应对。与此同时，疫苗候选相关进展带来希望。",
-      "category": "国际",
+      "titleZh": "曼城对阵切尔西直播：英超联赛",
+      "summaryZh": "Al Jazeera 提供曼城对切尔西的英超文字直播，包含赛前动态和球队消息。哈兰德出战受到关注。",
+      "category": "体育",
       "regions": [
-        "刚果民主共和国",
-        "非洲"
+        "英国",
+        "欧洲"
       ],
       "heat": {
-        "score": 58,
+        "score": 60,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+        "reasonZh": "Al Jazeera 共 1 个来源、1 个中东地区信号，且报道集中在过去 24 小时内。"
       },
       "sources": [
         {
-          "name": "France 24 Francais",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261211-ebola-l-espoir-des-candidats-vaccins-en-rdc",
-          "language": "fr",
-          "publishedAt": "2026-12-11T14:19:30.000Z"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/12/manchester-city-vs-chelsea-live-premier-league?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-12T14:15:40.000Z"
         }
       ]
     },
     {
       "rank": 6,
-      "titleZh": "你的儿子是开源AI黑客吗？开源AI模型永久档案引关注",
-      "summaryZh": "Hacker News讨论“你的儿子是开源AI黑客吗？”以及OpenFace开源AI模型永久档案。两条帖子分别获得774分、140条评论和219分、58条评论，反映社区对开源AI与模型存档的关注。",
-      "category": "科技",
+      "titleZh": "前加泰罗尼亚主席流亡返西后再次呼吁独立",
+      "summaryZh": "卡莱斯·普伊格德蒙特在流亡后返回西班牙，再次呼吁加泰罗尼亚独立。他2017年因加泰罗尼亚政府组织独立公投而逃往比利时以避免被捕。",
+      "category": "政治",
       "regions": [
-        "全球"
+        "西班牙",
+        "加泰罗尼亚",
+        "欧洲"
       ],
       "heat": {
-        "score": 86,
+        "score": 65,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有1个来源、1个全球地区信号，且报道集中在过去24小时内；两条帖子互动量较高。"
+        "reasonZh": "BBC World 共 1 个来源、1 个欧洲地区信号，且报道集中在过去 24 小时内。"
       },
       "sources": [
         {
-          "name": "Hacker News",
-          "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-12-11T05:00:21.000Z"
-        },
-        {
-          "name": "Hacker News",
-          "url": "https://openface.co/",
-          "language": "en",
-          "publishedAt": "2026-12-11T08:57:01.000Z"
+          "publishedAt": "2026-12-12T13:56:31.000Z"
         }
       ]
     },
     {
       "rank": 7,
-      "titleZh": "Hacker News关注“不安全AI机构”与语音AI情商基准",
-      "summaryZh": "Hacker News帖子“幕后：不安全的AI机构”引发讨论，另一条Show HN介绍Cekura用于评测语音AI的情商。两条内容分别获得20分、12条评论和78分、41条评论。",
-      "category": "科技",
+      "titleZh": "加沙医生救下空袭中丧生母亲产下的婴儿",
+      "summaryZh": "加沙医生从一名在以色列空袭中丧生的母亲体内接生并救下婴儿。报道称，最新袭击打破了人们对以色列新总理加迪·艾森科特上任的谨慎乐观。",
+      "category": "政治",
       "regions": [
-        "全球"
+        "加沙",
+        "以色列",
+        "中东"
       ],
       "heat": {
-        "score": 71,
+        "score": 64,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有1个来源、1个全球地区信号，且报道集中在过去24小时内。"
+        "reasonZh": "BBC World 共 1 个来源、1 个欧洲地区信号，且报道集中在过去 24 小时内。"
       },
       "sources": [
         {
-          "name": "Hacker News",
-          "url": "https://www.axios.com/2026/12/10/ai-nsa-safety-offices",
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-12-10T19:12:12.000Z"
-        },
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50840628",
-          "language": "en",
-          "publishedAt": "2026-12-10T16:47:56.000Z"
+          "publishedAt": "2026-12-12T12:44:39.000Z"
         }
       ]
     },
     {
       "rank": 8,
-      "titleZh": "加纳总统称“殖民统治时代已经结束”，呼吁非洲受益于自身矿产财富",
-      "summaryZh": "加纳总统约翰·马哈马表示“殖民统治时代已经结束”，并敦促非洲从自身矿产财富中获益。",
+      "titleZh": "伊拉克否认寻求购买俄罗斯S-400防空系统",
+      "summaryZh": "伊拉克称相关报道“毫无根据”。此前美国总统特朗普暗示，伊拉克正“考虑”从土耳其购买该系统。",
       "category": "政治",
       "regions": [
-        "加纳",
-        "非洲"
+        "伊拉克",
+        "美国",
+        "土耳其",
+        "俄罗斯",
+        "中东"
       ],
       "heat": {
         "score": 64,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+        "reasonZh": "Al Jazeera 共 1 个来源、1 个中东地区信号，且报道集中在过去 24 小时内。"
       },
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/the-era-of-colonial-domination-is-over-says-ghanas-president?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2026/12/12/iraq-denies-it-is-seeking-to-buy-russian-s-400-air-defences?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-11T14:55:38.000Z"
+          "publishedAt": "2026-12-12T14:39:43.000Z"
         }
       ]
     },
     {
       "rank": 9,
-      "titleZh": "更新8月风险报告中的对齐与AI研发风险评估",
-      "summaryZh": "Hacker News帖子讨论更新自8月风险报告中的AI对齐与AI研发风险评估，获得104分和83条评论。",
-      "category": "科技",
+      "titleZh": "英国淡化中国有关新军事关系的说法：意味着什么",
+      "summaryZh": "英国淡化中国关于新军事关系的暗示。尽管前首相基尔·斯塔默努力修复关系，英中之间仍存在多个痛点。",
+      "category": "政治",
       "regions": [
-        "全球"
+        "英国",
+        "中国",
+        "欧洲",
+        "亚洲"
       ],
       "heat": {
         "score": 64,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有1个来源、1个全球地区信号，且报道集中在过去24小时内。"
+        "reasonZh": "Al Jazeera 共 1 个来源、1 个中东地区信号，且报道集中在过去 24 小时内。"
       },
       "sources": [
         {
-          "name": "Hacker News",
-          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/uk-downplays-chinas-claims-of-new-military-ties-what-that-means?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-11T09:13:04.000Z"
+          "publishedAt": "2026-12-12T13:51:50.000Z"
         }
       ]
     },
     {
       "rank": 10,
-      "titleZh": "如何用AI制作真正的像素艺术游戏",
-      "summaryZh": "Hacker News帖子介绍如何借助AI制作真正的像素艺术游戏，获得218分和123条评论。",
-      "category": "科技",
+      "titleZh": "加拿大寻求改善对印关系，部分锡克教徒感到“被背叛”",
+      "summaryZh": "在加拿大萨里，印裔加拿大人再次就批评印度政府人士的安全保障展开辩论。部分锡克教徒对加拿大寻求改善与印度关系感到“被背叛”。",
+      "category": "政治",
       "regions": [
-        "全球"
+        "加拿大",
+        "印度",
+        "北美",
+        "南亚"
       ],
       "heat": {
-        "score": 63,
+        "score": 64,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有1个来源、1个全球地区信号，且报道集中在过去24小时内。"
+        "reasonZh": "Al Jazeera 共 1 个来源、1 个中东地区信号，且报道集中在过去 24 小时内。"
       },
       "sources": [
         {
-          "name": "Hacker News",
-          "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/12/sense-of-betrayal-for-some-sikhs-as-canada-seeks-to-improve-india-ties?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-11T06:19:26.000Z"
+          "publishedAt": "2026-12-12T13:42:38.000Z"
         }
       ]
     }
