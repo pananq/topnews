@@ -1,264 +1,260 @@
 {
-  "generatedAt": "2026-12-13T13:33:11.456Z",
+  "generatedAt": "2026-12-14T14:22:49.864Z",
   "windowHours": 24,
   "timezone": "Asia/Shanghai",
   "status": "fresh",
   "events": [
     {
       "rank": 1,
-      "titleZh": "加拿大与印度将削减或取消大部分双边关税，卡尼表示",
-      "summaryZh": "加拿大和印度领导人表示，双方已成功结束贸易协议谈判。报道称，这项自由贸易协定将削减或取消约95%贸易的关税。",
-      "category": "财经",
+      "titleZh": "特朗普在迈阿密附近主办G20峰会，接待世界领导人",
+      "summaryZh": "美国总统特朗普准备在佛罗里达州的高尔夫度假村接待多位世界领导人，参加G20峰会。峰会定位为经济议题，但伊朗和乌克兰战争以及贸易紧张局势可能主导会谈。",
+      "category": "政治",
       "regions": [
-        "加拿大",
-        "印度"
+        "美国",
+        "欧洲",
+        "中东",
+        "全球"
       ],
       "heat": {
-        "score": 87,
+        "score": 100,
         "sourceCount": 2,
-        "regionCount": 1,
-        "reasonZh": "共有 2 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+        "regionCount": 2,
+        "reasonZh": "共有2个来源、2个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-13T03:36:30.000Z"
+          "publishedAt": "2026-12-14T13:49:34.000Z"
         },
         {
           "name": "DW",
-          "url": "https://www.dw.com/en/india-canada-end-trade-talks-to-cut-tariffs-carney-says/live-80206533?maca=en-rss-en-all-1573-rdf",
+          "url": "https://www.dw.com/en/g20-world-leaders-double-down-on-diplomacy-before-summit-begins/live-80214236?maca=en-rss-en-all-1573-rdf",
           "language": "en",
-          "publishedAt": "2026-12-12T22:24:00.000Z"
+          "publishedAt": "2026-12-14T01:51:00.000Z"
         }
       ]
     },
     {
       "rank": 2,
-      "titleZh": "比利时首相因预算谈判失败辞职",
-      "summaryZh": "比利时首相巴特·德韦弗在数月预算谈判失败后辞职。报道称，他向国王菲利普递交政府辞呈，国王接受并指示联合政府继续处理事务。",
+      "titleZh": "Radio ga ga以模拟旋钮和电子墨水屏替代屏幕用于AI音频",
+      "summaryZh": "Hacker News上有帖子介绍Radio ga ga用模拟旋钮和电子墨水屏替代屏幕，用于AI音频设备。该帖获得22分、21条评论。",
+      "category": "科技",
+      "regions": [
+        "全球"
+      ],
+      "heat": {
+        "score": 65,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+          "language": "en",
+          "publishedAt": "2026-12-14T12:20:10.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "titleZh": "真主党支持者封锁黎巴嫩中央银行入口",
+      "summaryZh": "真主党支持者封锁了位于贝鲁特的黎巴嫩中央银行入口。",
+      "category": "财经",
+      "regions": [
+        "黎巴嫩",
+        "中东"
+      ],
+      "heat": {
+        "score": 63,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/hezbollah-supporters-block-access-to-lebanons-central-bank?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-14T13:56:38.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "titleZh": "乌干达一场足球比赛因判罚争议发生球员攻击裁判事件",
+      "summaryZh": "乌干达一场足球比赛中，因判罚争议，裁判与球员之间爆发冲突。",
+      "category": "体育",
+      "regions": [
+        "乌干达",
+        "非洲"
+      ],
+      "heat": {
+        "score": 59,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/players-attack-referee-at-a-uganda-match-over-a-decision-dispute?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-14T12:23:52.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "titleZh": "以色列新外长称加沙民众苦难是“人类悲剧”",
+      "summaryZh": "以色列新任外长亚伊尔·拉皮德在首次重要演讲中称，加沙巴勒斯坦人的处境是“人类悲剧”，并表示这“没有为以色列安全作出贡献”。另一篇报道称，拉皮德表示以色列将重置国际关系，新政府已开始接触盟友和邻国，欧盟对总理加迪·艾森科特的“重置”倡议表示赞赏。",
       "category": "政治",
       "regions": [
-        "比利时",
+        "以色列",
+        "加沙",
         "欧洲"
       ],
       "heat": {
         "score": 84,
         "sourceCount": 2,
         "regionCount": 1,
-        "reasonZh": "共有 2 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+        "reasonZh": "共有2个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-12-12T19:03:04.000Z"
+          "publishedAt": "2026-12-13T18:45:13.000Z"
         },
         {
           "name": "DW",
-          "url": "https://www.dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316?maca=en-rss-en-all-1573-rdf",
+          "url": "https://www.dw.com/en/foreign-minister-lapid-says-israel-will-reset-international-relations/a-80213988?maca=en-rss-en-all-1573-rdf",
           "language": "en",
-          "publishedAt": "2026-12-12T16:41:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "titleZh": "人工智能深度伪造如何被用于针对阿拉伯女性",
-      "summaryZh": "报道关注人工智能深度伪造被用于针对阿拉伯女性的问题。阿拉伯女性表示，当深度伪造被用于侵害她们时，她们获得的 legal protections 很少。",
-      "category": "科技",
-      "regions": [
-        "中东",
-        "阿拉伯地区"
-      ],
-      "heat": {
-        "score": 61,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/13/how-ai-deepfakes-are-being-used-against-arab-women?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-13T12:04:01.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "titleZh": "马梅洛迪日落对阵巴黎圣日耳曼：洲际杯决赛看点",
-      "summaryZh": "南非球队马梅洛迪日落通过点球大战以5比4击败巴西帕尔梅拉斯，晋级决赛。决赛对手是卫冕冠军巴黎圣日耳曼。",
-      "category": "体育",
-      "regions": [
-        "南非",
-        "巴西",
-        "法国"
-      ],
-      "heat": {
-        "score": 60,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2026/12/13/mamelodi-sundowns-vs-psg-all-to-know-about-the-intercontinental-cup-final?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-13T13:10:21.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "titleZh": "战争如何重塑苏丹的商业、贸易和经济",
-      "summaryZh": "报道称，在因战争而分裂的苏丹，企业开展业务面临困难。战争正在改变该国的商业、贸易和经济格局。",
-      "category": "财经",
-      "regions": [
-        "苏丹",
-        "非洲"
-      ],
-      "heat": {
-        "score": 63,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/13/how-war-is-reshaping-business-trade-and-the-economy-in-sudan?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-13T12:37:55.000Z"
+          "publishedAt": "2026-12-13T20:51:00.000Z"
         }
       ]
     },
     {
       "rank": 6,
-      "titleZh": "尼日利亚总统候选人躲过暗杀企图，其政党称",
-      "summaryZh": "尼日利亚前副总统阿提库·阿布巴卡尔所在政党称，他躲过了一次暗杀企图。报道称，他将在明年1月的选举中挑战总统博拉·蒂努布。",
+      "titleZh": "报告称尼日利亚是仅次于乌克兰的全球第二致命冲突国家",
+      "summaryZh": "一份报告称，尼日利亚是仅次于乌克兰的全球第二致命冲突国家。暴力事件也令人们对2027年1月总统选举前的局势感到担忧。",
       "category": "政治",
       "regions": [
         "尼日利亚",
-        "西非"
+        "非洲"
       ],
       "heat": {
-        "score": 63,
+        "score": 65,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says?traffic_source=rss",
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-12-13T12:12:04.000Z"
+          "publishedAt": "2026-12-14T14:11:36.000Z"
         }
       ]
     },
     {
       "rank": 7,
-      "titleZh": "印度与加拿大宣布贸易协议：双方各有哪些收益？",
-      "summaryZh": "印度总理莫迪与加拿大总理卡尼在敲定自由贸易协定后，称双边关系出现“新动力”。报道讨论该协议对两国的潜在收益。",
-      "category": "财经",
+      "titleZh": "哥伦比亚军方称无人机袭击致6名士兵死亡、9人受伤",
+      "summaryZh": "哥伦比亚军方称，周日发生的无人机袭击造成6名士兵死亡、9人受伤。数日前，哥伦比亚总统阿韦拉尔多·德拉埃斯普里利亚表示，他的直升机上周曾遭无人机袭击。",
+      "category": "政治",
       "regions": [
-        "印度",
-        "加拿大"
+        "哥伦比亚",
+        "南美洲"
       ],
       "heat": {
-        "score": 62,
+        "score": 64,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain?traffic_source=rss",
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-12-13T11:34:20.000Z"
+          "publishedAt": "2026-12-14T12:38:03.000Z"
         }
       ]
     },
     {
       "rank": 8,
-      "titleZh": "阿拉格齐访问利比亚和尼日尔：伊朗为何拉拢的黎波里与萨赫勒地区？",
-      "summaryZh": "伊朗外长阿拉格齐访问利比亚和尼日尔。报道称，专家认为德黑兰寻求新市场，并加强与已与西方拉开距离的非洲国家的关系。",
-      "category": "财经",
+      "titleZh": "摩洛哥国王欢迎首位有摩洛哥血统的以色列总理",
+      "summaryZh": "摩洛哥国王穆罕默德欢迎首位有摩洛哥血统的以色列总理加迪·艾森科特。艾森科特来自摩洛哥犹太社区，该群体约占以色列人口的10%。",
+      "category": "政治",
       "regions": [
-        "伊朗",
-        "利比亚",
-        "尼日尔",
-        "萨赫勒地区"
+        "摩洛哥",
+        "以色列",
+        "中东"
       ],
       "heat": {
-        "score": 62,
+        "score": 63,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/13/araghchi-visits-libya-niger-why-is-iran-courting-tripoli-and-the-sahel?traffic_source=rss",
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-12-13T10:53:09.000Z"
+          "publishedAt": "2026-12-14T10:55:44.000Z"
         }
       ]
     },
     {
       "rank": 9,
-      "titleZh": "法国强硬左翼欢迎绿党支持梅朗雄竞选总统",
-      "summaryZh": "法国绿党对让-吕克·梅朗雄竞选总统的支持，为这位强硬左翼政治人物争取进入明年总统选举第二轮提供了助力。报道称，极右翼领导人玛丽娜·勒庞目前在民调中领先。",
+      "titleZh": "黎巴嫩法官就贝鲁特港口爆炸案传唤前总理等数十人",
+      "summaryZh": "黎巴嫩法官塔里克·比塔尔就贝鲁特港口爆炸案发出传票，传唤前总理哈桑·迪亚卜及其他数十人。",
       "category": "政治",
       "regions": [
-        "法国",
-        "欧洲"
+        "黎巴嫩",
+        "中东"
       ],
       "heat": {
-        "score": 62,
+        "score": 63,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "DW",
-          "url": "https://www.dw.com/en/france-s-hard-left-hails-greens-backing-of-melenchon-for-president/a-80212184?maca=en-rss-en-all-1573-rdf",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-13T11:59:00.000Z"
+          "publishedAt": "2026-12-14T11:58:35.000Z"
         }
       ]
     },
     {
       "rank": 10,
-      "titleZh": "以色列新外长希望重塑该国海外形象",
-      "summaryZh": "新任以色列外交部长亚伊尔·拉皮德指责前政府引发了“以色列历史上最严重的外交危机”。他表示希望恢复以色列在国外的形象，包括与西班牙和爱尔兰恢复外交关系。",
-      "category": "政治",
+      "titleZh": "年轻观众正在对AI生成内容失去兴趣",
+      "summaryZh": "Hacker News上的讨论指出，年轻观众正在对AI生成内容失去兴趣。该帖获得538分、682条评论。",
+      "category": "科技",
       "regions": [
-        "以色列",
-        "西班牙",
-        "爱尔兰",
-        "中东",
-        "欧洲"
+        "全球"
       ],
       "heat": {
-        "score": 62,
+        "score": 63,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "France 24 Francais",
-          "url": "https://www.france24.com/fr/moyen-orient/20261213-isra%C3%ABl-nouveau-chef-diplomatie-veut-redorer-image-pays-%C3%A9tranger-yair-lapid-palestine",
-          "language": "fr",
-          "publishedAt": "2026-12-13T13:16:04.000Z"
+          "name": "Hacker News",
+          "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+          "language": "en",
+          "publishedAt": "2026-12-14T01:37:28.000Z"
         }
       ]
     }
