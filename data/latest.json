@@ -1,19 +1,17 @@
 {
-  "generatedAt": "2026-12-14T14:22:49.864Z",
+  "generatedAt": "2026-12-15T19:37:09.395Z",
   "windowHours": 24,
   "timezone": "Asia/Shanghai",
   "status": "fresh",
   "events": [
     {
       "rank": 1,
-      "titleZh": "特朗普在迈阿密附近主办G20峰会，接待世界领导人",
-      "summaryZh": "美国总统特朗普准备在佛罗里达州的高尔夫度假村接待多位世界领导人，参加G20峰会。峰会定位为经济议题，但伊朗和乌克兰战争以及贸易紧张局势可能主导会谈。",
+      "titleZh": "特朗普同意在BBC诽谤诉讼中宣誓作证",
+      "summaryZh": "特朗普同意在BBC诽谤诉讼中宣誓回答问题，预计将于1月19日进行陈述。此前双方律师已就作证安排达成一致。特朗普因一部关于2021年1月6日美国国会大厦袭击事件的纪录片寻求100亿美元赔偿。",
       "category": "政治",
       "regions": [
         "美国",
-        "欧洲",
-        "中东",
-        "全球"
+        "英国"
       ],
       "heat": {
         "score": 100,
@@ -23,53 +21,62 @@
       },
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit?traffic_source=rss",
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-12-14T13:49:34.000Z"
+          "publishedAt": "2026-12-15T18:22:58.000Z"
         },
         {
-          "name": "DW",
-          "url": "https://www.dw.com/en/g20-world-leaders-double-down-on-diplomacy-before-summit-begins/live-80214236?maca=en-rss-en-all-1573-rdf",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/15/trump-to-sit-for-deposition-in-bbc-defamation-lawsuit-starting-january-19?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-14T01:51:00.000Z"
+          "publishedAt": "2026-12-15T19:10:18.000Z"
         }
       ]
     },
     {
       "rank": 2,
-      "titleZh": "Radio ga ga以模拟旋钮和电子墨水屏替代屏幕用于AI音频",
-      "summaryZh": "Hacker News上有帖子介绍Radio ga ga用模拟旋钮和电子墨水屏替代屏幕，用于AI音频设备。该帖获得22分、21条评论。",
+      "titleZh": "欧盟批准特斯拉辅助驾驶软件",
+      "summaryZh": "欧盟批准特斯拉的先进驾驶辅助软件在欧盟范围内销售。该系统可接管大部分驾驶功能，但仍要求驾驶员坐在方向盘后。欧盟这一决定是在马斯克多次受到批评的背景下作出的。",
       "category": "科技",
       "regions": [
-        "全球"
+        "欧洲",
+        "美国"
       ],
       "heat": {
-        "score": 65,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+        "score": 98,
+        "sourceCount": 2,
+        "regionCount": 2,
+        "reasonZh": "共有2个来源、2个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "Hacker News",
-          "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+          "name": "DW",
+          "url": "https://www.dw.com/en/eu-greenlights-assisted-driving-software-for-musk-s-tesla/a-80229749?maca=en-rss-en-all-1573-rdf",
           "language": "en",
-          "publishedAt": "2026-12-14T12:20:10.000Z"
+          "publishedAt": "2026-12-15T13:30:00.000Z"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
+          "language": "en",
+          "publishedAt": "2026-12-15T17:25:56.000Z"
         }
       ]
     },
     {
       "rank": 3,
-      "titleZh": "真主党支持者封锁黎巴嫩中央银行入口",
-      "summaryZh": "真主党支持者封锁了位于贝鲁特的黎巴嫩中央银行入口。",
+      "titleZh": "加拿大与巴西宣布启动双边自贸协定谈判",
+      "summaryZh": "加拿大和巴西宣布启动双边自由贸易协定谈判。加拿大、墨西哥和巴西还启动新的合作框架，区域大国正寻求减少对美国的依赖。",
       "category": "财经",
       "regions": [
-        "黎巴嫩",
-        "中东"
+        "加拿大",
+        "巴西",
+        "墨西哥",
+        "拉丁美洲"
       ],
       "heat": {
-        "score": 63,
+        "score": 61,
         "sourceCount": 1,
         "regionCount": 1,
         "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
@@ -77,23 +84,23 @@
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/hezbollah-supporters-block-access-to-lebanons-central-bank?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2026/12/15/canada-announces-free-trade-deal-negotiations-with-brazil?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-14T13:56:38.000Z"
+          "publishedAt": "2026-12-15T16:43:49.000Z"
         }
       ]
     },
     {
       "rank": 4,
-      "titleZh": "乌干达一场足球比赛因判罚争议发生球员攻击裁判事件",
-      "summaryZh": "乌干达一场足球比赛中，因判罚争议，裁判与球员之间爆发冲突。",
+      "titleZh": "非洲冠军马梅洛迪日落队期待在洲际杯爆冷击败巴黎圣日耳曼",
+      "summaryZh": "非洲冠军马梅洛迪日落队将在洲际杯决赛中面对欧洲豪门巴黎圣日耳曼。外界预期并不看好该队，但马梅洛迪日落队已闯入决赛。",
       "category": "体育",
       "regions": [
-        "乌干达",
-        "非洲"
+        "非洲",
+        "欧洲"
       ],
       "heat": {
-        "score": 59,
+        "score": 60,
         "sourceCount": 1,
         "regionCount": 1,
         "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
@@ -101,75 +108,77 @@
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/players-attack-referee-at-a-uganda-match-over-a-decision-dispute?traffic_source=rss",
+          "url": "https://www.aljazeera.com/sports/2026/12/15/african-champs-mamelodi-sundowns-eye-intercontinental-cup-shock-over-psg?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-14T12:23:52.000Z"
+          "publishedAt": "2026-12-15T18:54:34.000Z"
         }
       ]
     },
     {
       "rank": 5,
-      "titleZh": "以色列新外长称加沙民众苦难是“人类悲剧”",
-      "summaryZh": "以色列新任外长亚伊尔·拉皮德在首次重要演讲中称，加沙巴勒斯坦人的处境是“人类悲剧”，并表示这“没有为以色列安全作出贡献”。另一篇报道称，拉皮德表示以色列将重置国际关系，新政府已开始接触盟友和邻国，欧盟对总理加迪·艾森科特的“重置”倡议表示赞赏。",
-      "category": "政治",
+      "titleZh": "俄罗斯与乌克兰进行最大规模囚犯交换",
+      "summaryZh": "俄罗斯和乌克兰正在举行自2022年全面入侵以来最大规模的囚犯交换。另据DW报道，特朗普特别提到德国总理默茨在二十国集团会议上对俄罗斯异常直接的斥责。",
+      "category": "国际",
       "regions": [
-        "以色列",
-        "加沙",
+        "俄罗斯",
+        "乌克兰",
         "欧洲"
       ],
       "heat": {
-        "score": 84,
-        "sourceCount": 2,
-        "regionCount": 1,
-        "reasonZh": "共有2个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
-          "language": "en",
-          "publishedAt": "2026-12-13T18:45:13.000Z"
-        },
-        {
-          "name": "DW",
-          "url": "https://www.dw.com/en/foreign-minister-lapid-says-israel-will-reset-international-relations/a-80213988?maca=en-rss-en-all-1573-rdf",
-          "language": "en",
-          "publishedAt": "2026-12-13T20:51:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "titleZh": "报告称尼日利亚是仅次于乌克兰的全球第二致命冲突国家",
-      "summaryZh": "一份报告称，尼日利亚是仅次于乌克兰的全球第二致命冲突国家。暴力事件也令人们对2027年1月总统选举前的局势感到担忧。",
-      "category": "政治",
-      "regions": [
-        "尼日利亚",
-        "非洲"
-      ],
-      "heat": {
-        "score": 65,
+        "score": 53,
         "sourceCount": 1,
         "regionCount": 1,
         "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+          "name": "DW",
+          "url": "https://www.dw.com/en/russia-and-ukraine-stage-largest-prisoner-exchange/live-80226795?maca=en-rss-en-all-1573-rdf",
           "language": "en",
-          "publishedAt": "2026-12-14T14:11:36.000Z"
+          "publishedAt": "2026-12-15T09:32:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "titleZh": "特朗普称土耳其购买F-35战机“准备就绪”",
+      "summaryZh": "美国总统特朗普表示，一项拖延已久的向土耳其出售F-35和F-16战斗机的交易“准备就绪”。特朗普还称这些战机将“快速交付”。",
+      "category": "政治",
+      "regions": [
+        "美国",
+        "土耳其"
+      ],
+      "heat": {
+        "score": 78,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-15T18:28:23.000Z"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to-go?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-15T17:08:03.000Z"
         }
       ]
     },
     {
       "rank": 7,
-      "titleZh": "哥伦比亚军方称无人机袭击致6名士兵死亡、9人受伤",
-      "summaryZh": "哥伦比亚军方称，周日发生的无人机袭击造成6名士兵死亡、9人受伤。数日前，哥伦比亚总统阿韦拉尔多·德拉埃斯普里利亚表示，他的直升机上周曾遭无人机袭击。",
+      "titleZh": "比利时确认搜查与刚果民主共和国总统有关联的住宅",
+      "summaryZh": "比利时确认对与刚果民主共和国总统齐塞克迪有关联的住宅进行搜查。其九名亲属被指控洗钱，他们的律师此前已否认相关指控。",
       "category": "政治",
       "regions": [
-        "哥伦比亚",
-        "南美洲"
+        "比利时",
+        "刚果民主共和国",
+        "欧洲",
+        "非洲"
       ],
       "heat": {
         "score": 64,
@@ -180,48 +189,24 @@
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-12-14T12:38:03.000Z"
+          "publishedAt": "2026-12-15T16:49:17.000Z"
         }
       ]
     },
     {
       "rank": 8,
-      "titleZh": "摩洛哥国王欢迎首位有摩洛哥血统的以色列总理",
-      "summaryZh": "摩洛哥国王穆罕默德欢迎首位有摩洛哥血统的以色列总理加迪·艾森科特。艾森科特来自摩洛哥犹太社区，该群体约占以色列人口的10%。",
+      "titleZh": "特朗普将接待以色列新任总理加迪·艾森科特",
+      "summaryZh": "美国总统特朗普确认，将于未来一周接待新当选的以色列总理加迪·艾森科特。",
       "category": "政治",
       "regions": [
-        "摩洛哥",
+        "美国",
         "以色列",
         "中东"
       ],
       "heat": {
-        "score": 63,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
-          "language": "en",
-          "publishedAt": "2026-12-14T10:55:44.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "titleZh": "黎巴嫩法官就贝鲁特港口爆炸案传唤前总理等数十人",
-      "summaryZh": "黎巴嫩法官塔里克·比塔尔就贝鲁特港口爆炸案发出传票，传唤前总理哈桑·迪亚卜及其他数十人。",
-      "category": "政治",
-      "regions": [
-        "黎巴嫩",
-        "中东"
-      ],
-      "heat": {
-        "score": 63,
+        "score": 64,
         "sourceCount": 1,
         "regionCount": 1,
         "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
@@ -229,19 +214,20 @@
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast?traffic_source=rss",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-to-host-new-israeli-prime-minister-gadi-eisenkot?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-14T11:58:35.000Z"
+          "publishedAt": "2026-12-15T18:51:59.000Z"
         }
       ]
     },
     {
-      "rank": 10,
-      "titleZh": "年轻观众正在对AI生成内容失去兴趣",
-      "summaryZh": "Hacker News上的讨论指出，年轻观众正在对AI生成内容失去兴趣。该帖获得538分、682条评论。",
-      "category": "科技",
+      "rank": 9,
+      "titleZh": "德国计划吸引更多人参与志愿服务",
+      "summaryZh": "德国希望吸引更多年轻人参加志愿服务项目。报道指出，如果条件改善，参与人数可能更高，但政府的改革计划遭到质疑。",
+      "category": "政治",
       "regions": [
-        "全球"
+        "德国",
+        "欧洲"
       ],
       "heat": {
         "score": 63,
@@ -251,10 +237,36 @@
       },
       "sources": [
         {
-          "name": "Hacker News",
-          "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+          "name": "DW",
+          "url": "https://www.dw.com/en/how-germany-wants-to-attract-more-people-to-voluntary-service/a-80220322?maca=en-rss-en-all-1573-rdf",
           "language": "en",
-          "publishedAt": "2026-12-14T01:37:28.000Z"
+          "publishedAt": "2026-12-15T19:15:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "titleZh": "欧盟与以色列将重置关系，卡拉斯称新政府“希望改变”",
+      "summaryZh": "欧盟与以色列将重置双边关系，欧盟外交与安全政策高级代表卡拉斯表示，以色列新政府“希望改变”。以色列外长称，艾森科特政府将改变对约旦河西岸占领区的政策。",
+      "category": "政治",
+      "regions": [
+        "欧盟",
+        "以色列",
+        "欧洲",
+        "中东"
+      ],
+      "heat": {
+        "score": 62,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-15T16:12:40.000Z"
         }
       ]
     }
