@@ -1,50 +1,19 @@
 {
-  "generatedAt": "2026-12-15T19:37:09.395Z",
+  "generatedAt": "2026-12-16T11:46:55.481Z",
   "windowHours": 24,
   "timezone": "Asia/Shanghai",
   "status": "fresh",
   "events": [
     {
       "rank": 1,
-      "titleZh": "特朗普同意在BBC诽谤诉讼中宣誓作证",
-      "summaryZh": "特朗普同意在BBC诽谤诉讼中宣誓回答问题，预计将于1月19日进行陈述。此前双方律师已就作证安排达成一致。特朗普因一部关于2021年1月6日美国国会大厦袭击事件的纪录片寻求100亿美元赔偿。",
-      "category": "政治",
-      "regions": [
-        "美国",
-        "英国"
-      ],
-      "heat": {
-        "score": 100,
-        "sourceCount": 2,
-        "regionCount": 2,
-        "reasonZh": "共有2个来源、2个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-          "language": "en",
-          "publishedAt": "2026-12-15T18:22:58.000Z"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/15/trump-to-sit-for-deposition-in-bbc-defamation-lawsuit-starting-january-19?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-15T19:10:18.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "titleZh": "欧盟批准特斯拉辅助驾驶软件",
-      "summaryZh": "欧盟批准特斯拉的先进驾驶辅助软件在欧盟范围内销售。该系统可接管大部分驾驶功能，但仍要求驾驶员坐在方向盘后。欧盟这一决定是在马斯克多次受到批评的背景下作出的。",
+      "summaryZh": "欧盟27个成员国投票批准特斯拉的先进驾驶系统，该技术可接管大部分驾驶功能，但仍需驾驶员坐在方向盘后。报道指出，尽管特斯拉创始人马斯克多次受到批评，欧盟仍作出这一决定。另有媒体称，此举可能帮助马斯克实现其万亿美元薪酬方案所需的其中一个目标。",
       "category": "科技",
       "regions": [
-        "欧洲",
-        "美国"
+        "欧洲"
       ],
       "heat": {
-        "score": 98,
+        "score": 88,
         "sourceCount": 2,
         "regionCount": 2,
         "reasonZh": "共有2个来源、2个地区信号，且报道集中在过去24小时内。"
@@ -65,42 +34,69 @@
       ]
     },
     {
-      "rank": 3,
-      "titleZh": "加拿大与巴西宣布启动双边自贸协定谈判",
-      "summaryZh": "加拿大和巴西宣布启动双边自由贸易协定谈判。加拿大、墨西哥和巴西还启动新的合作框架，区域大国正寻求减少对美国的依赖。",
-      "category": "财经",
+      "rank": 2,
+      "titleZh": "法国全国悼念科林卡，国民联盟确认出席引发争议",
+      "summaryZh": "法国总统马克龙呼吁“得体”，但极右翼国民联盟周三确认将于周四的全国悼念仪式上派代表出席，悼念奥斯维辛-比克瑙集中营幸存者吉内特·科林卡。科林卡家属此前已表示反对国民联盟成员出席。该争议成为法国媒体头条，国民联盟同日还将再次面对司法程序。",
+      "category": "政治",
       "regions": [
-        "加拿大",
-        "巴西",
-        "墨西哥",
-        "拉丁美洲"
+        "法国",
+        "欧洲"
       ],
       "heat": {
-        "score": 61,
+        "score": 72,
         "sourceCount": 1,
         "regionCount": 1,
         "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/15/canada-announces-free-trade-deal-negotiations-with-brazil?traffic_source=rss",
+          "name": "France 24 Francais",
+          "url": "https://www.france24.com/fr/france/20261216-hommage-ginette-kolinka-indecence-pr%C3%A9sence-rassemblement-national-rn-le-pen",
+          "language": "fr",
+          "publishedAt": "2026-12-16T11:20:27.000Z"
+        },
+        {
+          "name": "France 24 Francais",
+          "url": "https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261216-pr%C3%A9sence-du-rn-%C3%A0-l-hommage-national-%C3%A0-ginette-kolinka-ind%C3%A9cence",
+          "language": "fr",
+          "publishedAt": "2026-12-16T05:29:05.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "titleZh": "报告称朝鲜涉及2026年全球八成以上加密货币盗窃案",
+      "summaryZh": "据黑客新闻上发布的一则报道，报告称朝鲜与2026年全球83%的加密货币盗窃案有关。该帖获得85分、40条评论，报道未提供更多细节。",
+      "category": "财经",
+      "regions": [
+        "朝鲜",
+        "全球"
+      ],
+      "heat": {
+        "score": 67,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
           "language": "en",
-          "publishedAt": "2026-12-15T16:43:49.000Z"
+          "publishedAt": "2026-12-16T09:09:48.000Z"
         }
       ]
     },
     {
       "rank": 4,
-      "titleZh": "非洲冠军马梅洛迪日落队期待在洲际杯爆冷击败巴黎圣日耳曼",
-      "summaryZh": "非洲冠军马梅洛迪日落队将在洲际杯决赛中面对欧洲豪门巴黎圣日耳曼。外界预期并不看好该队，但马梅洛迪日落队已闯入决赛。",
+      "titleZh": "阿尔及利亚奥运拳击冠军哈利夫赢得职业首战",
+      "summaryZh": "半岛电视台报道称，阿尔及利亚奥运拳击冠军伊曼·哈利夫已赢得自己的首场职业比赛。报道未提供更多比赛细节。",
       "category": "体育",
       "regions": [
-        "非洲",
-        "欧洲"
+        "阿尔及利亚"
       ],
       "heat": {
-        "score": 60,
+        "score": 57,
         "sourceCount": 1,
         "regionCount": 1,
         "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
@@ -108,126 +104,66 @@
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2026/12/15/african-champs-mamelodi-sundowns-eye-intercontinental-cup-shock-over-psg?traffic_source=rss",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/algerias-olympic-boxing-champ-khelif-wins-first-fight-as-a-pro?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-15T18:54:34.000Z"
+          "publishedAt": "2026-12-16T06:16:31.000Z"
         }
       ]
     },
     {
       "rank": 5,
-      "titleZh": "俄罗斯与乌克兰进行最大规模囚犯交换",
-      "summaryZh": "俄罗斯和乌克兰正在举行自2022年全面入侵以来最大规模的囚犯交换。另据DW报道，特朗普特别提到德国总理默茨在二十国集团会议上对俄罗斯异常直接的斥责。",
-      "category": "国际",
+      "titleZh": "“停止培养放射科医生”十年后，AI在完整CT报告上仍有八成以上失败",
+      "summaryZh": "黑客新闻上的一篇文章称，在“停止培养放射科医生”的说法提出十年后，人工智能在81%至93%的完整CT报告上失败。该帖获得98分、48条评论。",
+      "category": "科技",
       "regions": [
-        "俄罗斯",
-        "乌克兰",
-        "欧洲"
+        "全球"
       ],
       "heat": {
-        "score": 53,
+        "score": 67,
         "sourceCount": 1,
         "regionCount": 1,
         "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "DW",
-          "url": "https://www.dw.com/en/russia-and-ukraine-stage-largest-prisoner-exchange/live-80226795?maca=en-rss-en-all-1573-rdf",
+          "name": "Hacker News",
+          "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
           "language": "en",
-          "publishedAt": "2026-12-15T09:32:00.000Z"
+          "publishedAt": "2026-12-16T11:02:32.000Z"
         }
       ]
     },
     {
       "rank": 6,
-      "titleZh": "特朗普称土耳其购买F-35战机“准备就绪”",
-      "summaryZh": "美国总统特朗普表示，一项拖延已久的向土耳其出售F-35和F-16战斗机的交易“准备就绪”。特朗普还称这些战机将“快速交付”。",
-      "category": "政治",
+      "titleZh": "AI攻击工具正在对技术债务“追加保证金”",
+      "summaryZh": "黑客新闻上的一则讨论称，AI攻击工具正在对科技行业的技术债务施加类似“追加保证金”的压力。该帖获得253分、176条评论。",
+      "category": "科技",
       "regions": [
-        "美国",
-        "土耳其"
+        "全球"
       ],
       "heat": {
-        "score": 78,
+        "score": 64,
         "sourceCount": 1,
         "regionCount": 1,
         "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to?traffic_source=rss",
+          "name": "Hacker News",
+          "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
           "language": "en",
-          "publishedAt": "2026-12-15T18:28:23.000Z"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to-go?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-15T17:08:03.000Z"
+          "publishedAt": "2026-12-16T03:26:39.000Z"
         }
       ]
     },
     {
       "rank": 7,
-      "titleZh": "比利时确认搜查与刚果民主共和国总统有关联的住宅",
-      "summaryZh": "比利时确认对与刚果民主共和国总统齐塞克迪有关联的住宅进行搜查。其九名亲属被指控洗钱，他们的律师此前已否认相关指控。",
-      "category": "政治",
+      "titleZh": "欧盟-印度贸易协定将令巧克力和钻石更便宜",
+      "summaryZh": "半岛电视台视频报道聚焦欧盟与印度贸易协定，介绍该协定将如何使巧克力和钻石价格下降。报道未提供更多细节。",
+      "category": "财经",
       "regions": [
-        "比利时",
-        "刚果民主共和国",
-        "欧洲",
-        "非洲"
-      ],
-      "heat": {
-        "score": 64,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
-          "language": "en",
-          "publishedAt": "2026-12-15T16:49:17.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "titleZh": "特朗普将接待以色列新任总理加迪·艾森科特",
-      "summaryZh": "美国总统特朗普确认，将于未来一周接待新当选的以色列总理加迪·艾森科特。",
-      "category": "政治",
-      "regions": [
-        "美国",
-        "以色列",
-        "中东"
-      ],
-      "heat": {
-        "score": 64,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-to-host-new-israeli-prime-minister-gadi-eisenkot?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-15T18:51:59.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "titleZh": "德国计划吸引更多人参与志愿服务",
-      "summaryZh": "德国希望吸引更多年轻人参加志愿服务项目。报道指出，如果条件改善，参与人数可能更高，但政府的改革计划遭到质疑。",
-      "category": "政治",
-      "regions": [
-        "德国",
-        "欧洲"
+        "欧盟",
+        "印度"
       ],
       "heat": {
         "score": 63,
@@ -237,26 +173,23 @@
       },
       "sources": [
         {
-          "name": "DW",
-          "url": "https://www.dw.com/en/how-germany-wants-to-attract-more-people-to-voluntary-service/a-80220322?maca=en-rss-en-all-1573-rdf",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/how-eu-india-trade-deal-will-make-chocolate-and-diamonds-cheaper?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-15T19:15:00.000Z"
+          "publishedAt": "2026-12-16T10:55:22.000Z"
         }
       ]
     },
     {
-      "rank": 10,
-      "titleZh": "欧盟与以色列将重置关系，卡拉斯称新政府“希望改变”",
-      "summaryZh": "欧盟与以色列将重置双边关系，欧盟外交与安全政策高级代表卡拉斯表示，以色列新政府“希望改变”。以色列外长称，艾森科特政府将改变对约旦河西岸占领区的政策。",
+      "rank": 8,
+      "titleZh": "印度部落抗议者要求土地和就业，冲击邦议会",
+      "summaryZh": "印度部落抗议者要求获得土地和工作机会，冲击邦议会并形成约两小时的围堵。抗议者与警察之间爆发冲突，反对党对此予以谴责。",
       "category": "政治",
       "regions": [
-        "欧盟",
-        "以色列",
-        "欧洲",
-        "中东"
+        "印度"
       ],
       "heat": {
-        "score": 62,
+        "score": 63,
         "sourceCount": 1,
         "regionCount": 1,
         "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
@@ -264,9 +197,56 @@
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-15T16:12:40.000Z"
+          "publishedAt": "2026-12-16T10:02:47.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "titleZh": "伊戈尔·多迪克出任波黑塞族共和国总理",
+      "summaryZh": "波黑塞族共和国议会投票任命伊戈尔·多迪克为总理，此时距其父亲被罢免约两个月。此前，他宣称在选举中获胜。",
+      "category": "政治",
+      "regions": [
+        "波斯尼亚和黑塞哥维那"
+      ],
+      "heat": {
+        "score": 63,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/16/igor-dodik-becomes-youngest-pm-of-bosnias-serbs-after-fathers-ouster?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-16T10:01:50.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "titleZh": "英国指责俄罗斯对能源领域发动网络攻击",
+      "summaryZh": "英国指责俄罗斯对能源行业发动网络攻击，首相安迪·伯纳姆承诺作出“有力”回应。半岛电视台同时探讨此类网络攻击是否呈上升趋势。",
+      "category": "政治",
+      "regions": [
+        "英国",
+        "俄罗斯"
+      ],
+      "heat": {
+        "score": 63,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-16T09:48:44.000Z"
         }
       ]
     }
