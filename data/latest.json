@@ -1,142 +1,197 @@
 {
-  "generatedAt": "2026-12-16T11:46:55.481Z",
+  "generatedAt": "2026-12-17T06:01:12.329Z",
   "windowHours": 24,
   "timezone": "Asia/Shanghai",
   "status": "fresh",
   "events": [
     {
       "rank": 1,
-      "titleZh": "欧盟批准特斯拉辅助驾驶软件",
-      "summaryZh": "欧盟27个成员国投票批准特斯拉的先进驾驶系统，该技术可接管大部分驾驶功能，但仍需驾驶员坐在方向盘后。报道指出，尽管特斯拉创始人马斯克多次受到批评，欧盟仍作出这一决定。另有媒体称，此举可能帮助马斯克实现其万亿美元薪酬方案所需的其中一个目标。",
+      "titleZh": "谷歌将在10亿美元FTC和解后允许学校关闭搜索中的AI功能",
+      "summaryZh": "谷歌将允许学校关闭搜索中的AI功能。此前谷歌曾称AI与搜索整合过深，关闭AI会导致无法使用搜索。该变化发生在谷歌与FTC达成10亿美元和解之后。",
       "category": "科技",
       "regions": [
-        "欧洲"
+        "美国",
+        "全球"
       ],
       "heat": {
-        "score": 88,
+        "score": 100,
         "sourceCount": 2,
         "regionCount": 2,
         "reasonZh": "共有2个来源、2个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "DW",
-          "url": "https://www.dw.com/en/eu-greenlights-assisted-driving-software-for-musk-s-tesla/a-80229749?maca=en-rss-en-all-1573-rdf",
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
           "language": "en",
-          "publishedAt": "2026-12-15T13:30:00.000Z"
+          "publishedAt": "2026-12-16T17:39:53.000Z"
         },
         {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
+          "name": "Hacker News",
+          "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
           "language": "en",
-          "publishedAt": "2026-12-15T17:25:56.000Z"
+          "publishedAt": "2026-12-16T15:54:59.000Z"
         }
       ]
     },
     {
       "rank": 2,
-      "titleZh": "法国全国悼念科林卡，国民联盟确认出席引发争议",
-      "summaryZh": "法国总统马克龙呼吁“得体”，但极右翼国民联盟周三确认将于周四的全国悼念仪式上派代表出席，悼念奥斯维辛-比克瑙集中营幸存者吉内特·科林卡。科林卡家属此前已表示反对国民联盟成员出席。该争议成为法国媒体头条，国民联盟同日还将再次面对司法程序。",
-      "category": "政治",
+      "titleZh": "印度与欧盟签署覆盖20亿人口的贸易协定",
+      "summaryZh": "印度与欧盟签署了一项覆盖约20亿人口市场的自由贸易协定。报道提到，该协定涉及的市场约占全球GDP的25%。",
+      "category": "财经",
       "regions": [
-        "法国",
-        "欧洲"
+        "印度",
+        "欧盟"
       ],
       "heat": {
-        "score": 72,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+        "score": 100,
+        "sourceCount": 2,
+        "regionCount": 2,
+        "reasonZh": "共有2个来源、2个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "France 24 Francais",
-          "url": "https://www.france24.com/fr/france/20261216-hommage-ginette-kolinka-indecence-pr%C3%A9sence-rassemblement-national-rn-le-pen",
-          "language": "fr",
-          "publishedAt": "2026-12-16T11:20:27.000Z"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-17T03:35:09.000Z"
         },
         {
-          "name": "France 24 Francais",
-          "url": "https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261216-pr%C3%A9sence-du-rn-%C3%A0-l-hommage-national-%C3%A0-ginette-kolinka-ind%C3%A9cence",
-          "language": "fr",
-          "publishedAt": "2026-12-16T05:29:05.000Z"
+          "name": "DW",
+          "url": "https://www.dw.com/en/european-union-and-india-sign-landmark-trade-deal/live-80235556?maca=en-rss-en-all-1573-rdf",
+          "language": "en",
+          "publishedAt": "2026-12-16T16:12:00.000Z"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/india-us-trade-deal-what-s-at-stake-for-the-indian-economy/a-80240648?maca=en-rss-en-all-1573-rdf",
+          "language": "en",
+          "publishedAt": "2026-12-16T14:27:00.000Z"
         }
       ]
     },
     {
       "rank": 3,
-      "titleZh": "报告称朝鲜涉及2026年全球八成以上加密货币盗窃案",
-      "summaryZh": "据黑客新闻上发布的一则报道，报告称朝鲜与2026年全球83%的加密货币盗窃案有关。该帖获得85分、40条评论，报道未提供更多细节。",
-      "category": "财经",
+      "titleZh": "安理会未能打破下任联合国秘书长人选僵局",
+      "summaryZh": "联合国安理会仍未能就下任联合国秘书长人选达成一致，报道称这已是第11次未能达成共识。周三的非正式投票反映出安理会五个常任理事国之间的分歧，而古特雷斯将在两周后离任。",
+      "category": "国际",
       "regions": [
-        "朝鲜",
+        "联合国",
         "全球"
       ],
       "heat": {
-        "score": 67,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+        "score": 100,
+        "sourceCount": 2,
+        "regionCount": 2,
+        "reasonZh": "共有2个来源、2个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "Hacker News",
-          "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-16T09:09:48.000Z"
+          "publishedAt": "2026-12-17T01:48:50.000Z"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/security-council-continues-to-be-in-deadlock-over-next-un-chief/a-80246496?maca=en-rss-en-all-1573-rdf",
+          "language": "en",
+          "publishedAt": "2026-12-17T03:41:00.000Z"
         }
       ]
     },
     {
       "rank": 4,
-      "titleZh": "阿尔及利亚奥运拳击冠军哈利夫赢得职业首战",
-      "summaryZh": "半岛电视台报道称，阿尔及利亚奥运拳击冠军伊曼·哈利夫已赢得自己的首场职业比赛。报道未提供更多比赛细节。",
-      "category": "体育",
+      "titleZh": "美国最高法院将审查E·让·卡罗尔对特朗普的判决",
+      "summaryZh": "美国最高法院将审查E·让·卡罗尔针对特朗普的判决。特朗普在2024年被判向这位作家支付8300万美元，原因是诽谤。",
+      "category": "政治",
       "regions": [
-        "阿尔及利亚"
+        "美国"
       ],
       "heat": {
-        "score": 57,
-        "sourceCount": 1,
+        "score": 91,
+        "sourceCount": 2,
         "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+        "reasonZh": "共有2个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/algerias-olympic-boxing-champ-khelif-wins-first-fight-as-a-pro?traffic_source=rss",
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-12-16T06:16:31.000Z"
+          "publishedAt": "2026-12-16T21:50:42.000Z"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/us-supreme-court-to-hear-trump-appeal-in-e-jean-carroll-case/a-80245201?maca=en-rss-en-all-1573-rdf",
+          "language": "en",
+          "publishedAt": "2026-12-16T19:34:00.000Z"
         }
       ]
     },
     {
       "rank": 5,
-      "titleZh": "“停止培养放射科医生”十年后，AI在完整CT报告上仍有八成以上失败",
-      "summaryZh": "黑客新闻上的一篇文章称，在“停止培养放射科医生”的说法提出十年后，人工智能在81%至93%的完整CT报告上失败。该帖获得98分、48条评论。",
-      "category": "科技",
+      "titleZh": "板球：巴基斯坦联赛为何从印度板球超级联赛挖角球员",
+      "summaryZh": "印度板球超级联赛自创办以来一直是全球顶尖T20板球运动员的首选目的地。如今，竞争对手巴基斯坦超级联赛正在从印度吸引顶尖外籍球员。",
+      "category": "体育",
       "regions": [
-        "全球"
+        "印度",
+        "巴基斯坦"
       ],
       "heat": {
-        "score": 67,
+        "score": 49,
         "sourceCount": 1,
         "regionCount": 1,
         "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "Hacker News",
-          "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+          "name": "DW",
+          "url": "https://www.dw.com/en/cricket-why-ipl-players-are-being-poached-by-pakistan/a-80239545?maca=en-rss-en-all-1573-rdf",
           "language": "en",
-          "publishedAt": "2026-12-16T11:02:32.000Z"
+          "publishedAt": "2026-12-16T14:03:00.000Z"
         }
       ]
     },
     {
       "rank": 6,
-      "titleZh": "AI攻击工具正在对技术债务“追加保证金”",
-      "summaryZh": "黑客新闻上的一则讨论称，AI攻击工具正在对科技行业的技术债务施加类似“追加保证金”的压力。该帖获得253分、176条评论。",
+      "titleZh": "Meta的AI智能眼镜现在可以语音唤醒Muse",
+      "summaryZh": "Meta开始在美国的AI智能眼镜上以测试功能推出Muse，用户可用Muse的名字唤醒眼镜，并在不同设备间继续对话和任务。TechCrunch还报道，Muse现在可以生成图像和视频，并分享至Meta旗下多个应用。",
+      "category": "科技",
+      "regions": [
+        "美国"
+      ],
+      "heat": {
+        "score": 96,
+        "sourceCount": 2,
+        "regionCount": 1,
+        "reasonZh": "共有2个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+          "language": "en",
+          "publishedAt": "2026-12-16T18:30:00.000Z"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+          "language": "en",
+          "publishedAt": "2026-12-17T01:09:22.000Z"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+          "language": "en",
+          "publishedAt": "2026-12-16T20:38:07.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "titleZh": "Show HN：我80岁，用AI搭建了一个智慧游乐场",
+      "summaryZh": "Hacker News用户发布Show HN项目，称自己80岁并用AI搭建了一个智慧游乐场。该帖子获得218分和46条评论。",
       "category": "科技",
       "regions": [
         "全球"
@@ -150,103 +205,79 @@
       "sources": [
         {
           "name": "Hacker News",
-          "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+          "url": "https://wisdomtable.ai/",
           "language": "en",
-          "publishedAt": "2026-12-16T03:26:39.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "titleZh": "欧盟-印度贸易协定将令巧克力和钻石更便宜",
-      "summaryZh": "半岛电视台视频报道聚焦欧盟与印度贸易协定，介绍该协定将如何使巧克力和钻石价格下降。报道未提供更多细节。",
-      "category": "财经",
-      "regions": [
-        "欧盟",
-        "印度"
-      ],
-      "heat": {
-        "score": 63,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/how-eu-india-trade-deal-will-make-chocolate-and-diamonds-cheaper?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-16T10:55:22.000Z"
+          "publishedAt": "2026-12-16T23:02:25.000Z"
         }
       ]
     },
     {
       "rank": 8,
-      "titleZh": "印度部落抗议者要求土地和就业，冲击邦议会",
-      "summaryZh": "印度部落抗议者要求获得土地和工作机会，冲击邦议会并形成约两小时的围堵。抗议者与警察之间爆发冲突，反对党对此予以谴责。",
-      "category": "政治",
+      "titleZh": "“Safe AI”法案将使前沿开放权重模型不可行",
+      "summaryZh": "Hacker News上分享的一份PDF认为，“Safe AI”法案将使前沿开放权重模型变得不可行。该帖子获得25分和12条评论。",
+      "category": "科技",
       "regions": [
-        "印度"
+        "全球"
       ],
       "heat": {
-        "score": 63,
+        "score": 64,
         "sourceCount": 1,
         "regionCount": 1,
         "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss",
+          "name": "Hacker News",
+          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
           "language": "en",
-          "publishedAt": "2026-12-16T10:02:47.000Z"
+          "publishedAt": "2026-12-17T02:59:38.000Z"
         }
       ]
     },
     {
       "rank": 9,
-      "titleZh": "伊戈尔·多迪克出任波黑塞族共和国总理",
-      "summaryZh": "波黑塞族共和国议会投票任命伊戈尔·多迪克为总理，此时距其父亲被罢免约两个月。此前，他宣称在选举中获胜。",
+      "titleZh": "特朗普否决与爱泼斯坦案文件透明度相关的法案",
+      "summaryZh": "特朗普周三否决了一项法案，该法案旨在迫使美国司法部在爱泼斯坦案中提高透明度并披露更多文件。否决发生在午夜签署截止时间前几分钟。",
       "category": "政治",
       "regions": [
-        "波斯尼亚和黑塞哥维那"
+        "美国"
       ],
       "heat": {
-        "score": 63,
+        "score": 62,
         "sourceCount": 1,
         "regionCount": 1,
         "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/16/igor-dodik-becomes-youngest-pm-of-bosnias-serbs-after-fathers-ouster?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-16T10:01:50.000Z"
+          "name": "France 24 Francais",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261217-trump-met-son-veto-%C3%A0-une-loi-sur-la-transparence-de-documents-li%C3%A9s-%C3%A0-epstein",
+          "language": "fr",
+          "publishedAt": "2026-12-17T05:58:59.000Z"
         }
       ]
     },
     {
       "rank": 10,
-      "titleZh": "英国指责俄罗斯对能源领域发动网络攻击",
-      "summaryZh": "英国指责俄罗斯对能源行业发动网络攻击，首相安迪·伯纳姆承诺作出“有力”回应。半岛电视台同时探讨此类网络攻击是否呈上升趋势。",
-      "category": "政治",
+      "titleZh": "Allstate几乎持续遭受AI工具攻击",
+      "summaryZh": "Hacker News上的讨论称，Allstate几乎持续遭受AI工具攻击。该帖子获得471分和351条评论。",
+      "category": "科技",
       "regions": [
-        "英国",
-        "俄罗斯"
+        "美国",
+        "全球"
       ],
       "heat": {
-        "score": 63,
+        "score": 62,
         "sourceCount": 1,
         "regionCount": 1,
         "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
+          "name": "Hacker News",
+          "url": "https://www.allstate.com/serviceupdate",
           "language": "en",
-          "publishedAt": "2026-12-16T09:48:44.000Z"
+          "publishedAt": "2026-12-16T16:22:03.000Z"
         }
       ]
     }
