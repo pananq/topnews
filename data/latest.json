@@ -1,115 +1,19 @@
 {
-  "generatedAt": "2026-12-17T06:01:12.329Z",
+  "generatedAt": "2026-12-18T05:31:35.690Z",
   "windowHours": 24,
   "timezone": "Asia/Shanghai",
   "status": "fresh",
   "events": [
     {
       "rank": 1,
-      "titleZh": "谷歌将在10亿美元FTC和解后允许学校关闭搜索中的AI功能",
-      "summaryZh": "谷歌将允许学校关闭搜索中的AI功能。此前谷歌曾称AI与搜索整合过深，关闭AI会导致无法使用搜索。该变化发生在谷歌与FTC达成10亿美元和解之后。",
-      "category": "科技",
-      "regions": [
-        "美国",
-        "全球"
-      ],
-      "heat": {
-        "score": 100,
-        "sourceCount": 2,
-        "regionCount": 2,
-        "reasonZh": "共有2个来源、2个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-          "language": "en",
-          "publishedAt": "2026-12-16T17:39:53.000Z"
-        },
-        {
-          "name": "Hacker News",
-          "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-          "language": "en",
-          "publishedAt": "2026-12-16T15:54:59.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "titleZh": "印度与欧盟签署覆盖20亿人口的贸易协定",
-      "summaryZh": "印度与欧盟签署了一项覆盖约20亿人口市场的自由贸易协定。报道提到，该协定涉及的市场约占全球GDP的25%。",
-      "category": "财经",
-      "regions": [
-        "印度",
-        "欧盟"
-      ],
-      "heat": {
-        "score": 100,
-        "sourceCount": 2,
-        "regionCount": 2,
-        "reasonZh": "共有2个来源、2个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-17T03:35:09.000Z"
-        },
-        {
-          "name": "DW",
-          "url": "https://www.dw.com/en/european-union-and-india-sign-landmark-trade-deal/live-80235556?maca=en-rss-en-all-1573-rdf",
-          "language": "en",
-          "publishedAt": "2026-12-16T16:12:00.000Z"
-        },
-        {
-          "name": "DW",
-          "url": "https://www.dw.com/en/india-us-trade-deal-what-s-at-stake-for-the-indian-economy/a-80240648?maca=en-rss-en-all-1573-rdf",
-          "language": "en",
-          "publishedAt": "2026-12-16T14:27:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "titleZh": "安理会未能打破下任联合国秘书长人选僵局",
-      "summaryZh": "联合国安理会仍未能就下任联合国秘书长人选达成一致，报道称这已是第11次未能达成共识。周三的非正式投票反映出安理会五个常任理事国之间的分歧，而古特雷斯将在两周后离任。",
-      "category": "国际",
-      "regions": [
-        "联合国",
-        "全球"
-      ],
-      "heat": {
-        "score": 100,
-        "sourceCount": 2,
-        "regionCount": 2,
-        "reasonZh": "共有2个来源、2个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-17T01:48:50.000Z"
-        },
-        {
-          "name": "DW",
-          "url": "https://www.dw.com/en/security-council-continues-to-be-in-deadlock-over-next-un-chief/a-80246496?maca=en-rss-en-all-1573-rdf",
-          "language": "en",
-          "publishedAt": "2026-12-17T03:41:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "titleZh": "美国最高法院将审查E·让·卡罗尔对特朗普的判决",
-      "summaryZh": "美国最高法院将审查E·让·卡罗尔针对特朗普的判决。特朗普在2024年被判向这位作家支付8300万美元，原因是诽谤。",
+      "titleZh": "特朗普在最后一刻否决爱泼斯坦法案，众议院宣读否决信",
+      "summaryZh": "特朗普在法案即将于周三成为法律前20分钟致信众议院宣布否决。随后，众议院投票推翻否决，参议院投票也完成，国会两院以跨党派方式否决了特朗普的否决。报道认为，这一结果显示出特朗普在华盛顿的影响力有所减弱。",
       "category": "政治",
       "regions": [
         "美国"
       ],
       "heat": {
-        "score": 91,
+        "score": 86,
         "sourceCount": 2,
         "regionCount": 1,
         "reasonZh": "共有2个来源、1个地区信号，且报道集中在过去24小时内。"
@@ -117,133 +21,98 @@
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-12-16T21:50:42.000Z"
+          "publishedAt": "2026-12-17T07:52:54.000Z"
         },
         {
           "name": "DW",
-          "url": "https://www.dw.com/en/us-supreme-court-to-hear-trump-appeal-in-e-jean-carroll-case/a-80245201?maca=en-rss-en-all-1573-rdf",
+          "url": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-all-1573-rdf",
           "language": "en",
-          "publishedAt": "2026-12-16T19:34:00.000Z"
+          "publishedAt": "2026-12-17T19:15:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "titleZh": "报道称一款人工智能工具正在加剧黑客攻击",
+      "summaryZh": "报道称，过去两个月黑客攻击活动激增，服务机构和大型品牌均受到影响。文章以一款人工智能工具为例，讨论网络安全领域进入“混乱阶段”。",
+      "category": "科技",
+      "regions": [
+        "全球"
+      ],
+      "heat": {
+        "score": 60,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+          "language": "en",
+          "publishedAt": "2026-12-18T00:32:48.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "titleZh": "美国众议院道德委员会将安迪·奥格尔斯移交司法部",
+      "summaryZh": "美国众议院道德委员会指控即将离任的共和党议员安迪·奥格尔斯违反竞选财务法。该委员会围绕“虚增”资金问题，将其移交美国司法部。",
+      "category": "财经",
+      "regions": [
+        "美国"
+      ],
+      "heat": {
+        "score": 60,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-18T00:21:30.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "titleZh": "维和人员遇难后，联合国特使要求以色列从叙利亚撤军",
+      "summaryZh": "联合国安理会延长了联合国脱离接触观察员部队的任务授权。与此同时，各方呼吁以色列军队撤出叙利亚南部。此前有维和人员死亡。",
+      "category": "国际",
+      "regions": [
+        "叙利亚",
+        "以色列"
+      ],
+      "heat": {
+        "score": 55,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-17T20:39:15.000Z"
         }
       ]
     },
     {
       "rank": 5,
-      "titleZh": "板球：巴基斯坦联赛为何从印度板球超级联赛挖角球员",
-      "summaryZh": "印度板球超级联赛自创办以来一直是全球顶尖T20板球运动员的首选目的地。如今，竞争对手巴基斯坦超级联赛正在从印度吸引顶尖外籍球员。",
+      "titleZh": "法国足球财务监管机构公布对马赛和里昂的处罚",
+      "summaryZh": "法国足球财务监管机构法国国家管理控制局裁定，里昂被实施薪资总额限制并被禁止引援。马赛被扣除1分，但获准在冬季转会窗口引援。两家俱乐部均负债严重。",
       "category": "体育",
       "regions": [
-        "印度",
-        "巴基斯坦"
+        "法国"
       ],
       "heat": {
-        "score": 49,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "DW",
-          "url": "https://www.dw.com/en/cricket-why-ipl-players-are-being-poached-by-pakistan/a-80239545?maca=en-rss-en-all-1573-rdf",
-          "language": "en",
-          "publishedAt": "2026-12-16T14:03:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "titleZh": "Meta的AI智能眼镜现在可以语音唤醒Muse",
-      "summaryZh": "Meta开始在美国的AI智能眼镜上以测试功能推出Muse，用户可用Muse的名字唤醒眼镜，并在不同设备间继续对话和任务。TechCrunch还报道，Muse现在可以生成图像和视频，并分享至Meta旗下多个应用。",
-      "category": "科技",
-      "regions": [
-        "美国"
-      ],
-      "heat": {
-        "score": 96,
-        "sourceCount": 2,
-        "regionCount": 1,
-        "reasonZh": "共有2个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-          "language": "en",
-          "publishedAt": "2026-12-16T18:30:00.000Z"
-        },
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-          "language": "en",
-          "publishedAt": "2026-12-17T01:09:22.000Z"
-        },
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-          "language": "en",
-          "publishedAt": "2026-12-16T20:38:07.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "titleZh": "Show HN：我80岁，用AI搭建了一个智慧游乐场",
-      "summaryZh": "Hacker News用户发布Show HN项目，称自己80岁并用AI搭建了一个智慧游乐场。该帖子获得218分和46条评论。",
-      "category": "科技",
-      "regions": [
-        "全球"
-      ],
-      "heat": {
-        "score": 64,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://wisdomtable.ai/",
-          "language": "en",
-          "publishedAt": "2026-12-16T23:02:25.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "titleZh": "“Safe AI”法案将使前沿开放权重模型不可行",
-      "summaryZh": "Hacker News上分享的一份PDF认为，“Safe AI”法案将使前沿开放权重模型变得不可行。该帖子获得25分和12条评论。",
-      "category": "科技",
-      "regions": [
-        "全球"
-      ],
-      "heat": {
-        "score": 64,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-          "language": "en",
-          "publishedAt": "2026-12-17T02:59:38.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "titleZh": "特朗普否决与爱泼斯坦案文件透明度相关的法案",
-      "summaryZh": "特朗普周三否决了一项法案，该法案旨在迫使美国司法部在爱泼斯坦案中提高透明度并披露更多文件。否决发生在午夜签署截止时间前几分钟。",
-      "category": "政治",
-      "regions": [
-        "美国"
-      ],
-      "heat": {
-        "score": 62,
+        "score": 52,
         "sourceCount": 1,
         "regionCount": 1,
         "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
@@ -251,20 +120,42 @@
       "sources": [
         {
           "name": "France 24 Francais",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261217-trump-met-son-veto-%C3%A0-une-loi-sur-la-transparence-de-documents-li%C3%A9s-%C3%A0-epstein",
+          "url": "https://www.france24.com/fr/sports/20261217-ligue-1-sanctions-gendarme-financier-dncg-contre-om-ol-sont-tomb%C3%A9es",
           "language": "fr",
-          "publishedAt": "2026-12-17T05:58:59.000Z"
+          "publishedAt": "2026-12-17T20:25:26.000Z"
         }
       ]
     },
     {
-      "rank": 10,
-      "titleZh": "Allstate几乎持续遭受AI工具攻击",
-      "summaryZh": "Hacker News上的讨论称，Allstate几乎持续遭受AI工具攻击。该帖子获得471分和351条评论。",
-      "category": "科技",
+      "rank": 6,
+      "titleZh": "以色列反政府抗议者封锁道路并发生暴力冲突",
+      "summaryZh": "以色列警方在耶路撒冷使用水炮和震爆弹，应对封锁道路的反政府抗议者。抗议活动发生暴力冲突。",
+      "category": "政治",
       "regions": [
-        "美国",
-        "全球"
+        "以色列"
+      ],
+      "heat": {
+        "score": 63,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-18T03:53:14.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "titleZh": "阿根廷法院放宽前总统基什内尔的软禁条件",
+      "summaryZh": "阿根廷法院裁定移除前总统克里斯蒂娜·基什内尔的电子脚环，并取消探视限制。法院同时维持其六年腐败罪判决。",
+      "category": "政治",
+      "regions": [
+        "阿根廷"
       ],
       "heat": {
         "score": 62,
@@ -274,10 +165,80 @@
       },
       "sources": [
         {
-          "name": "Hacker News",
-          "url": "https://www.allstate.com/serviceupdate",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/18/argentinian-court-eases-house-arrest-conditions-for-ex-president-kirchner?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-16T16:22:03.000Z"
+          "publishedAt": "2026-12-18T02:01:52.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "titleZh": "西班牙警方因欧盟欺诈调查前往极右翼沃克斯党总部",
+      "summaryZh": "西班牙警方因一项欧盟欺诈调查前往极右翼政党沃克斯党总部。与此同时，沃克斯党继续就以较小伙伴身份组建潜在联合政府进行谈判。",
+      "category": "政治",
+      "regions": [
+        "西班牙",
+        "欧盟"
+      ],
+      "heat": {
+        "score": 61,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+          "language": "en",
+          "publishedAt": "2026-12-17T22:13:02.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "titleZh": "突尼斯民众在阿拉伯之春16周年之际游行反对赛义德",
+      "summaryZh": "突尼斯市中心爆发抗议，民众在阿拉伯之春16周年之际游行反对总统凯斯·赛义德。抗议针对生活条件恶化以及赛义德治下自由受到限制。",
+      "category": "政治",
+      "regions": [
+        "突尼斯"
+      ],
+      "heat": {
+        "score": 60,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-17T22:40:03.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "titleZh": "特朗普批评国会推翻其对爱泼斯坦文件法案的否决",
+      "summaryZh": "美国总统特朗普批评国会推翻其否决。此前，议员们推翻了他对爱泼斯坦文件法案的否决。",
+      "category": "政治",
+      "regions": [
+        "美国"
+      ],
+      "heat": {
+        "score": 60,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-17T22:16:29.000Z"
         }
       ]
     }
