@@ -1,185 +1,70 @@
 {
-  "generatedAt": "2026-12-18T05:31:35.690Z",
+  "generatedAt": "2026-12-19T05:23:17.621Z",
   "windowHours": 24,
   "timezone": "Asia/Shanghai",
   "status": "fresh",
   "events": [
     {
       "rank": 1,
-      "titleZh": "特朗普在最后一刻否决爱泼斯坦法案，众议院宣读否决信",
-      "summaryZh": "特朗普在法案即将于周三成为法律前20分钟致信众议院宣布否决。随后，众议院投票推翻否决，参议院投票也完成，国会两院以跨党派方式否决了特朗普的否决。报道认为，这一结果显示出特朗普在华盛顿的影响力有所减弱。",
-      "category": "政治",
+      "titleZh": "联合国维和部队将在未来一年逐步撤出黎巴嫩",
+      "summaryZh": "联合国安理会通过决议，允许黎巴嫩维和任务在授权结束后继续开展部分活动，同时安排联合国驻黎巴嫩维和部队逐步撤出。报道称，该部队在黎巴嫩驻扎近50年后将撤离。",
+      "category": "国际",
       "regions": [
-        "美国"
+        "黎巴嫩",
+        "中东"
       ],
       "heat": {
-        "score": 86,
+        "score": 99,
         "sourceCount": 2,
-        "regionCount": 1,
-        "reasonZh": "共有2个来源、1个地区信号，且报道集中在过去24小时内。"
+        "regionCount": 2,
+        "reasonZh": "共有2个来源、2个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-12-17T07:52:54.000Z"
+          "publishedAt": "2026-12-18T19:57:35.000Z"
         },
         {
-          "name": "DW",
-          "url": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-all-1573-rdf",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-17T19:15:00.000Z"
+          "publishedAt": "2026-12-18T21:34:12.000Z"
         }
       ]
     },
     {
       "rank": 2,
-      "titleZh": "报道称一款人工智能工具正在加剧黑客攻击",
-      "summaryZh": "报道称，过去两个月黑客攻击活动激增，服务机构和大型品牌均受到影响。文章以一款人工智能工具为例，讨论网络安全领域进入“混乱阶段”。",
+      "titleZh": "扩大对人工智能研究的保障措施",
+      "summaryZh": "Hacker News上关于扩大人工智能研究保障措施的条目获得239分和189条评论。",
       "category": "科技",
       "regions": [
         "全球"
       ],
       "heat": {
-        "score": 60,
+        "score": 68,
         "sourceCount": 1,
         "regionCount": 1,
         "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+          "name": "Hacker News",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
           "language": "en",
-          "publishedAt": "2026-12-18T00:32:48.000Z"
+          "publishedAt": "2026-12-19T01:45:19.000Z"
         }
       ]
     },
     {
       "rank": 3,
-      "titleZh": "美国众议院道德委员会将安迪·奥格尔斯移交司法部",
-      "summaryZh": "美国众议院道德委员会指控即将离任的共和党议员安迪·奥格尔斯违反竞选财务法。该委员会围绕“虚增”资金问题，将其移交美国司法部。",
-      "category": "财经",
-      "regions": [
-        "美国"
-      ],
-      "heat": {
-        "score": 60,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-18T00:21:30.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "titleZh": "维和人员遇难后，联合国特使要求以色列从叙利亚撤军",
-      "summaryZh": "联合国安理会延长了联合国脱离接触观察员部队的任务授权。与此同时，各方呼吁以色列军队撤出叙利亚南部。此前有维和人员死亡。",
-      "category": "国际",
-      "regions": [
-        "叙利亚",
-        "以色列"
-      ],
-      "heat": {
-        "score": 55,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-17T20:39:15.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "titleZh": "法国足球财务监管机构公布对马赛和里昂的处罚",
-      "summaryZh": "法国足球财务监管机构法国国家管理控制局裁定，里昂被实施薪资总额限制并被禁止引援。马赛被扣除1分，但获准在冬季转会窗口引援。两家俱乐部均负债严重。",
-      "category": "体育",
-      "regions": [
-        "法国"
-      ],
-      "heat": {
-        "score": 52,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "France 24 Francais",
-          "url": "https://www.france24.com/fr/sports/20261217-ligue-1-sanctions-gendarme-financier-dncg-contre-om-ol-sont-tomb%C3%A9es",
-          "language": "fr",
-          "publishedAt": "2026-12-17T20:25:26.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "titleZh": "以色列反政府抗议者封锁道路并发生暴力冲突",
-      "summaryZh": "以色列警方在耶路撒冷使用水炮和震爆弹，应对封锁道路的反政府抗议者。抗议活动发生暴力冲突。",
+      "titleZh": "美国士兵因利用马杜罗抓捕计划在Polymarket下注被判欺诈",
+      "summaryZh": "一名美国士兵被指利用自己了解到的抓捕委内瑞拉前总统马杜罗的计划信息，在Polymarket下注获利超过40万美元，并因欺诈被定罪。",
       "category": "政治",
       "regions": [
-        "以色列"
-      ],
-      "heat": {
-        "score": 63,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-18T03:53:14.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "titleZh": "阿根廷法院放宽前总统基什内尔的软禁条件",
-      "summaryZh": "阿根廷法院裁定移除前总统克里斯蒂娜·基什内尔的电子脚环，并取消探视限制。法院同时维持其六年腐败罪判决。",
-      "category": "政治",
-      "regions": [
-        "阿根廷"
-      ],
-      "heat": {
-        "score": 62,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/18/argentinian-court-eases-house-arrest-conditions-for-ex-president-kirchner?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-18T02:01:52.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "titleZh": "西班牙警方因欧盟欺诈调查前往极右翼沃克斯党总部",
-      "summaryZh": "西班牙警方因一项欧盟欺诈调查前往极右翼政党沃克斯党总部。与此同时，沃克斯党继续就以较小伙伴身份组建潜在联合政府进行谈判。",
-      "category": "政治",
-      "regions": [
-        "西班牙",
-        "欧盟"
+        "美国",
+        "委内瑞拉"
       ],
       "heat": {
         "score": 61,
@@ -189,20 +74,146 @@
       },
       "sources": [
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+          "name": "DW",
+          "url": "https://www.dw.com/en/us-soldier-convicted-of-fraud-over-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-all-1573-rdf",
           "language": "en",
-          "publishedAt": "2026-12-17T22:13:02.000Z"
+          "publishedAt": "2026-12-19T01:54:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "titleZh": "古巴GDP崩溃，美国实施新制裁",
+      "summaryZh": "美国宣布对古巴的金融服务、制造业和能源部门实施新制裁。报道同时关注古巴国内生产总值崩溃的情况。",
+      "category": "财经",
+      "regions": [
+        "古巴",
+        "美国"
+      ],
+      "heat": {
+        "score": 59,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-18T22:43:57.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "titleZh": "2026年体育年度回顾",
+      "summaryZh": "France 24体育节目回顾2026年体育界的重要时刻，包括非洲国家杯决赛、世界杯、巴黎圣日耳曼的欧洲赛事双冠以及齐达内的回归。",
+      "category": "体育",
+      "regions": [
+        "全球",
+        "欧洲",
+        "非洲"
+      ],
+      "heat": {
+        "score": 53,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "France 24 Francais",
+          "url": "https://www.france24.com/fr/%C3%A9missions/caf%C3%A9-des-sports/20261218-bilan-de-l-ann%C3%A9e-2026-au-caf%C3%A9-des-sports",
+          "language": "fr",
+          "publishedAt": "2026-12-18T21:30:23.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "titleZh": "爱泼斯坦案：特朗普的否决被推翻，遭遇重大挫折",
+      "summaryZh": "美国国会参众两院以压倒性多数投票推翻特朗普对一项法案的否决，该法案要求司法部公开更多与爱泼斯坦案相关的文件。特朗普随后表示自己“没什么可隐瞒”。",
+      "category": "科技",
+      "regions": [
+        "美国"
+      ],
+      "heat": {
+        "score": 64,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "France 24 Francais",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-affaire-epstein-un-revers-cinglant-pour-donald-trump",
+          "language": "fr",
+          "publishedAt": "2026-12-18T16:55:23.000Z"
+        },
+        {
+          "name": "France 24 Francais",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-affaire-epstein-je-n-ai-rien-%C3%A0-cacher-se-d%C3%A9fend-donald-trump",
+          "language": "fr",
+          "publishedAt": "2026-12-18T16:48:20.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "titleZh": "在人工智能时代，许可证还有什么意义？",
+      "summaryZh": "Hacker News上关于“在人工智能时代，许可证还有什么意义”的提问获得160分和233条评论。",
+      "category": "科技",
+      "regions": [
+        "全球"
+      ],
+      "heat": {
+        "score": 62,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50954030",
+          "language": "en",
+          "publishedAt": "2026-12-18T16:59:32.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "titleZh": "美国大型零售商在消费者测试结果令人担忧后下架AI聊天机器人玩具",
+      "summaryZh": "在消费者测试出现令人担忧的结果后，美国多家大型零售商下架了AI聊天机器人玩具。",
+      "category": "科技",
+      "regions": [
+        "美国"
+      ],
+      "heat": {
+        "score": 61,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+          "language": "en",
+          "publishedAt": "2026-12-18T18:16:57.000Z"
         }
       ]
     },
     {
       "rank": 9,
-      "titleZh": "突尼斯民众在阿拉伯之春16周年之际游行反对赛义德",
-      "summaryZh": "突尼斯市中心爆发抗议，民众在阿拉伯之春16周年之际游行反对总统凯斯·赛义德。抗议针对生活条件恶化以及赛义德治下自由受到限制。",
+      "titleZh": "特朗普称台湾制造的芯片为“中国制造”",
+      "summaryZh": "特朗普将台湾制造的芯片称为“中国制造”，这偏离了美国长期支持台湾的立场。",
       "category": "政治",
       "regions": [
-        "突尼斯"
+        "美国",
+        "台湾",
+        "中国"
       ],
       "heat": {
         "score": 60,
@@ -212,23 +223,23 @@
       },
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
+          "name": "DW",
+          "url": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-rdf",
           "language": "en",
-          "publishedAt": "2026-12-17T22:40:03.000Z"
+          "publishedAt": "2026-12-19T00:08:00.000Z"
         }
       ]
     },
     {
       "rank": 10,
-      "titleZh": "特朗普批评国会推翻其对爱泼斯坦文件法案的否决",
-      "summaryZh": "美国总统特朗普批评国会推翻其否决。此前，议员们推翻了他对爱泼斯坦文件法案的否决。",
-      "category": "政治",
+      "titleZh": "美国政府将关税退款范围扩大至小型进口商",
+      "summaryZh": "美国政府将把电子关税退款系统扩展至此前被排除在外的小型进口商，使这些进口商能够获得退款。",
+      "category": "财经",
       "regions": [
         "美国"
       ],
       "heat": {
-        "score": 60,
+        "score": 59,
         "sourceCount": 1,
         "regionCount": 1,
         "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
@@ -236,9 +247,9 @@
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
+          "url": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-17T22:16:29.000Z"
+          "publishedAt": "2026-12-18T22:14:40.000Z"
         }
       ]
     }
