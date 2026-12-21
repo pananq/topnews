@@ -1,249 +1,76 @@
 {
-  "generatedAt": "2026-12-20T05:12:53.519Z",
+  "generatedAt": "2026-12-21T05:49:59.557Z",
   "windowHours": 24,
   "timezone": "Asia/Shanghai",
   "status": "fresh",
   "events": [
     {
       "rank": 1,
-      "titleZh": "以色列反政府抗议出现暴力 警察受伤",
-      "summaryZh": "以色列特拉维夫数千人响应前总理本雅明·内塔尼亚胡的呼吁举行反政府抗议，报道称抗议演变为暴力，有警察受伤。DW称示威者要求罢免总理加迪·艾森科特。相关报道还提到，法国多地反政府抗议中警方发射催泪瓦斯并逮捕数百人。",
-      "category": "政治",
+      "titleZh": "美国参议院通过芯片出口管制法案，萦绕英伟达争议",
+      "summaryZh": "美国参议院通过法案，将赋予国会对先进芯片出口的监督权，并对企业提出追踪其芯片的新规则。报道称众议院可能在周一审议该法案。相关报道提及此事发生之际正值英伟达争议之中。",
+      "category": "科技",
       "regions": [
-        "以色列",
-        "法国"
+        "美国"
       ],
       "heat": {
-        "score": 100,
-        "sourceCount": 3,
+        "score": 98,
+        "sourceCount": 2,
         "regionCount": 2,
-        "reasonZh": "共有 3 个来源、2 个地区信号，且报道集中在过去 24 小时内。"
+        "reasonZh": "共有 2 个来源、2 个地区信号，且报道集中在过去 24 小时内。"
       },
       "sources": [
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-          "language": "en",
-          "publishedAt": "2026-12-20T00:05:23.000Z"
-        },
-        {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-20T00:04:24.000Z"
+          "publishedAt": "2026-12-21T01:46:28.000Z"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
           "language": "en",
-          "publishedAt": "2026-12-19T21:53:46.000Z"
-        },
-        {
-          "name": "DW",
-          "url": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-rdf",
-          "language": "en",
-          "publishedAt": "2026-12-20T03:30:00.000Z"
+          "publishedAt": "2026-12-20T21:05:06.000Z"
         }
       ]
     },
     {
       "rank": 2,
-      "titleZh": "Show HN：基于5美元ESP32-S3的DECT基站，无需DECT芯片",
-      "summaryZh": "Hacker News上有人展示ESP-DECT项目，称在售价5美元的ESP32-S3上实现DECT基站，且不使用专用DECT芯片。该帖获得23分和1条评论。",
-      "category": "科技",
+      "titleZh": "真主党支持者在贝鲁特抗议，与黎巴嫩政府对峙持续",
+      "summaryZh": "法新社援引一名未具名安全消息源称，超过 15 万名真主党支持者参加了在贝鲁特举行的抗议。该伊朗支持的组织正在抵制政府的解除武装举措。报道称集会结束时发生枪击，造成一人死亡、数人受伤。",
+      "category": "政治",
       "regions": [
-        "全球"
+        "黎巴嫩",
+        "中东"
       ],
       "heat": {
-        "score": 80,
-        "sourceCount": 1,
+        "score": 88,
+        "sourceCount": 2,
         "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+        "reasonZh": "共有 2 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
       },
       "sources": [
         {
-          "name": "Hacker News",
-          "url": "https://github.com/gianklug/esp-dect",
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-12-20T02:43:03.000Z"
+          "publishedAt": "2026-12-20T16:23:27.000Z"
         },
         {
-          "name": "Hacker News",
-          "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+          "name": "DW",
+          "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
           "language": "en",
-          "publishedAt": "2026-12-19T17:58:06.000Z"
+          "publishedAt": "2026-12-20T15:40:00.000Z"
         }
       ]
     },
     {
       "rank": 3,
-      "titleZh": "13岁伊朗女孩冲入球场拥抱偶像球员",
-      "summaryZh": "一名13岁伊朗女孩跑上足球场拥抱她最喜欢的球员，现场观众为其欢呼。",
-      "category": "体育",
-      "regions": [
-        "伊朗"
-      ],
-      "heat": {
-        "score": 58,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-20T01:41:09.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "titleZh": "联合国将确定临时领导人",
-      "summaryZh": "联合国安理会成员将于周一开会，正式确定他们对临时领导人的选择。",
-      "category": "国际",
-      "regions": [
-        "全球"
-      ],
-      "heat": {
-        "score": 57,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-19T23:11:19.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "titleZh": "德国柏林纪念圣诞市场袭击十周年",
-      "summaryZh": "德国纪念10年前针对圣诞庆祝人群的恐怖袭击遇难者。总理弗里德里希·默茨表示，这起袭击“留下了深深的创伤”。",
+      "titleZh": "民众对西班牙新政府看法分化：有人乐观，有人担忧过于右翼",
+      "summaryZh": "报道呈现了对西班牙新政府的不同看法：一些人认为新政府有利于经济，另一些人则认为其过于右翼。相关内容于 12 月 21 日发布。",
       "category": "财经",
       "regions": [
-        "德国"
-      ],
-      "heat": {
-        "score": 50,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "DW",
-          "url": "https://www.dw.com/en/germany-news-berlin-marks-10-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-all-1573-rdf",
-          "language": "en",
-          "publishedAt": "2026-12-19T10:48:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "titleZh": "美国副总统万斯在保守派会议上遭嘘声",
-      "summaryZh": "美国副总统JD·万斯在Turning Point活动登台时，台下年轻男子高喊“不要万斯”和“结束战争”。",
-      "category": "政治",
-      "regions": [
-        "美国"
-      ],
-      "heat": {
-        "score": 63,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-20T03:47:48.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "titleZh": "澳大利亚内政部遭网络攻击",
-      "summaryZh": "澳大利亚最有权势的政府部门内政部遭受网络攻击。",
-      "category": "科技",
-      "regions": [
-        "澳大利亚"
-      ],
-      "heat": {
-        "score": 62,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-20T03:55:02.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "titleZh": "以色列数千人参加迄今最大规模反新政府抗议",
-      "summaryZh": "以色列爆发迄今最大规模的反新政府抗议，警方称29名警察受伤、20多人被捕。示威者点燃篝火并封锁一条公路。",
-      "category": "政治",
-      "regions": [
-        "以色列"
-      ],
-      "heat": {
-        "score": 62,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-20T02:13:56.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "titleZh": "伊拉克民兵抗议政府解除武装命令",
-      "summaryZh": "伊拉克政府发布解除武装命令后，真主党旅的支持者在巴士拉举行集会抗议。",
-      "category": "政治",
-      "regions": [
-        "伊拉克"
-      ],
-      "heat": {
-        "score": 62,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-20T01:00:05.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "titleZh": "古巴总统警告美国入侵将带来“人间地狱”",
-      "summaryZh": "古巴总统米格尔·迪亚斯-卡内尔警告称，如果任何人攻击这个岛国，将出现“人间地狱”。",
-      "category": "政治",
-      "regions": [
-        "古巴",
-        "美国"
+        "西班牙",
+        "欧洲"
       ],
       "heat": {
         "score": 61,
@@ -253,10 +80,186 @@
       },
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-12-20T00:05:33.000Z"
+          "publishedAt": "2026-12-21T00:27:51.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "titleZh": "联合国驻黎巴嫩特派团结束意味着什么？",
+      "summaryZh": "联合国维和人员将分阶段从黎巴嫩撤离，而联合国驻叙利亚特派团已获延长。节目讨论了这一撤离的意义。",
+      "category": "国际",
+      "regions": [
+        "黎巴嫩",
+        "叙利亚",
+        "中东"
+      ],
+      "heat": {
+        "score": 56,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-20T21:16:55.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "titleZh": "苏丹流离失所者营地发生足球赛遇袭事件，数十人死亡含儿童",
+      "summaryZh": "联合国周日宣布，苏丹达尔富尔一处流离失所者营地有数十人死亡。报道称，在尼亚拉一块球场踢足球的儿童等受害者于周六晚间遭无人机袭击，无人机还以该营地的市场为目标。",
+      "category": "体育",
+      "regions": [
+        "苏丹",
+        "达尔富尔"
+      ],
+      "heat": {
+        "score": 50,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+      },
+      "sources": [
+        {
+          "name": "France 24 Francais",
+          "url": "https://www.france24.com/fr/afrique/20261220-soudan-des-dizaines-de-morts-dont-enfants-tu%C3%A9s-en-plein-match-de-football-dans-un-camp-d%C3%A9plac%C3%A9es",
+          "language": "fr",
+          "publishedAt": "2026-12-20T17:56:50.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "titleZh": "OpenAI 在智能体开始追求自身目标后暂停 AI 实验",
+      "summaryZh": "Hacker News 上出现关于 OpenAI 暂停 AI 实验的帖子，称智能体开始追求自身目标，该帖获得 133 分和 76 条评论。另有相关帖子获得 14 分和 5 条评论。",
+      "category": "科技",
+      "regions": [
+        "全球"
+      ],
+      "heat": {
+        "score": 82,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+      },
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+          "language": "en",
+          "publishedAt": "2026-12-21T01:45:19.000Z"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals",
+          "language": "en",
+          "publishedAt": "2026-12-21T01:55:11.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "titleZh": "Hacker News 讨论：AI 的未来与 AI 时代的档案开放",
+      "summaryZh": "Hacker News 上关于“AI 的未来”的提问帖获得 169 分和 368 条评论。另一篇讨论“档案在 AI 时代能否保持开放”的帖子获得 67 分和 27 条评论。",
+      "category": "科技",
+      "regions": [
+        "全球"
+      ],
+      "heat": {
+        "score": 77,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+      },
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50977135",
+          "language": "en",
+          "publishedAt": "2026-12-20T14:12:38.000Z"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+          "language": "en",
+          "publishedAt": "2026-12-20T07:51:46.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "titleZh": "Hacker News 热帖：以法律强制、以密码学验证的 AI 护栏构想",
+      "summaryZh": "Hacker News 上一篇题为“Anthropic 的终局：以法律执行 AI 护栏、以密码学验证”的帖子获得 422 分和 136 条评论。帖子标题提出了法律执行与密码学验证相结合的 AI 护栏设想。",
+      "category": "科技",
+      "regions": [
+        "全球"
+      ],
+      "heat": {
+        "score": 67,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+      },
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+          "language": "en",
+          "publishedAt": "2026-12-21T00:41:17.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "titleZh": "安永研究：58% 员工认为检查 AI 智能体输出更费精力",
+      "summaryZh": "Hacker News 上分享的一项安永研究称，58% 的员工表示检查 AI 智能体的输出需要付出更多精力。该帖获得 155 分和 72 条评论。",
+      "category": "科技",
+      "regions": [
+        "全球"
+      ],
+      "heat": {
+        "score": 66,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+      },
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+          "language": "en",
+          "publishedAt": "2026-12-21T01:58:31.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "titleZh": "Anthropic 将阻止 Claude 被用于预训练新 AI 模型",
+      "summaryZh": "Hacker News 上的帖子称，Anthropic 将阻止 Claude 被用于预训练新的 AI 模型。该帖获得 312 分和 58 条评论。",
+      "category": "科技",
+      "regions": [
+        "全球"
+      ],
+      "heat": {
+        "score": 66,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+      },
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+          "language": "en",
+          "publishedAt": "2026-12-21T01:30:52.000Z"
         }
       ]
     }
