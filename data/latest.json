@@ -1,52 +1,243 @@
 {
-  "generatedAt": "2026-12-22T06:48:39.565Z",
+  "generatedAt": "2026-12-23T06:10:50.013Z",
   "windowHours": 24,
   "timezone": "Asia/Shanghai",
-  "status": "fresh",
+  "status": "partial",
   "events": [
     {
       "rank": 1,
-      "titleZh": "美国国会通过人工智能芯片出口限制法案，此前曝出英伟达丑闻",
-      "summaryZh": "美国国会通过三项芯片出口管制法案，众议院以331票对0票的结果将其送交总统特朗普签署，其中包括《AI OVERWATCH Act》《MATCH Act》和《Chip Security Act》。报道称，此举旨在阻止中国获得对人工智能产业至关重要的芯片。中国商务部警告，如果美国推进这些措施，中方将采取反制措施；欧盟委员会和荷兰领导人也对这些决定提出批评。",
+      "titleZh": "美国联邦贸易委员会起诉Roblox及其CEO，指其儿童安全承诺“空头支票”",
+      "summaryZh": "美国联邦贸易委员会联合宾夕法尼亚州和犹他州在犹他联邦法院对Roblox及其CEO David Baszucki提起诉讼，指其就儿童安全功能误导家长，并未能保护儿童和青少年的个人信息。起诉书称，Roblox宣传的聊天过滤和COPPA合规等安全保护是“空头承诺”，并指其设计选择优先考虑用户互动和收入而非儿童安全。",
       "category": "科技",
       "regions": [
-        "美国",
-        "中国",
-        "欧盟",
-        "荷兰"
+        "美国"
       ],
       "heat": {
         "score": 100,
         "sourceCount": 3,
         "regionCount": 2,
-        "reasonZh": "共有 3 个来源、2 个地区信号，且报道集中在过去 24 小时内。"
+        "reasonZh": "共有3个来源、2个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-12-22T06:38:41.000Z"
-        },
-        {
-          "name": "DW",
-          "url": "https://www.dw.com/en/us-congress-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
-          "language": "en",
-          "publishedAt": "2026-12-22T06:45:00.000Z"
+          "publishedAt": "2026-12-22T11:56:42.000Z"
         },
         {
           "name": "The Verge",
-          "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+          "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
           "language": "en",
-          "publishedAt": "2026-12-21T23:05:26.000Z"
+          "publishedAt": "2026-12-22T15:19:40.000Z"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+          "language": "en",
+          "publishedAt": "2026-12-22T16:36:21.000Z"
         }
       ]
     },
     {
       "rank": 2,
-      "titleZh": "Hacker News 讨论：在晚于 Claude 5.5 的模型中，结构化输出可能永远无法完全匹配模式",
-      "summaryZh": "Hacker News 上一则获得25分、6条评论的讨论帖声称，在晚于 Claude 5.5 的模型中，结构化输出可能永远无法完全符合模式定义。同一新闻聚类中还有一则获得12分、1条评论的帖子，题为《真正的 AI 反弹可能开始》。",
+      "titleZh": "特朗普会晤以色列新总理艾森科特，称暂无进一步对伊朗军事行动计划",
+      "summaryZh": "以色列新总理加迪·艾森科特在佛罗里达州海湖庄园与美国总统特朗普首次会面，称特朗普是“以色列最好的朋友”。特朗普在会后表示，目前没有立即对伊朗采取军事行动的计划。",
+      "category": "政治",
+      "regions": [
+        "美国",
+        "以色列",
+        "伊朗",
+        "中东"
+      ],
+      "heat": {
+        "score": 100,
+        "sourceCount": 2,
+        "regionCount": 2,
+        "reasonZh": "共有2个来源、2个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+          "language": "en",
+          "publishedAt": "2026-12-23T02:16:02.000Z"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-23T01:49:45.000Z"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-23T01:20:45.000Z"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-22T22:55:17.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "titleZh": "俄罗斯在圣诞停火前袭击乌克兰基辅和扎波罗热",
+      "summaryZh": "官员称基辅遭弹道导弹袭击造成1人死亡，扎波罗热遇袭造成6人死亡。报道指出，在三次48小时停火中的第一次开始前，俄乌双方都加大了攻击。德国之声分析称，这一圣诞停火是否可能带来更长期的休战仍待观察。",
+      "category": "国际",
+      "regions": [
+        "乌克兰",
+        "俄罗斯",
+        "欧洲"
+      ],
+      "heat": {
+        "score": 100,
+        "sourceCount": 2,
+        "regionCount": 2,
+        "reasonZh": "共有2个来源、2个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-23T00:18:25.000Z"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf",
+          "language": "en",
+          "publishedAt": "2026-12-23T06:02:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "titleZh": "马拉多纳医疗团队因足球传奇之死被判刑",
+      "summaryZh": "阿根廷一家法院判处马拉多纳医疗团队三名成员监禁，涉及其2020年的死亡。德国之声报道称，马拉多纳的私人医生被判10年监禁，六名医疗团队成员被定罪。马拉多纳于2020年11月在布宜诺斯艾利斯附近家中因心脏骤停去世。",
       "category": "体育",
+      "regions": [
+        "阿根廷",
+        "南美洲"
+      ],
+      "heat": {
+        "score": 94,
+        "sourceCount": 2,
+        "regionCount": 2,
+        "reasonZh": "共有2个来源、2个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-22T21:34:26.000Z"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/maradona-s-personal-doctor-sentenced-to-10-years-in-prison/a-80280952?maca=en-rss-en-all-1573-rdf",
+          "language": "en",
+          "publishedAt": "2026-12-22T16:46:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "titleZh": "第五条财经要闻",
+      "summaryZh": "自动摘要：该事件已有来源报道。当前保留来源链接供继续阅读。",
+      "category": "财经",
+      "regions": [
+        "全球"
+      ],
+      "heat": {
+        "score": 80,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+      },
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://github.com/anthropics/crypto-notes",
+          "language": "en",
+          "publishedAt": "2026-12-22T19:56:29.000Z"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
+          "language": "en",
+          "publishedAt": "2026-12-23T05:03:17.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "titleZh": "印度禁止外国人参加反政府抗议",
+      "summaryZh": "英国广播公司报道，印度发布命令禁止外国人参加反政府抗议。数周前，宝莱坞演员伊姆兰·汗因参加抗议被要求离开印度。",
+      "category": "政治",
+      "regions": [
+        "印度",
+        "南亚"
+      ],
+      "heat": {
+        "score": 99,
+        "sourceCount": 2,
+        "regionCount": 2,
+        "reasonZh": "共有2个来源、2个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+          "language": "en",
+          "publishedAt": "2026-12-22T07:46:08.000Z"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-23T01:48:47.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "titleZh": "俄罗斯空袭在圣诞停火前夕造成乌克兰至少七人死亡",
+      "summaryZh": "英国广播公司报道，俄罗斯空袭在三次48小时停火中的第一次开始前数小时造成至少7人死亡，双方还加大了对桥梁的攻击。德国之声称，基辅至少有1人死亡，扎波罗热有6人死亡、9人受伤，其中包括一名儿童，俄方确认实施了“大规模打击”。",
+      "category": "国际",
+      "regions": [
+        "乌克兰",
+        "俄罗斯"
+      ],
+      "heat": {
+        "score": 90,
+        "sourceCount": 2,
+        "regionCount": 1,
+        "reasonZh": "共有2个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "language": "en",
+          "publishedAt": "2026-12-23T03:54:52.000Z"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf",
+          "language": "en",
+          "publishedAt": "2026-12-22T21:59:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "titleZh": "第八条科技要闻",
+      "summaryZh": "自动摘要：该事件已有来源报道。当前保留来源链接供继续阅读。",
+      "category": "科技",
       "regions": [
         "全球"
       ],
@@ -59,174 +250,48 @@
       "sources": [
         {
           "name": "Hacker News",
-          "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
+          "url": "https://github.com/plattegruber/kitbash-ui",
           "language": "en",
-          "publishedAt": "2026-12-22T01:24:01.000Z"
+          "publishedAt": "2026-12-23T02:52:30.000Z"
         },
         {
           "name": "Hacker News",
-          "url": "https://www.theatlantic.com/culture/2026/12/2026-the-year-of-ai-inevitablism/689884/",
+          "url": "https://theconsensus.dev/p/2026/12/20/the-job-market-in-software-infrastructure.html",
           "language": "en",
-          "publishedAt": "2026-12-22T04:30:31.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "titleZh": "Hacker News 讨论：DeepSeek 的定价可能促使 Anthropic 影响政府监管",
-      "summaryZh": "Hacker News 上一则获得416分、174条评论的讨论帖提出，DeepSeek 的定价可能促使 Anthropic 影响政府监管。该帖在社区中获得较高互动量。",
-      "category": "政治",
-      "regions": [
-        "全球"
-      ],
-      "heat": {
-        "score": 69,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-          "language": "en",
-          "publishedAt": "2026-12-22T02:18:16.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "titleZh": "联合国：安理会指定圭亚那人凯瑟琳·波拉德担任临时负责人",
-      "summaryZh": "联合国安理会于周一选定高级官员凯瑟琳·波拉德临时领导联合国。如果联合国大会确认，她将于2027年1月1日至2月28日接替即将卸任的秘书长、葡萄牙人安东尼奥·古特雷斯。",
-      "category": "国际",
-      "regions": [
-        "联合国",
-        "圭亚那",
-        "葡萄牙"
-      ],
-      "heat": {
-        "score": 65,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "France 24 Francais",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261221-conseil-s%C3%A9curit%C3%A9-onu-d%C3%A9signe-catherine-pollard-pour-presidence-par-interim-guterres",
-          "language": "fr",
-          "publishedAt": "2026-12-21T21:19:07.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "titleZh": "12月19日法国游行期间圣诞市场是否遭到袭击？",
-      "summaryZh": "在12月19日周六的动员后，一段显示圣诞装置被焚烧的视频在社交网络流传。有用户声称这些画面拍摄于法国，但事实上它们拍摄于另一个欧洲国家。",
-      "category": "财经",
-      "regions": [
-        "法国",
-        "欧洲"
-      ],
-      "heat": {
-        "score": 54,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "France 24 Francais",
-          "url": "https://www.france24.com/fr/france/20261221-march%C3%A9-de-no%C3%ABl-a-t-il-%C3%A9t%C3%A9-attaqu%C3%A9-france-manifestations-19-d%C3%A9cembre-intox",
-          "language": "fr",
-          "publishedAt": "2026-12-21T19:34:22.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "titleZh": "IACR 董事会就人工智能与开放密码学研究的未来发表声明",
-      "summaryZh": "Hacker News 上一则获得73分、15条评论的讨论帖转发了国际密码学研究协会（IACR）董事会关于人工智能与开放密码学研究未来的声明。同一新闻聚类中还有一则题为《GPT-6.2 Cyber》的帖子，获得22分、0条评论。",
-      "category": "科技",
-      "regions": [
-        "全球"
-      ],
-      "heat": {
-        "score": 77,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://iacr.org/policy/ai_statement.html",
-          "language": "en",
-          "publishedAt": "2026-12-21T22:56:11.000Z"
-        },
-        {
-          "name": "Hacker News",
-          "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
-          "language": "en",
-          "publishedAt": "2026-12-21T20:36:38.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "titleZh": "巴勒斯坦周报：以色列新政府释放谈判信号，但袭击仍在继续",
-      "summaryZh": "报道指出，以色列新政府在其首个完整周内承诺保持克制。但逮捕、定居点批准和杀戮事件仍在持续。",
-      "category": "政治",
-      "regions": [
-        "以色列",
-        "巴勒斯坦"
-      ],
-      "heat": {
-        "score": 64,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-22T05:30:27.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "titleZh": "特朗普将在佛罗里达会见以色列的艾森科特：有何看点",
-      "summaryZh": "报道关注以色列新总理将如何在会见中面对修复紧张关系的挑战，而这一关系因美国国内政治分歧而承压。",
-      "category": "政治",
-      "regions": [
-        "美国",
-        "以色列"
-      ],
-      "heat": {
-        "score": 63,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-22T05:00:41.000Z"
+          "publishedAt": "2026-12-22T23:12:19.000Z"
         }
       ]
     },
     {
       "rank": 9,
-      "titleZh": "澳大利亚情报机构将网络攻击归咎于“机会主义”犯罪分子",
-      "summaryZh": "澳大利亚情报机构将相关网络攻击归因于“机会主义”犯罪分子。总理安东尼·阿尔巴尼斯承诺保护消费者和企业，并维持供应链运转。",
-      "category": "政治",
+      "titleZh": "Cloudflare“负责任AI”页面不再声明不用用户数据训练大模型",
+      "summaryZh": "Hacker News上的条目指出，Cloudflare的“负责任AI”页面已不再声明不会使用用户数据训练大语言模型。该条目获得343分和32条评论。",
+      "category": "科技",
       "regions": [
-        "澳大利亚"
+        "全球"
+      ],
+      "heat": {
+        "score": 65,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51016411",
+          "language": "en",
+          "publishedAt": "2026-12-23T00:28:03.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "titleZh": "第十条科技要闻",
+      "summaryZh": "自动摘要：该事件已有来源报道。当前保留来源链接供继续阅读。",
+      "category": "科技",
+      "regions": [
+        "全球"
       ],
       "heat": {
         "score": 63,
@@ -236,34 +301,10 @@
       },
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
+          "name": "Hacker News",
+          "url": "https://mistral.ai/news/mistral-discovery/",
           "language": "en",
-          "publishedAt": "2026-12-22T04:15:33.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "titleZh": "艾森科特启程前往首次会见特朗普总统",
-      "summaryZh": "以色列总理加迪·艾森科特在启程前往与美国总统特朗普的首次会面前对特朗普表示赞赏。",
-      "category": "政治",
-      "regions": [
-        "以色列",
-        "美国"
-      ],
-      "heat": {
-        "score": 61,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-22T02:26:20.000Z"
+          "publishedAt": "2026-12-22T15:58:09.000Z"
         }
       ]
     }
