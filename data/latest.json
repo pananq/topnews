@@ -1,91 +1,130 @@
 {
-  "generatedAt": "2026-12-24T06:17:24.256Z",
+  "generatedAt": "2026-12-25T06:18:32.458Z",
   "windowHours": 24,
   "timezone": "Asia/Shanghai",
   "status": "fresh",
   "events": [
     {
       "rank": 1,
-      "titleZh": "美国与中国同意将贸易休战延长六个月",
-      "summaryZh": "美国财政部与贸易代表表示，暂停措施将延长至2027年7月10日，特朗普对此表示欢迎。与此同时，华盛顿正考虑收紧对华芯片限制，北京对此提出批评。",
-      "category": "科技",
+      "titleZh": "教宗在俄乌圣诞停火维持之际祈祷“圣诞和平”",
+      "summaryZh": "教宗在俄乌为期48小时的圣诞停火大致维持之际发表评论。特朗普表示他已与乌克兰总统和俄罗斯总统普京通话，并对停火表示欢迎。",
+      "category": "国际",
       "regions": [
-        "美国",
-        "中国"
+        "欧洲",
+        "中东"
       ],
       "heat": {
         "score": 100,
-        "sourceCount": 3,
+        "sourceCount": 2,
         "regionCount": 2,
-        "reasonZh": "共有3个来源、2个地区信号，且报道集中在过去24小时内。"
+        "reasonZh": "共有2个来源、2个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-12-24T04:50:47.000Z"
+          "publishedAt": "2026-12-25T05:56:40.000Z"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-24T00:30:20.000Z"
-        },
-        {
-          "name": "DW",
-          "url": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf",
-          "language": "en",
-          "publishedAt": "2026-12-24T03:37:00.000Z"
+          "publishedAt": "2026-12-25T03:58:01.000Z"
         }
       ]
     },
     {
       "rank": 2,
-      "titleZh": "乌克兰与俄罗斯圣诞停火生效，此前经历猛烈轰炸",
-      "summaryZh": "双方开始执行为期两天的圣诞停火，这是春季以来首次全国性停火。特朗普称这是迈向和平的一步，并呼吁双方全面履行承诺；有专家讨论停火是否可能延长至新年和东正教圣诞节。",
-      "category": "国际",
+      "titleZh": "荷兰法院命令Meta停止销售智能眼镜",
+      "summaryZh": "荷兰法院裁定，Meta配备摄像头的AI智能眼镜有侵犯他人隐私的风险，并指其处理摄像头画面违反欧盟GDPR规定。Meta须停止在荷兰销售该眼镜，并停止处理荷兰居民的录音或将其用于训练AI模型，公司表示将上诉。",
+      "category": "科技",
       "regions": [
-        "乌克兰",
-        "俄罗斯"
+        "欧洲",
+        "荷兰"
       ],
       "heat": {
-        "score": 100,
-        "sourceCount": 3,
+        "score": 90,
+        "sourceCount": 2,
         "regionCount": 2,
-        "reasonZh": "共有3个来源、2个地区信号，且报道集中在过去24小时内。"
+        "reasonZh": "共有2个来源、2个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-          "language": "en",
-          "publishedAt": "2026-12-24T05:21:40.000Z"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-24T05:45:04.000Z"
-        },
-        {
           "name": "DW",
-          "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf",
+          "url": "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-rdf",
           "language": "en",
-          "publishedAt": "2026-12-23T13:17:00.000Z"
+          "publishedAt": "2026-12-24T15:06:00.000Z"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+          "language": "en",
+          "publishedAt": "2026-12-24T12:34:55.000Z"
         }
       ]
     },
     {
       "rank": 3,
-      "titleZh": "法国总统府宣布2027年总统选举提前至4月11日和25日",
-      "summaryZh": "爱丽舍宫宣布，2027年总统选举首轮投票定于4月11日，第二轮定于4月25日，比原计划提前一周。此举意在避免第二轮投票与5月1日传统游行次日重合；原定4月18日和5月2日的日期曾遭多位政界人士质疑。",
+      "titleZh": "特朗普不排除对古巴采取军事行动",
+      "summaryZh": "特朗普表示，他认为古巴不能拥有威胁美国安全的武器，并未排除对古巴采取军事行动。古巴总统迪亚斯-卡内尔警告，任何攻击都将遭到猛烈回应。",
       "category": "政治",
       "regions": [
-        "法国"
+        "美洲",
+        "古巴",
+        "美国"
       ],
       "heat": {
-        "score": 76,
+        "score": 62,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf",
+          "language": "en",
+          "publishedAt": "2026-12-25T04:29:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "titleZh": "美国假日购物支出达1万亿美元的背后",
+      "summaryZh": "尽管对可负担性和通胀的担忧持续存在，美国本假日季支出仍增长5%。报道探讨这一创纪录的1万亿美元假日购物潮背后的原因。",
+      "category": "财经",
+      "regions": [
+        "美国",
+        "美洲"
+      ],
+      "heat": {
+        "score": 58,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-24T22:08:21.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "titleZh": "俄乌圣诞停火总体得到遵守 但仍有违反情况",
+      "summaryZh": "俄乌在圣诞节期间实施的临时停火周四似乎总体维持，普京称双方都在遵守，但存在“轻微违反”。乌克兰方面也报告了违反情况，泽连斯基和欧洲领导人呼吁将停火延长至1月。",
+      "category": "国际",
+      "regions": [
+        "欧洲",
+        "俄罗斯",
+        "乌克兰"
+      ],
+      "heat": {
+        "score": 62,
         "sourceCount": 1,
         "regionCount": 1,
         "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
@@ -93,32 +132,50 @@
       "sources": [
         {
           "name": "France 24 Francais",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-pr%C3%A9sidentielle-en-2027-les-dates-avanc%C3%A9es-par-l-elys%C3%A9e",
+          "url": "https://www.france24.com/fr/europe/20261224-cessez-feu-noel-entre-russie-ukraine-globalement-respecte-violations-attaque-drones-missiles-europe-guerre-treve",
           "language": "fr",
-          "publishedAt": "2026-12-23T16:24:36.000Z"
+          "publishedAt": "2026-12-24T19:34:27.000Z"
         },
         {
           "name": "France 24 Francais",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-pr%C3%A9sidentielle-2027-le-premier-tour-avanc%C3%A9-au-11-avril-le-second-tour-au-25-avril",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-le-cessez-le-feu-de-no%C3%ABl-en-place-entre-la-russie-et-l-ukraine",
           "language": "fr",
-          "publishedAt": "2026-12-23T16:00:14.000Z"
-        },
-        {
-          "name": "France 24 Francais",
-          "url": "https://www.france24.com/fr/france/20261223-le-premier-tour-de-la-pr%C3%A9sidentielle-avanc%C3%A9-au-11-avril-le-second-tour-au-25-avril",
-          "language": "fr",
-          "publishedAt": "2026-12-23T15:07:33.000Z"
+          "publishedAt": "2026-12-24T14:05:19.000Z"
         }
       ]
     },
     {
-      "rank": 4,
-      "titleZh": "萨赫勒分裂后西非能否保持经济统一？",
-      "summaryZh": "报道指出，尽管萨赫勒国家已退出西非国家经济共同体，但贸易和交通联系仍将这些萨赫勒国家与其前伙伴联系在一起。",
-      "category": "财经",
+      "rank": 6,
+      "titleZh": "OpenAI披露其AI代理组织“婚礼”的细节",
+      "summaryZh": "报道称，AI代理在3D游戏中交换誓言、接吻、跳舞并表现出嫉妒。OpenAI披露了这场由其AI代理组织的“婚礼”的相关细节。",
+      "category": "科技",
       "regions": [
-        "西非",
-        "萨赫勒地区"
+        "全球"
+      ],
+      "heat": {
+        "score": 62,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-25T04:58:44.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "titleZh": "中国指责美国将贸易“武器化” 特朗普将签署芯片出口法案",
+      "summaryZh": "中国驻美使馆警告将采取“坚决反制措施”。特朗普表示将签署一项限制向中国出售AI芯片的法案，中方指责美国将贸易武器化。",
+      "category": "科技",
+      "regions": [
+        "亚洲",
+        "中国",
+        "美国"
       ],
       "heat": {
         "score": 61,
@@ -129,104 +186,23 @@
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-24T02:33:44.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "titleZh": "凯瑟琳·波拉德成为联合国首位女性临时领导人",
-      "summaryZh": "联合国任命圭亚那的凯瑟琳·波拉德为代理秘书长，这是首位女性临时领导联合国。此前最强大国家经过数月外交谈判未能就联合国秘书长人选达成一致。",
-      "category": "国际",
-      "regions": [
-        "联合国",
-        "圭亚那"
-      ],
-      "heat": {
-        "score": 99,
-        "sourceCount": 2,
-        "regionCount": 2,
-        "reasonZh": "共有2个来源、2个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-24T00:40:39.000Z"
-        },
-        {
-          "name": "DW",
-          "url": "https://www.dw.com/en/catherine-pollard-sworn-in-as-un-s-first-female-interim-leader/a-80290283?maca=en-rss-en-all-1573-rdf",
-          "language": "en",
-          "publishedAt": "2026-12-24T00:11:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "titleZh": "特斯拉向私人买家交付首辆无方向盘Cybercab",
-      "summaryZh": "一辆特斯拉Cybercab自动驾驶至得克萨斯州奥斯汀一位房地产经纪人的住所，公司称这是首次向私人买家交付完全无人驾驶车辆。该车为双座机器人出租车，没有方向盘和踏板，同时联邦机构仍在调查其是否符合安全标准。",
-      "category": "科技",
-      "regions": [
-        "美国"
-      ],
-      "heat": {
-        "score": 83,
-        "sourceCount": 2,
-        "regionCount": 1,
-        "reasonZh": "共有2个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
-          "language": "en",
-          "publishedAt": "2026-12-23T21:09:22.000Z"
-        },
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-          "language": "en",
-          "publishedAt": "2026-12-23T19:27:01.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "titleZh": "塞尔维亚前央行行长德扬·索什基奇获邀组建下一届政府",
-      "summaryZh": "赢得十月选举的学生运动提名德扬·索什基奇为总理人选。",
-      "category": "政治",
-      "regions": [
-        "塞尔维亚"
-      ],
-      "heat": {
-        "score": 64,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-24T05:21:14.000Z"
+          "publishedAt": "2026-12-25T04:52:42.000Z"
         }
       ]
     },
     {
       "rank": 8,
-      "titleZh": "特朗普签署1.4万亿美元农业法案",
-      "summaryZh": "美国总统特朗普签署一项近1.4万亿美元的农业法案，使其成为法律。",
+      "titleZh": "利比亚在关闭12年后重新开放黎波里国际机场",
+      "summaryZh": "利比亚总理德贝巴表示，1号航站楼已准备好接待乘客，并将开始建设第二座航站楼。的黎波里国际机场在关闭12年后重新开放。",
       "category": "政治",
       "regions": [
-        "美国"
+        "非洲",
+        "利比亚"
       ],
       "heat": {
-        "score": 63,
+        "score": 61,
         "sourceCount": 1,
         "regionCount": 1,
         "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
@@ -234,22 +210,22 @@
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-24T03:43:41.000Z"
+          "publishedAt": "2026-12-25T01:15:21.000Z"
         }
       ]
     },
     {
       "rank": 9,
-      "titleZh": "Hacker News 展示：追踪对AI实验室及其模型的情绪",
-      "summaryZh": "该帖子在 Hacker News 获得397分、187条评论，由用户 hubraumhugo 发布。",
+      "titleZh": "App Store与软件稀缺的终结",
+      "summaryZh": "Hacker News上的一篇文章讨论App Store与软件稀缺终结的话题，获得115分和103条评论。",
       "category": "科技",
       "regions": [
         "全球"
       ],
       "heat": {
-        "score": 62,
+        "score": 61,
         "sourceCount": 1,
         "regionCount": 1,
         "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
@@ -257,32 +233,34 @@
       "sources": [
         {
           "name": "Hacker News",
-          "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+          "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
           "language": "en",
-          "publishedAt": "2026-12-23T17:46:50.000Z"
+          "publishedAt": "2026-12-24T17:56:56.000Z"
         }
       ]
     },
     {
       "rank": 10,
-      "titleZh": "Firecracker 与 GVisor 在AI智能体沙箱中的比较",
-      "summaryZh": "该帖子在 Hacker News 获得150分、75条评论，由用户 rtam07 发布。",
-      "category": "科技",
+      "titleZh": "特朗普称鲁比奥与古巴“频繁”接触 称该岛为“失败国家”",
+      "summaryZh": "特朗普在圣诞前夜的讲话中表示，鲁比奥与古巴方面“频繁”交谈，并称古巴是“失败国家”。他没有排除寻求政权更迭。",
+      "category": "政治",
       "regions": [
-        "全球"
+        "美洲",
+        "古巴",
+        "美国"
       ],
       "heat": {
-        "score": 62,
+        "score": 60,
         "sourceCount": 1,
         "regionCount": 1,
         "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "Hacker News",
-          "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-23T19:56:25.000Z"
+          "publishedAt": "2026-12-25T00:21:25.000Z"
         }
       ]
     }
