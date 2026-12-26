@@ -1,266 +1,257 @@
 {
-  "generatedAt": "2026-12-25T06:18:32.458Z",
+  "generatedAt": "2026-12-26T06:06:00.738Z",
   "windowHours": 24,
   "timezone": "Asia/Shanghai",
   "status": "fresh",
   "events": [
     {
       "rank": 1,
-      "titleZh": "教宗在俄乌圣诞停火维持之际祈祷“圣诞和平”",
-      "summaryZh": "教宗在俄乌为期48小时的圣诞停火大致维持之际发表评论。特朗普表示他已与乌克兰总统和俄罗斯总统普京通话，并对停火表示欢迎。",
-      "category": "国际",
+      "titleZh": "伊朗威胁：若战事重启，将打击美国人工智能基础设施",
+      "summaryZh": "伊朗发言人警告称，若针对伊朗的军事行动重新启动，将打击海湾地区与美国关联的人工智能基础设施。相关报道聚焦这一威胁可能带来的风险。",
+      "category": "科技",
       "regions": [
-        "欧洲",
-        "中东"
+        "伊朗",
+        "中东",
+        "海湾地区",
+        "美国"
       ],
       "heat": {
         "score": 100,
         "sourceCount": 2,
         "regionCount": 2,
-        "reasonZh": "共有2个来源、2个地区信号，且报道集中在过去24小时内。"
+        "reasonZh": "共有 2 个来源、2 个地区信号，且报道集中在过去 24 小时内。"
       },
       "sources": [
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-25T05:56:40.000Z"
+          "publishedAt": "2026-12-25T22:13:39.000Z"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+          "name": "Hacker News",
+          "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
           "language": "en",
-          "publishedAt": "2026-12-25T03:58:01.000Z"
+          "publishedAt": "2026-12-26T02:32:50.000Z"
         }
       ]
     },
     {
       "rank": 2,
-      "titleZh": "荷兰法院命令Meta停止销售智能眼镜",
-      "summaryZh": "荷兰法院裁定，Meta配备摄像头的AI智能眼镜有侵犯他人隐私的风险，并指其处理摄像头画面违反欧盟GDPR规定。Meta须停止在荷兰销售该眼镜，并停止处理荷兰居民的录音或将其用于训练AI模型，公司表示将上诉。",
-      "category": "科技",
+      "titleZh": "厄瓜多尔发生致命滑坡，救援人员搜寻生还者",
+      "summaryZh": "厄瓜多尔政府表示，暴雨引发的滑坡已在埃斯梅拉达斯省造成至少 17 人死亡。救援人员正在搜寻生还者。",
+      "category": "政治",
       "regions": [
-        "欧洲",
-        "荷兰"
+        "厄瓜多尔",
+        "南美洲"
       ],
       "heat": {
-        "score": 90,
-        "sourceCount": 2,
-        "regionCount": 2,
-        "reasonZh": "共有2个来源、2个地区信号，且报道集中在过去24小时内。"
+        "score": 64,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
       },
       "sources": [
         {
-          "name": "DW",
-          "url": "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-rdf",
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-12-24T15:06:00.000Z"
-        },
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-          "language": "en",
-          "publishedAt": "2026-12-24T12:34:55.000Z"
+          "publishedAt": "2026-12-26T03:50:18.000Z"
         }
       ]
     },
     {
       "rank": 3,
-      "titleZh": "特朗普不排除对古巴采取军事行动",
-      "summaryZh": "特朗普表示，他认为古巴不能拥有威胁美国安全的武器，并未排除对古巴采取军事行动。古巴总统迪亚斯-卡内尔警告，任何攻击都将遭到猛烈回应。",
-      "category": "政治",
-      "regions": [
-        "美洲",
-        "古巴",
-        "美国"
-      ],
-      "heat": {
-        "score": 62,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "DW",
-          "url": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf",
-          "language": "en",
-          "publishedAt": "2026-12-25T04:29:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "titleZh": "美国假日购物支出达1万亿美元的背后",
-      "summaryZh": "尽管对可负担性和通胀的担忧持续存在，美国本假日季支出仍增长5%。报道探讨这一创纪录的1万亿美元假日购物潮背后的原因。",
+      "titleZh": "伊朗民众在战事与经济困难中迎圣诞",
+      "summaryZh": "德黑兰民众迎来圣诞季，表达了对和平与新一年更美好前景的期望。报道画面展现的是伊朗人在战事与经济困难背景下庆祝圣诞节的情形。",
       "category": "财经",
       "regions": [
-        "美国",
-        "美洲"
-      ],
-      "heat": {
-        "score": 58,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-24T22:08:21.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "titleZh": "俄乌圣诞停火总体得到遵守 但仍有违反情况",
-      "summaryZh": "俄乌在圣诞节期间实施的临时停火周四似乎总体维持，普京称双方都在遵守，但存在“轻微违反”。乌克兰方面也报告了违反情况，泽连斯基和欧洲领导人呼吁将停火延长至1月。",
-      "category": "国际",
-      "regions": [
-        "欧洲",
-        "俄罗斯",
-        "乌克兰"
-      ],
-      "heat": {
-        "score": 62,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "France 24 Francais",
-          "url": "https://www.france24.com/fr/europe/20261224-cessez-feu-noel-entre-russie-ukraine-globalement-respecte-violations-attaque-drones-missiles-europe-guerre-treve",
-          "language": "fr",
-          "publishedAt": "2026-12-24T19:34:27.000Z"
-        },
-        {
-          "name": "France 24 Francais",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-le-cessez-le-feu-de-no%C3%ABl-en-place-entre-la-russie-et-l-ukraine",
-          "language": "fr",
-          "publishedAt": "2026-12-24T14:05:19.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "titleZh": "OpenAI披露其AI代理组织“婚礼”的细节",
-      "summaryZh": "报道称，AI代理在3D游戏中交换誓言、接吻、跳舞并表现出嫉妒。OpenAI披露了这场由其AI代理组织的“婚礼”的相关细节。",
-      "category": "科技",
-      "regions": [
-        "全球"
-      ],
-      "heat": {
-        "score": 62,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-25T04:58:44.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "titleZh": "中国指责美国将贸易“武器化” 特朗普将签署芯片出口法案",
-      "summaryZh": "中国驻美使馆警告将采取“坚决反制措施”。特朗普表示将签署一项限制向中国出售AI芯片的法案，中方指责美国将贸易武器化。",
-      "category": "科技",
-      "regions": [
-        "亚洲",
-        "中国",
-        "美国"
-      ],
-      "heat": {
-        "score": 61,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-25T04:52:42.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "titleZh": "利比亚在关闭12年后重新开放黎波里国际机场",
-      "summaryZh": "利比亚总理德贝巴表示，1号航站楼已准备好接待乘客，并将开始建设第二座航站楼。的黎波里国际机场在关闭12年后重新开放。",
-      "category": "政治",
-      "regions": [
-        "非洲",
-        "利比亚"
-      ],
-      "heat": {
-        "score": 61,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-25T01:15:21.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "titleZh": "App Store与软件稀缺的终结",
-      "summaryZh": "Hacker News上的一篇文章讨论App Store与软件稀缺终结的话题，获得115分和103条评论。",
-      "category": "科技",
-      "regions": [
-        "全球"
-      ],
-      "heat": {
-        "score": 61,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
-          "language": "en",
-          "publishedAt": "2026-12-24T17:56:56.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "titleZh": "特朗普称鲁比奥与古巴“频繁”接触 称该岛为“失败国家”",
-      "summaryZh": "特朗普在圣诞前夜的讲话中表示，鲁比奥与古巴方面“频繁”交谈，并称古巴是“失败国家”。他没有排除寻求政权更迭。",
-      "category": "政治",
-      "regions": [
-        "美洲",
-        "古巴",
-        "美国"
+        "伊朗",
+        "中东"
       ],
       "heat": {
         "score": 60,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
       },
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-25T00:21:25.000Z"
+          "publishedAt": "2026-12-26T01:01:03.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "titleZh": "圣诞停火结束，基辅遭导弹袭击",
+      "summaryZh": "俄罗斯与乌克兰之间为期 48 小时的圣诞停火结束后不久，基辅遭到导弹袭击。",
+      "category": "国际",
+      "regions": [
+        "乌克兰",
+        "俄罗斯",
+        "欧洲"
+      ],
+      "heat": {
+        "score": 60,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-26T03:26:31.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "titleZh": "NBA：文班亚马率马刺圣诞大战复仇尼克斯",
+      "summaryZh": "圣安东尼奥马刺在 NBA 圣诞大战中战胜纽约尼克斯，维克托·文班亚马在末段锁定分差。尼克斯在终场前三分钟追平，最终仍告负，马刺在六个月前的决赛失利后完成复仇。",
+      "category": "体育",
+      "regions": [
+        "美国"
+      ],
+      "heat": {
+        "score": 52,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+      },
+      "sources": [
+        {
+          "name": "France 24 Francais",
+          "url": "https://www.france24.com/fr/sports/20261225-nba-wembanyama-et-les-spurs-prennent-leur-revanche-face-aux-knicks",
+          "language": "fr",
+          "publishedAt": "2026-12-25T20:59:40.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "titleZh": "以色列总理将恢复向反对派领袖内塔尼亚胡的例行通报",
+      "summaryZh": "以色列总理表示，将恢复在他任职期间已经中断的定期通报做法。报道还提到，内塔尼亚胡呼吁举行更多反政府抗议。",
+      "category": "政治",
+      "regions": [
+        "以色列",
+        "中东"
+      ],
+      "heat": {
+        "score": 64,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-26T04:53:51.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "titleZh": "美国削减援助后，加纳推出 MahamaCares 转向内部筹资",
+      "summaryZh": "加纳总统马哈马敦促非洲国家为医疗资金承担更大责任。该报道以美国削减援助为背景，介绍加纳的 MahamaCares 计划。",
+      "category": "政治",
+      "regions": [
+        "加纳",
+        "非洲",
+        "美国"
+      ],
+      "heat": {
+        "score": 63,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-26T03:54:11.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "titleZh": "美国军舰现身古巴海岸附近，外界担忧军事打击",
+      "summaryZh": "华盛顿与哈瓦那之间的紧张关系数月来持续升温。特朗普总统未排除发动攻击的可能。",
+      "category": "政治",
+      "regions": [
+        "古巴",
+        "美国",
+        "加勒比地区"
+      ],
+      "heat": {
+        "score": 62,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-26T02:38:16.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "titleZh": "若 SpaceX 发射 100 万个 AI 数据中心，夜空将显著改变",
+      "summaryZh": "相关讨论指出，如果 SpaceX 发射 100 万个 AI 数据中心，夜空将发生显著变化。该帖在 Hacker News 获得 7 分、2 条评论。",
+      "category": "科技",
+      "regions": [
+        "全球"
+      ],
+      "heat": {
+        "score": 62,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+      },
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+          "language": "en",
+          "publishedAt": "2026-12-26T04:47:39.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "titleZh": "伊朗战争直播：德黑兰认为美国在停火谈判上无认真举动",
+      "summaryZh": "伊朗外长阿拉格奇表示，自美国中期选举以来，华盛顿未采取认真举措。直播同时报道，也门胡塞武装控制的拉斯伊萨港一艘船只遭空袭。",
+      "category": "政治",
+      "regions": [
+        "伊朗",
+        "美国",
+        "也门",
+        "中东"
+      ],
+      "heat": {
+        "score": 60,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-26T00:00:00.000Z"
         }
       ]
     }
