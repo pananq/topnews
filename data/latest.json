@@ -1,52 +1,109 @@
 {
-  "generatedAt": "2026-12-26T06:06:00.738Z",
+  "generatedAt": "2026-12-27T05:55:19.798Z",
   "windowHours": 24,
   "timezone": "Asia/Shanghai",
-  "status": "fresh",
+  "status": "partial",
   "events": [
     {
       "rank": 1,
-      "titleZh": "伊朗威胁：若战事重启，将打击美国人工智能基础设施",
-      "summaryZh": "伊朗发言人警告称，若针对伊朗的军事行动重新启动，将打击海湾地区与美国关联的人工智能基础设施。相关报道聚焦这一威胁可能带来的风险。",
+      "titleZh": "Hacker News 讨论：AI 会是什么气味与 AI 泡沫批评",
+      "summaryZh": "Hacker News 上有两条讨论：一条询问“AI 会是什么气味”，获 52 分、52 条评论；另一条是“AI 泡沫厌恶者指南”，获 13 分、3 条评论。两条均发布于过去 24 小时内。",
       "category": "科技",
       "regions": [
-        "伊朗",
-        "中东",
-        "海湾地区",
-        "美国"
+        "全球"
       ],
       "heat": {
-        "score": 100,
-        "sourceCount": 2,
-        "regionCount": 2,
-        "reasonZh": "共有 2 个来源、2 个地区信号，且报道集中在过去 24 小时内。"
+        "score": 82,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
       },
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51069669",
           "language": "en",
-          "publishedAt": "2026-12-25T22:13:39.000Z"
+          "publishedAt": "2026-12-27T02:48:26.000Z"
         },
         {
           "name": "Hacker News",
-          "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
+          "url": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/",
           "language": "en",
-          "publishedAt": "2026-12-26T02:32:50.000Z"
+          "publishedAt": "2026-12-27T03:27:47.000Z"
         }
       ]
     },
     {
       "rank": 2,
-      "titleZh": "厄瓜多尔发生致命滑坡，救援人员搜寻生还者",
-      "summaryZh": "厄瓜多尔政府表示，暴雨引发的滑坡已在埃斯梅拉达斯省造成至少 17 人死亡。救援人员正在搜寻生还者。",
-      "category": "政治",
+      "titleZh": "孟加拉国边境城镇在哈西娜计划回国前局势升温",
+      "summaryZh": "在孟加拉国一边境城镇，人民联盟活动人士设置路障，警方加强安保，前总理谢赫·哈西娜计划返回。其所属人民联盟宣布她计划于周一回国，回国日期此前多次变动。",
+      "category": "体育",
       "regions": [
-        "厄瓜多尔",
-        "南美洲"
+        "孟加拉国",
+        "南亚"
       ],
       "heat": {
-        "score": 64,
+        "score": 81,
+        "sourceCount": 2,
+        "regionCount": 1,
+        "reasonZh": "共有 2 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+          "language": "en",
+          "publishedAt": "2026-12-26T16:14:23.000Z"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-rdf",
+          "language": "en",
+          "publishedAt": "2026-12-26T07:09:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "titleZh": "伊拉克部署安全部队，真主党旅就美国使馆发出警报",
+      "summaryZh": "伊拉克部署安全部队，真主党旅警告居民避开美国使馆及与总理有关联的银行。此前报道称，伊拉克在真主党旅威胁美国使馆后处于高度戒备。",
+      "category": "国际",
+      "regions": [
+        "伊拉克",
+        "中东"
+      ],
+      "heat": {
+        "score": 71,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-26T23:53:03.000Z"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-26T20:22:46.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "titleZh": "真主党最高军事指挥官在以色列空袭中身亡",
+      "summaryZh": "报道称，真主党最高军事指挥官在以色列空袭中被打死。这是自加迪·艾森科特本月早些时候出任总理以来，以色列对真主党最重大的一次袭击。",
+      "category": "政治",
+      "regions": [
+        "中东",
+        "以色列"
+      ],
+      "heat": {
+        "score": 65,
         "sourceCount": 1,
         "regionCount": 1,
         "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
@@ -54,92 +111,44 @@
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-12-26T03:50:18.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "titleZh": "伊朗民众在战事与经济困难中迎圣诞",
-      "summaryZh": "德黑兰民众迎来圣诞季，表达了对和平与新一年更美好前景的期望。报道画面展现的是伊朗人在战事与经济困难背景下庆祝圣诞节的情形。",
-      "category": "财经",
-      "regions": [
-        "伊朗",
-        "中东"
-      ],
-      "heat": {
-        "score": 60,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-26T01:01:03.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "titleZh": "圣诞停火结束，基辅遭导弹袭击",
-      "summaryZh": "俄罗斯与乌克兰之间为期 48 小时的圣诞停火结束后不久，基辅遭到导弹袭击。",
-      "category": "国际",
-      "regions": [
-        "乌克兰",
-        "俄罗斯",
-        "欧洲"
-      ],
-      "heat": {
-        "score": 60,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-26T03:26:31.000Z"
+          "publishedAt": "2026-12-27T05:17:18.000Z"
         }
       ]
     },
     {
       "rank": 5,
-      "titleZh": "NBA：文班亚马率马刺圣诞大战复仇尼克斯",
-      "summaryZh": "圣安东尼奥马刺在 NBA 圣诞大战中战胜纽约尼克斯，维克托·文班亚马在末段锁定分差。尼克斯在终场前三分钟追平，最终仍告负，马刺在六个月前的决赛失利后完成复仇。",
-      "category": "体育",
+      "titleZh": "尼日利亚人经济压力下仍设法享受“Detty December”",
+      "summaryZh": "报道关注尼日利亚人如何在长达一个月的派对季中，不花费难以负担的钱来享受“Detty December”。文章提出他们如何在经济困境下寻找娱乐方式。",
+      "category": "财经",
       "regions": [
-        "美国"
+        "尼日利亚",
+        "非洲"
       ],
       "heat": {
-        "score": 52,
+        "score": 61,
         "sourceCount": 1,
         "regionCount": 1,
         "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
       },
       "sources": [
         {
-          "name": "France 24 Francais",
-          "url": "https://www.france24.com/fr/sports/20261225-nba-wembanyama-et-les-spurs-prennent-leur-revanche-face-aux-knicks",
-          "language": "fr",
-          "publishedAt": "2026-12-25T20:59:40.000Z"
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
+          "language": "en",
+          "publishedAt": "2026-12-27T00:03:03.000Z"
         }
       ]
     },
     {
       "rank": 6,
-      "titleZh": "以色列总理将恢复向反对派领袖内塔尼亚胡的例行通报",
-      "summaryZh": "以色列总理表示，将恢复在他任职期间已经中断的定期通报做法。报道还提到，内塔尼亚胡呼吁举行更多反政府抗议。",
-      "category": "政治",
+      "titleZh": "美国法案拟要求下载某些 AI 模型时进行身份核验",
+      "summaryZh": "Hacker News 上一条讨论提到，美国一项法案将要求下载某些 AI 模型时进行身份检查。该帖获 118 分、59 条评论。",
+      "category": "科技",
       "regions": [
-        "以色列",
-        "中东"
+        "美国",
+        "全球"
       ],
       "heat": {
         "score": 64,
@@ -149,22 +158,21 @@
       },
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss",
+          "name": "Hacker News",
+          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
           "language": "en",
-          "publishedAt": "2026-12-26T04:53:51.000Z"
+          "publishedAt": "2026-12-26T23:38:35.000Z"
         }
       ]
     },
     {
       "rank": 7,
-      "titleZh": "美国削减援助后，加纳推出 MahamaCares 转向内部筹资",
-      "summaryZh": "加纳总统马哈马敦促非洲国家为医疗资金承担更大责任。该报道以美国削减援助为背景，介绍加纳的 MahamaCares 计划。",
+      "titleZh": "塞尔维亚总统选举在致命爆炸阴影下举行",
+      "summaryZh": "塞尔维亚人周日选举总统，此次投票将检验自 10 月以来在议会占多数的“学生名单”。此前 12 月 12 日一家军工厂发生仍未被解释的爆炸，造成至少 20 人死亡；65 岁教授拉多米尔·萨伊契奇获学生支持，成为热门人选。",
       "category": "政治",
       "regions": [
-        "加纳",
-        "非洲",
-        "美国"
+        "塞尔维亚",
+        "欧洲"
       ],
       "heat": {
         "score": 63,
@@ -174,42 +182,69 @@
       },
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-26T03:54:11.000Z"
+          "name": "France 24 Francais",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-serbie-une-pr%C3%A9sidentielle-sous-le-choc-des-explosions-meurtri%C3%A8res",
+          "language": "fr",
+          "publishedAt": "2026-12-26T15:42:40.000Z"
+        },
+        {
+          "name": "France 24 Francais",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-serbie-radomir-saicic-le-professeur-de-65-ans-fait-figure-de-grand-favori",
+          "language": "fr",
+          "publishedAt": "2026-12-26T09:58:19.000Z"
         }
       ]
     },
     {
       "rank": 8,
-      "titleZh": "美国军舰现身古巴海岸附近，外界担忧军事打击",
-      "summaryZh": "华盛顿与哈瓦那之间的紧张关系数月来持续升温。特朗普总统未排除发动攻击的可能。",
-      "category": "政治",
+      "titleZh": "前沿 AI 约 11 个月后进入笔记本大小的开放模型",
+      "summaryZh": "Hacker News 上一条高热度讨论称，前沿 AI 大约在 11 个月后出现在笔记本大小的开放模型中。该帖获 915 分、371 条评论。",
+      "category": "科技",
       "regions": [
-        "古巴",
-        "美国",
-        "加勒比地区"
+        "全球"
       ],
       "heat": {
-        "score": 62,
+        "score": 63,
         "sourceCount": 1,
         "regionCount": 1,
         "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
       },
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
+          "name": "Hacker News",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
           "language": "en",
-          "publishedAt": "2026-12-26T02:38:16.000Z"
+          "publishedAt": "2026-12-26T16:19:19.000Z"
         }
       ]
     },
     {
       "rank": 9,
-      "titleZh": "若 SpaceX 发射 100 万个 AI 数据中心，夜空将显著改变",
-      "summaryZh": "相关讨论指出，如果 SpaceX 发射 100 万个 AI 数据中心，夜空将发生显著变化。该帖在 Hacker News 获得 7 分、2 条评论。",
+      "titleZh": "第九条科技要闻",
+      "summaryZh": "自动摘要：该事件已有来源报道。当前保留来源链接供继续阅读。",
+      "category": "科技",
+      "regions": [
+        "全球"
+      ],
+      "heat": {
+        "score": 63,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+      },
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://osaidefense.org/",
+          "language": "en",
+          "publishedAt": "2026-12-27T04:16:32.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "titleZh": "TechCrunch Disrupt 创业战场：汽车、交通、太空与国防等 17 家顶尖初创企业",
+      "summaryZh": "TechCrunch 的 Startup Battlefield 年度路演竞赛吸引数千名申请者，报道列出汽车/交通和太空领域的 17 家入选初创企业及其特点。另一篇报道列出食品/农业科技和清洁能源领域的 18 家顶尖初创企业。",
       "category": "科技",
       "regions": [
         "全球"
@@ -222,36 +257,16 @@
       },
       "sources": [
         {
-          "name": "Hacker News",
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
           "language": "en",
-          "publishedAt": "2026-12-26T04:47:39.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "titleZh": "伊朗战争直播：德黑兰认为美国在停火谈判上无认真举动",
-      "summaryZh": "伊朗外长阿拉格奇表示，自美国中期选举以来，华盛顿未采取认真举措。直播同时报道，也门胡塞武装控制的拉斯伊萨港一艘船只遭空袭。",
-      "category": "政治",
-      "regions": [
-        "伊朗",
-        "美国",
-        "也门",
-        "中东"
-      ],
-      "heat": {
-        "score": 60,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
-      },
-      "sources": [
+          "publishedAt": "2026-12-26T16:00:00.000Z"
+        },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
           "language": "en",
-          "publishedAt": "2026-12-26T00:00:00.000Z"
+          "publishedAt": "2026-12-26T15:00:00.000Z"
         }
       ]
     }
