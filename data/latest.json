@@ -1,130 +1,80 @@
 {
-  "generatedAt": "2026-12-27T05:55:19.798Z",
+  "generatedAt": "2026-12-28T06:50:26.444Z",
   "windowHours": 24,
   "timezone": "Asia/Shanghai",
   "status": "partial",
   "events": [
     {
       "rank": 1,
-      "titleZh": "Hacker News 讨论：AI 会是什么气味与 AI 泡沫批评",
-      "summaryZh": "Hacker News 上有两条讨论：一条询问“AI 会是什么气味”，获 52 分、52 条评论；另一条是“AI 泡沫厌恶者指南”，获 13 分、3 条评论。两条均发布于过去 24 小时内。",
+      "titleZh": "新加坡成为首个就英伟达芯片走私丑闻起诉 Megaspeed 的国家",
+      "summaryZh": "新加坡对 Megaspeed 提起诉讼，指控该公司非法转移英伟达芯片。报道提到，该公司涉嫌芯片走私；此外，还有一名前高管与黄仁勋之间的私人关系受到外界关注。新加坡因此成为首个就这起芯片走私丑闻对该公司提出指控的司法管辖区。",
       "category": "科技",
       "regions": [
-        "全球"
+        "新加坡"
       ],
       "heat": {
-        "score": 82,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+        "score": 100,
+        "sourceCount": 2,
+        "regionCount": 2,
+        "reasonZh": "共有 2 个来源、2 个地区信号，且报道集中在过去 24 小时内。"
       },
       "sources": [
         {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51069669",
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-12-27T02:48:26.000Z"
+          "publishedAt": "2026-12-28T03:37:58.000Z"
         },
         {
-          "name": "Hacker News",
-          "url": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-27T03:27:47.000Z"
+          "publishedAt": "2026-12-28T03:36:30.000Z"
         }
       ]
     },
     {
       "rank": 2,
-      "titleZh": "孟加拉国边境城镇在哈西娜计划回国前局势升温",
-      "summaryZh": "在孟加拉国一边境城镇，人民联盟活动人士设置路障，警方加强安保，前总理谢赫·哈西娜计划返回。其所属人民联盟宣布她计划于周一回国，回国日期此前多次变动。",
-      "category": "体育",
+      "titleZh": "塞尔维亚学生运动宣布在总统选举中获胜",
+      "summaryZh": "据民调机构 CRTA 的初步数据，学生名单阵营的候选人拉多米尔·赛契奇获得 83.7% 的选票。这场三方角逐的对手包括前总理达契奇和商人卡里奇。此前，该学生运动已在 10 月议会选举中赢得多数席位。",
+      "category": "政治",
       "regions": [
-        "孟加拉国",
-        "南亚"
+        "塞尔维亚"
       ],
       "heat": {
-        "score": 81,
-        "sourceCount": 2,
-        "regionCount": 1,
-        "reasonZh": "共有 2 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+        "score": 100,
+        "sourceCount": 3,
+        "regionCount": 2,
+        "reasonZh": "共有 3 个来源、2 个地区信号，且报道集中在过去 24 小时内。"
       },
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-12-26T16:14:23.000Z"
+          "publishedAt": "2026-12-28T03:10:33.000Z"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-27T20:50:19.000Z"
         },
         {
           "name": "DW",
-          "url": "https://www.dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-rdf",
+          "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-all-1573-rdf",
           "language": "en",
-          "publishedAt": "2026-12-26T07:09:00.000Z"
+          "publishedAt": "2026-12-27T20:31:00.000Z"
         }
       ]
     },
     {
       "rank": 3,
-      "titleZh": "伊拉克部署安全部队，真主党旅就美国使馆发出警报",
-      "summaryZh": "伊拉克部署安全部队，真主党旅警告居民避开美国使馆及与总理有关联的银行。此前报道称，伊拉克在真主党旅威胁美国使馆后处于高度戒备。",
-      "category": "国际",
-      "regions": [
-        "伊拉克",
-        "中东"
-      ],
-      "heat": {
-        "score": 71,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-26T23:53:03.000Z"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-26T20:22:46.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "titleZh": "真主党最高军事指挥官在以色列空袭中身亡",
-      "summaryZh": "报道称，真主党最高军事指挥官在以色列空袭中被打死。这是自加迪·艾森科特本月早些时候出任总理以来，以色列对真主党最重大的一次袭击。",
-      "category": "政治",
-      "regions": [
-        "中东",
-        "以色列"
-      ],
-      "heat": {
-        "score": 65,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-          "language": "en",
-          "publishedAt": "2026-12-27T05:17:18.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "titleZh": "尼日利亚人经济压力下仍设法享受“Detty December”",
-      "summaryZh": "报道关注尼日利亚人如何在长达一个月的派对季中，不花费难以负担的钱来享受“Detty December”。文章提出他们如何在经济困境下寻找娱乐方式。",
+      "titleZh": "特朗普称美国联邦储备系统是比中国或俄罗斯更“危险”的敌人",
+      "summaryZh": "美国总统特朗普重启对中央银行的抨击，要求降低利率。他称美联储是比中国或俄罗斯更“危险”的敌人。",
       "category": "财经",
       "regions": [
-        "尼日利亚",
-        "非洲"
+        "美国"
       ],
       "heat": {
         "score": 61,
@@ -134,20 +84,136 @@
       },
       "sources": [
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-27T00:03:03.000Z"
+          "publishedAt": "2026-12-28T03:55:21.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "titleZh": "阿森纳客场战平保级球队水晶宫，迪萨西在比赛末段扳平",
+      "summaryZh": "哈弗茨率先为阿森纳进球，迪萨西在比赛末段戏剧性扳平比分。英超榜首兼卫冕冠军阿森纳在客场被挣扎于保级区的水晶宫逼平。",
+      "category": "体育",
+      "regions": [
+        "英国"
+      ],
+      "heat": {
+        "score": 55,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-27T23:03:37.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "titleZh": "孟加拉国在哈西娜预计回国前爆发致命骚乱",
+      "summaryZh": "骚乱造成一名警察死亡、另一人受伤，孟加拉国政府承诺逮捕前总理。前总理谢赫·哈西娜已抵达印度一侧的佩特拉波尔－贝纳波尔边境，达卡方面坚称她一旦入境就会被逮捕。",
+      "category": "政治",
+      "regions": [
+        "孟加拉国",
+        "印度"
+      ],
+      "heat": {
+        "score": 100,
+        "sourceCount": 2,
+        "regionCount": 2,
+        "reasonZh": "共有 2 个来源、2 个地区信号，且报道集中在过去 24 小时内。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-27T23:30:10.000Z"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/sheikh-hasina-arrives-at-bangladesh-border-ahead-of-planned-return/a-80302475?maca=en-rss-en-all-1573-rdf",
+          "language": "en",
+          "publishedAt": "2026-12-28T02:53:00.000Z"
         }
       ]
     },
     {
       "rank": 6,
-      "titleZh": "美国法案拟要求下载某些 AI 模型时进行身份核验",
-      "summaryZh": "Hacker News 上一条讨论提到，美国一项法案将要求下载某些 AI 模型时进行身份检查。该帖获 118 分、59 条评论。",
+      "titleZh": "第六条科技要闻",
+      "summaryZh": "自动摘要：该事件已有来源报道。当前保留来源链接供继续阅读。",
       "category": "科技",
       "regions": [
-        "美国",
+        "全球"
+      ],
+      "heat": {
+        "score": 99,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+      },
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+          "language": "en",
+          "publishedAt": "2026-12-28T00:19:36.000Z"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://obryant.dev/p/little-software-factory/",
+          "language": "en",
+          "publishedAt": "2026-12-28T02:42:00.000Z"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://www.ycombinator.com/rfs#a-cloud-for-small-software",
+          "language": "en",
+          "publishedAt": "2026-12-28T04:52:40.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "titleZh": "警方在特拉维夫抗议中使用震爆弹和水炮",
+      "summaryZh": "以色列前总理内塔尼亚胡表示，抗议活动将持续到加迪·艾森科特的新政府被推翻。DW 报道称，针对新政府的抗议再次演变为暴力冲突，数名警察在冲突中受伤；内塔尼亚胡呼吁非暴力，但仍号召继续集会。",
+      "category": "政治",
+      "regions": [
+        "以色列"
+      ],
+      "heat": {
+        "score": 82,
+        "sourceCount": 2,
+        "regionCount": 1,
+        "reasonZh": "共有 2 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
+          "language": "en",
+          "publishedAt": "2026-12-27T07:58:57.000Z"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-all-1573-rdf",
+          "language": "en",
+          "publishedAt": "2026-12-27T08:44:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "titleZh": "HN 讨论：人工智能 2.0 会是什么样？",
+      "summaryZh": "Hacker News 上出现帖子《Ask HN: What does AI 2.0 look like?》，获得 7 分和 11 条评论，引发关于人工智能下一代形态的讨论。",
+      "category": "科技",
+      "regions": [
         "全球"
       ],
       "heat": {
@@ -159,69 +225,16 @@
       "sources": [
         {
           "name": "Hacker News",
-          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+          "url": "https://news.ycombinator.com/item?id=51082303",
           "language": "en",
-          "publishedAt": "2026-12-26T23:38:35.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "titleZh": "塞尔维亚总统选举在致命爆炸阴影下举行",
-      "summaryZh": "塞尔维亚人周日选举总统，此次投票将检验自 10 月以来在议会占多数的“学生名单”。此前 12 月 12 日一家军工厂发生仍未被解释的爆炸，造成至少 20 人死亡；65 岁教授拉多米尔·萨伊契奇获学生支持，成为热门人选。",
-      "category": "政治",
-      "regions": [
-        "塞尔维亚",
-        "欧洲"
-      ],
-      "heat": {
-        "score": 63,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "France 24 Francais",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-serbie-une-pr%C3%A9sidentielle-sous-le-choc-des-explosions-meurtri%C3%A8res",
-          "language": "fr",
-          "publishedAt": "2026-12-26T15:42:40.000Z"
-        },
-        {
-          "name": "France 24 Francais",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-serbie-radomir-saicic-le-professeur-de-65-ans-fait-figure-de-grand-favori",
-          "language": "fr",
-          "publishedAt": "2026-12-26T09:58:19.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "titleZh": "前沿 AI 约 11 个月后进入笔记本大小的开放模型",
-      "summaryZh": "Hacker News 上一条高热度讨论称，前沿 AI 大约在 11 个月后出现在笔记本大小的开放模型中。该帖获 915 分、371 条评论。",
-      "category": "科技",
-      "regions": [
-        "全球"
-      ],
-      "heat": {
-        "score": 63,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-          "language": "en",
-          "publishedAt": "2026-12-26T16:19:19.000Z"
+          "publishedAt": "2026-12-28T05:26:04.000Z"
         }
       ]
     },
     {
       "rank": 9,
-      "titleZh": "第九条科技要闻",
-      "summaryZh": "自动摘要：该事件已有来源报道。当前保留来源链接供继续阅读。",
+      "titleZh": "微软首席执行官承认尚不确定人工智能是否在改善人们的生活",
+      "summaryZh": "Hacker News 上的一则帖子称，微软首席执行官表示他尚不能确信人工智能正在改善人们的生活。该帖获得 34 分和 4 条评论。",
       "category": "科技",
       "regions": [
         "全球"
@@ -235,19 +248,19 @@
       "sources": [
         {
           "name": "Hacker News",
-          "url": "https://osaidefense.org/",
+          "url": "https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off",
           "language": "en",
-          "publishedAt": "2026-12-27T04:16:32.000Z"
+          "publishedAt": "2026-12-28T03:46:30.000Z"
         }
       ]
     },
     {
       "rank": 10,
-      "titleZh": "TechCrunch Disrupt 创业战场：汽车、交通、太空与国防等 17 家顶尖初创企业",
-      "summaryZh": "TechCrunch 的 Startup Battlefield 年度路演竞赛吸引数千名申请者，报道列出汽车/交通和太空领域的 17 家入选初创企业及其特点。另一篇报道列出食品/农业科技和清洁能源领域的 18 家顶尖初创企业。",
+      "titleZh": "Disrupt 创业竞技场遴选的 21 家消费、教育科技与社会影响力初创企业",
+      "summaryZh": "TechCrunch 的 Startup Battlefield 创业路演大赛每年吸引数千名申请者，该报道列出了消费、教育科技与社会影响力领域的入选企业全名单及其特色。同一聚合下还有一份 38 家生物科技、制药、健康与养生初创企业的完整名单。",
       "category": "科技",
       "regions": [
-        "全球"
+        "美国"
       ],
       "heat": {
         "score": 62,
@@ -258,15 +271,15 @@
       "sources": [
         {
           "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+          "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
           "language": "en",
-          "publishedAt": "2026-12-26T16:00:00.000Z"
+          "publishedAt": "2026-12-27T16:00:00.000Z"
         },
         {
           "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+          "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
           "language": "en",
-          "publishedAt": "2026-12-26T15:00:00.000Z"
+          "publishedAt": "2026-12-27T15:00:00.000Z"
         }
       ]
     }
