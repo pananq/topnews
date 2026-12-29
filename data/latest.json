@@ -1,285 +1,270 @@
 {
-  "generatedAt": "2026-12-28T06:50:26.444Z",
+  "generatedAt": "2026-12-29T07:18:26.451Z",
   "windowHours": 24,
   "timezone": "Asia/Shanghai",
-  "status": "partial",
+  "status": "fresh",
   "events": [
     {
       "rank": 1,
-      "titleZh": "新加坡成为首个就英伟达芯片走私丑闻起诉 Megaspeed 的国家",
-      "summaryZh": "新加坡对 Megaspeed 提起诉讼，指控该公司非法转移英伟达芯片。报道提到，该公司涉嫌芯片走私；此外，还有一名前高管与黄仁勋之间的私人关系受到外界关注。新加坡因此成为首个就这起芯片走私丑闻对该公司提出指控的司法管辖区。",
-      "category": "科技",
+      "titleZh": "普京承认俄巡航导弹进入芬兰领空",
+      "summaryZh": "俄罗斯总统普京在与芬兰总统斯图布通话后承认，一枚俄罗斯巡航导弹进入芬兰领空，并称这是技术错误所致。另据报道，普京就此向芬兰方面致歉，同时在莫斯科接待斯洛伐克总理菲佐，菲佐批评欧盟对俄制裁并呼吁谈判。",
+      "category": "政治",
       "regions": [
-        "新加坡"
+        "芬兰",
+        "俄罗斯",
+        "斯洛伐克",
+        "欧洲"
       ],
       "heat": {
-        "score": 100,
+        "score": 89,
         "sourceCount": 2,
-        "regionCount": 2,
-        "reasonZh": "共有 2 个来源、2 个地区信号，且报道集中在过去 24 小时内。"
+        "regionCount": 1,
+        "reasonZh": "共有2个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-12-28T03:37:58.000Z"
+          "publishedAt": "2026-12-28T20:03:17.000Z"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
+          "name": "DW",
+          "url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf",
           "language": "en",
-          "publishedAt": "2026-12-28T03:36:30.000Z"
+          "publishedAt": "2026-12-28T19:26:00.000Z"
         }
       ]
     },
     {
       "rank": 2,
-      "titleZh": "塞尔维亚学生运动宣布在总统选举中获胜",
-      "summaryZh": "据民调机构 CRTA 的初步数据，学生名单阵营的候选人拉多米尔·赛契奇获得 83.7% 的选票。这场三方角逐的对手包括前总理达契奇和商人卡里奇。此前，该学生运动已在 10 月议会选举中赢得多数席位。",
-      "category": "政治",
+      "titleZh": "AI让一切听起来都一样",
+      "summaryZh": "Hacker News上一则关于AI使内容趋于同质化的讨论获得62分、28条评论。另一则题为“SomebodyGPT – Humans Replace AI”的帖子获得388分、176条评论。",
+      "category": "科技",
       "regions": [
-        "塞尔维亚"
+        "全球"
       ],
       "heat": {
-        "score": 100,
-        "sourceCount": 3,
-        "regionCount": 2,
-        "reasonZh": "共有 3 个来源、2 个地区信号，且报道集中在过去 24 小时内。"
+        "score": 83,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "name": "Hacker News",
+          "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
           "language": "en",
-          "publishedAt": "2026-12-28T03:10:33.000Z"
+          "publishedAt": "2026-12-29T05:47:47.000Z"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+          "name": "Hacker News",
+          "url": "https://somebodygpt.com/",
           "language": "en",
-          "publishedAt": "2026-12-27T20:50:19.000Z"
-        },
-        {
-          "name": "DW",
-          "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-all-1573-rdf",
-          "language": "en",
-          "publishedAt": "2026-12-27T20:31:00.000Z"
+          "publishedAt": "2026-12-28T12:39:41.000Z"
         }
       ]
     },
     {
       "rank": 3,
-      "titleZh": "特朗普称美国联邦储备系统是比中国或俄罗斯更“危险”的敌人",
-      "summaryZh": "美国总统特朗普重启对中央银行的抨击，要求降低利率。他称美联储是比中国或俄罗斯更“危险”的敌人。",
-      "category": "财经",
+      "titleZh": "联合国警告苏丹出现“令人震惊”的报告，跨境冲突担忧上升",
+      "summaryZh": "联合国人道事务负责人对苏丹与埃塞俄比亚边境附近战斗造成的伤亡及数千人逃离表示关切。报道称，随着跨境冲突担忧加剧，联合国发出警告。",
+      "category": "国际",
       "regions": [
-        "美国"
+        "苏丹",
+        "埃塞俄比亚"
       ],
       "heat": {
         "score": 61,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-12-28T03:55:21.000Z"
+          "publishedAt": "2026-12-29T05:11:42.000Z"
         }
       ]
     },
     {
       "rank": 4,
-      "titleZh": "阿森纳客场战平保级球队水晶宫，迪萨西在比赛末段扳平",
-      "summaryZh": "哈弗茨率先为阿森纳进球，迪萨西在比赛末段戏剧性扳平比分。英超榜首兼卫冕冠军阿森纳在客场被挣扎于保级区的水晶宫逼平。",
-      "category": "体育",
+      "titleZh": "亚洲股市上涨，未受美国打击古巴影响",
+      "summaryZh": "日本、韩国、台湾和香港股市上涨，投资者未受美国对古巴袭击后续影响的冲击。",
+      "category": "财经",
       "regions": [
-        "英国"
+        "亚洲",
+        "日本",
+        "韩国",
+        "台湾",
+        "香港"
       ],
       "heat": {
-        "score": 55,
+        "score": 60,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss",
+          "url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-27T23:03:37.000Z"
+          "publishedAt": "2026-12-29T02:30:44.000Z"
         }
       ]
     },
     {
       "rank": 5,
-      "titleZh": "孟加拉国在哈西娜预计回国前爆发致命骚乱",
-      "summaryZh": "骚乱造成一名警察死亡、另一人受伤，孟加拉国政府承诺逮捕前总理。前总理谢赫·哈西娜已抵达印度一侧的佩特拉波尔－贝纳波尔边境，达卡方面坚称她一旦入境就会被逮捕。",
-      "category": "政治",
+      "titleZh": "哈西娜回国受阻考验印度对孟加拉国的押注",
+      "summaryZh": "哈西娜未能回国，暴露印度对人民联盟的押注风险，并令印度与达卡关系承压。",
+      "category": "体育",
       "regions": [
         "孟加拉国",
         "印度"
       ],
       "heat": {
-        "score": 100,
-        "sourceCount": 2,
-        "regionCount": 2,
-        "reasonZh": "共有 2 个来源、2 个地区信号，且报道集中在过去 24 小时内。"
+        "score": 57,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-12-27T23:30:10.000Z"
-        },
-        {
-          "name": "DW",
-          "url": "https://www.dw.com/en/sheikh-hasina-arrives-at-bangladesh-border-ahead-of-planned-return/a-80302475?maca=en-rss-en-all-1573-rdf",
-          "language": "en",
-          "publishedAt": "2026-12-28T02:53:00.000Z"
+          "publishedAt": "2026-12-29T00:02:30.000Z"
         }
       ]
     },
     {
       "rank": 6,
-      "titleZh": "第六条科技要闻",
-      "summaryZh": "自动摘要：该事件已有来源报道。当前保留来源链接供继续阅读。",
+      "titleZh": "每起“失控AI”事件都是被提示诱导的",
+      "summaryZh": "Hacker News上一则讨论称，每起“失控AI”事件实际上都是被提示诱导产生失控行为。该帖获得241分、130条评论。",
       "category": "科技",
       "regions": [
         "全球"
       ],
       "heat": {
-        "score": 99,
+        "score": 68,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
           "name": "Hacker News",
-          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+          "url": "https://emeraldbook.org/news/dec-2526-2/",
           "language": "en",
-          "publishedAt": "2026-12-28T00:19:36.000Z"
-        },
-        {
-          "name": "Hacker News",
-          "url": "https://obryant.dev/p/little-software-factory/",
-          "language": "en",
-          "publishedAt": "2026-12-28T02:42:00.000Z"
-        },
-        {
-          "name": "Hacker News",
-          "url": "https://www.ycombinator.com/rfs#a-cloud-for-small-software",
-          "language": "en",
-          "publishedAt": "2026-12-28T04:52:40.000Z"
+          "publishedAt": "2026-12-29T04:13:21.000Z"
         }
       ]
     },
     {
       "rank": 7,
-      "titleZh": "警方在特拉维夫抗议中使用震爆弹和水炮",
-      "summaryZh": "以色列前总理内塔尼亚胡表示，抗议活动将持续到加迪·艾森科特的新政府被推翻。DW 报道称，针对新政府的抗议再次演变为暴力冲突，数名警察在冲突中受伤；内塔尼亚胡呼吁非暴力，但仍号召继续集会。",
+      "titleZh": "美国打击古巴：特朗普宣称取得全面成功",
+      "summaryZh": "在美军轰炸哈瓦那一处军事设施数小时后，特朗普称已与古巴领导人展开讨论，并威胁将“坚持到底”。古巴否认拥有“进攻性武器”，而特朗普声称哈瓦那拥有并研发“极其先进”的武器，以此为夜间打击辩护；报道称这是1961年以来华盛顿首次在其邻国兼对手领土上采取行动。",
       "category": "政治",
       "regions": [
-        "以色列"
+        "古巴",
+        "美国"
       ],
       "heat": {
-        "score": 82,
-        "sourceCount": 2,
+        "score": 65,
+        "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有 2 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
-          "language": "en",
-          "publishedAt": "2026-12-27T07:58:57.000Z"
+          "name": "France 24 Francais",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-frappes-sur-cuba-donald-trump-se-vante-d-un-succ%C3%A8s-total",
+          "language": "fr",
+          "publishedAt": "2026-12-28T17:37:59.000Z"
         },
         {
-          "name": "DW",
-          "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-all-1573-rdf",
-          "language": "en",
-          "publishedAt": "2026-12-27T08:44:00.000Z"
+          "name": "France 24 Francais",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-toutes-les-options-restent-sur-la-table-dit-donald-trump-apr%C3%A8s-les-frappes",
+          "language": "fr",
+          "publishedAt": "2026-12-28T16:33:36.000Z"
         }
       ]
     },
     {
       "rank": 8,
-      "titleZh": "HN 讨论：人工智能 2.0 会是什么样？",
-      "summaryZh": "Hacker News 上出现帖子《Ask HN: What does AI 2.0 look like?》，获得 7 分和 11 条评论，引发关于人工智能下一代形态的讨论。",
-      "category": "科技",
+      "titleZh": "中国外长批评美国袭击古巴，同时称中美关系迎来“历史性”一年",
+      "summaryZh": "中国外长在年终讲话中批评美国对古巴的袭击“任意”，同时称中美关系过去一年具有“历史性”。",
+      "category": "政治",
       "regions": [
-        "全球"
+        "中国",
+        "美国",
+        "古巴"
       ],
       "heat": {
         "score": 64,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51082303",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-28T05:26:04.000Z"
+          "publishedAt": "2026-12-29T06:31:25.000Z"
         }
       ]
     },
     {
       "rank": 9,
-      "titleZh": "微软首席执行官承认尚不确定人工智能是否在改善人们的生活",
-      "summaryZh": "Hacker News 上的一则帖子称，微软首席执行官表示他尚不能确信人工智能正在改善人们的生活。该帖获得 34 分和 4 条评论。",
-      "category": "科技",
+      "titleZh": "伊朗战争直播：阿拉格齐称美国威胁全球和平，霍尔木兹海峡船只遇袭",
+      "summaryZh": "伊朗外长阿拉格齐称美国是全球和平的“重大而紧迫的威胁”。直播报道还称霍尔木兹海峡有船只遇袭。",
+      "category": "政治",
       "regions": [
-        "全球"
+        "伊朗",
+        "美国",
+        "霍尔木兹海峡"
       ],
       "heat": {
         "score": 63,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "Hacker News",
-          "url": "https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-28T03:46:30.000Z"
+          "publishedAt": "2026-12-29T05:45:00.000Z"
         }
       ]
     },
     {
       "rank": 10,
-      "titleZh": "Disrupt 创业竞技场遴选的 21 家消费、教育科技与社会影响力初创企业",
-      "summaryZh": "TechCrunch 的 Startup Battlefield 创业路演大赛每年吸引数千名申请者，该报道列出了消费、教育科技与社会影响力领域的入选企业全名单及其特色。同一聚合下还有一份 38 家生物科技、制药、健康与养生初创企业的完整名单。",
-      "category": "科技",
+      "titleZh": "数千人在哈瓦那游行谴责美国军事打击",
+      "summaryZh": "数千名古巴人与总统迪亚斯-卡内尔在哈瓦那游行，谴责美国对该国的军事打击。",
+      "category": "政治",
       "regions": [
+        "古巴",
+        "哈瓦那",
         "美国"
       ],
       "heat": {
-        "score": 62,
+        "score": 63,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-27T16:00:00.000Z"
-        },
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
-          "language": "en",
-          "publishedAt": "2026-12-27T15:00:00.000Z"
+          "publishedAt": "2026-12-29T05:22:18.000Z"
         }
       ]
     }
