@@ -1,270 +1,267 @@
 {
-  "generatedAt": "2026-12-29T07:18:26.451Z",
+  "generatedAt": "2026-12-30T06:42:41.025Z",
   "windowHours": 24,
   "timezone": "Asia/Shanghai",
   "status": "fresh",
   "events": [
     {
       "rank": 1,
-      "titleZh": "普京承认俄巡航导弹进入芬兰领空",
-      "summaryZh": "俄罗斯总统普京在与芬兰总统斯图布通话后承认，一枚俄罗斯巡航导弹进入芬兰领空，并称这是技术错误所致。另据报道，普京就此向芬兰方面致歉，同时在莫斯科接待斯洛伐克总理菲佐，菲佐批评欧盟对俄制裁并呼吁谈判。",
-      "category": "政治",
+      "titleZh": "谷歌称尖端AI代码在圣诞黑客事件中被盗",
+      "summaryZh": "谷歌表示，一起圣诞期间的黑客入侵导致尖端AI代码被盗。半岛电视台报道称，黑客从Gemini AI模型窃取代码，该科技巨头的宣布引发外界要求更清楚说明入侵性质。",
+      "category": "科技",
       "regions": [
-        "芬兰",
-        "俄罗斯",
-        "斯洛伐克",
-        "欧洲"
+        "欧洲",
+        "中东"
       ],
       "heat": {
-        "score": 89,
+        "score": 100,
         "sourceCount": 2,
-        "regionCount": 1,
-        "reasonZh": "共有2个来源、1个地区信号，且报道集中在过去24小时内。"
+        "regionCount": 2,
+        "reasonZh": "共有 2 个来源、2 个地区信号，且报道集中在过去 24 小时内。"
       },
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-12-28T20:03:17.000Z"
+          "publishedAt": "2026-12-30T03:43:45.000Z"
         },
         {
-          "name": "DW",
-          "url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-28T19:26:00.000Z"
+          "publishedAt": "2026-12-30T06:03:52.000Z"
         }
       ]
     },
     {
       "rank": 2,
-      "titleZh": "AI让一切听起来都一样",
-      "summaryZh": "Hacker News上一则关于AI使内容趋于同质化的讨论获得62分、28条评论。另一则题为“SomebodyGPT – Humans Replace AI”的帖子获得388分、176条评论。",
-      "category": "科技",
+      "titleZh": "联合国安理会就古巴问题召开紧急会议",
+      "summaryZh": "在美国对古巴发动打击后，联合国安理会于纽约召开紧急会议。美国代表迈克·沃尔兹称打击旨在保护美国领土免受日益增长的进攻性军事威胁，俄罗斯则指责华盛顿向主权国家强加新殖民主义命令。联合国秘书长古特雷斯再次谴责美国对古巴的打击，呼吁双方放弃军事行动并保持最大克制。",
+      "category": "国际",
       "regions": [
-        "全球"
+        "古巴",
+        "美国",
+        "俄罗斯",
+        "联合国"
       ],
       "heat": {
-        "score": 83,
+        "score": 77,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
       },
       "sources": [
         {
-          "name": "Hacker News",
-          "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
-          "language": "en",
-          "publishedAt": "2026-12-29T05:47:47.000Z"
+          "name": "France 24 Francais",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-r%C3%A9union-d-urgence-au-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-sur-cuba",
+          "language": "fr",
+          "publishedAt": "2026-12-30T05:05:18.000Z"
         },
         {
-          "name": "Hacker News",
-          "url": "https://somebodygpt.com/",
-          "language": "en",
-          "publishedAt": "2026-12-28T12:39:41.000Z"
+          "name": "France 24 Francais",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261229-cuba-les-%C3%A9tats-unis-se-retrouvent-isol%C3%A9s-devant-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu",
+          "language": "fr",
+          "publishedAt": "2026-12-29T17:36:16.000Z"
+        },
+        {
+          "name": "France 24 Francais",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-replay-r%C3%A9union-du-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-apr%C3%A8s-les-frappes-sur-cuba",
+          "language": "fr",
+          "publishedAt": "2026-12-29T17:20:02.000Z"
         }
       ]
     },
     {
       "rank": 3,
-      "titleZh": "联合国警告苏丹出现“令人震惊”的报告，跨境冲突担忧上升",
-      "summaryZh": "联合国人道事务负责人对苏丹与埃塞俄比亚边境附近战斗造成的伤亡及数千人逃离表示关切。报道称，随着跨境冲突担忧加剧，联合国发出警告。",
-      "category": "国际",
-      "regions": [
-        "苏丹",
-        "埃塞俄比亚"
-      ],
-      "heat": {
-        "score": 61,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-          "language": "en",
-          "publishedAt": "2026-12-29T05:11:42.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "titleZh": "亚洲股市上涨，未受美国打击古巴影响",
-      "summaryZh": "日本、韩国、台湾和香港股市上涨，投资者未受美国对古巴袭击后续影响的冲击。",
-      "category": "财经",
-      "regions": [
-        "亚洲",
-        "日本",
-        "韩国",
-        "台湾",
-        "香港"
-      ],
-      "heat": {
-        "score": 60,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-29T02:30:44.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "titleZh": "哈西娜回国受阻考验印度对孟加拉国的押注",
-      "summaryZh": "哈西娜未能回国，暴露印度对人民联盟的押注风险，并令印度与达卡关系承压。",
-      "category": "体育",
-      "regions": [
-        "孟加拉国",
-        "印度"
-      ],
-      "heat": {
-        "score": 57,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-          "language": "en",
-          "publishedAt": "2026-12-29T00:02:30.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "titleZh": "每起“失控AI”事件都是被提示诱导的",
-      "summaryZh": "Hacker News上一则讨论称，每起“失控AI”事件实际上都是被提示诱导产生失控行为。该帖获得241分、130条评论。",
-      "category": "科技",
-      "regions": [
-        "全球"
-      ],
-      "heat": {
-        "score": 68,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://emeraldbook.org/news/dec-2526-2/",
-          "language": "en",
-          "publishedAt": "2026-12-29T04:13:21.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "titleZh": "美国打击古巴：特朗普宣称取得全面成功",
-      "summaryZh": "在美军轰炸哈瓦那一处军事设施数小时后，特朗普称已与古巴领导人展开讨论，并威胁将“坚持到底”。古巴否认拥有“进攻性武器”，而特朗普声称哈瓦那拥有并研发“极其先进”的武器，以此为夜间打击辩护；报道称这是1961年以来华盛顿首次在其邻国兼对手领土上采取行动。",
+      "titleZh": "特朗普暗示伊朗可能向古巴提供武器",
+      "summaryZh": "美国总统试图为周一对古巴的打击辩护，联合国秘书长称该打击违反国际法。特朗普暗示伊朗可能向古巴提供武器。",
       "category": "政治",
       "regions": [
+        "美国",
         "古巴",
-        "美国"
+        "伊朗"
       ],
       "heat": {
         "score": 65,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
       },
       "sources": [
         {
-          "name": "France 24 Francais",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-frappes-sur-cuba-donald-trump-se-vante-d-un-succ%C3%A8s-total",
-          "language": "fr",
-          "publishedAt": "2026-12-28T17:37:59.000Z"
-        },
-        {
-          "name": "France 24 Francais",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-toutes-les-options-restent-sur-la-table-dit-donald-trump-apr%C3%A8s-les-frappes",
-          "language": "fr",
-          "publishedAt": "2026-12-28T16:33:36.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "titleZh": "中国外长批评美国袭击古巴，同时称中美关系迎来“历史性”一年",
-      "summaryZh": "中国外长在年终讲话中批评美国对古巴的袭击“任意”，同时称中美关系过去一年具有“历史性”。",
-      "category": "政治",
-      "regions": [
-        "中国",
-        "美国",
-        "古巴"
-      ],
-      "heat": {
-        "score": 64,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss",
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-12-29T06:31:25.000Z"
+          "publishedAt": "2026-12-30T06:20:15.000Z"
         }
       ]
     },
     {
-      "rank": 9,
-      "titleZh": "伊朗战争直播：阿拉格齐称美国威胁全球和平，霍尔木兹海峡船只遇袭",
-      "summaryZh": "伊朗外长阿拉格齐称美国是全球和平的“重大而紧迫的威胁”。直播报道还称霍尔木兹海峡有船只遇袭。",
-      "category": "政治",
+      "rank": 4,
+      "titleZh": "安东尼·戴维斯据报将加盟勇士",
+      "summaryZh": "据报道，华盛顿奇才球星安东尼·戴维斯将在一笔重磅交易中前往金州勇士。33岁的戴维斯五次入选NBA最佳阵容，是联盟最具统治力的大个子之一。",
+      "category": "财经",
       "regions": [
-        "伊朗",
-        "美国",
-        "霍尔木兹海峡"
-      ],
-      "heat": {
-        "score": 63,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-29T05:45:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "titleZh": "数千人在哈瓦那游行谴责美国军事打击",
-      "summaryZh": "数千名古巴人与总统迪亚斯-卡内尔在哈瓦那游行，谴责美国对该国的军事打击。",
-      "category": "政治",
-      "regions": [
-        "古巴",
-        "哈瓦那",
         "美国"
       ],
       "heat": {
         "score": 63,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
       },
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss",
+          "url": "https://www.aljazeera.com/sports/2026/12/30/anthony-davis-golden-state-warriors-trade-washington-wizards-nba?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-29T05:22:18.000Z"
+          "publishedAt": "2026-12-30T05:31:31.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "titleZh": "曼城客场战平埃弗顿 英超争冠受挫",
+      "summaryZh": "曼城在英超联赛中客场与埃弗顿战平，争冠步伐受挫。报道称多纳鲁马被安排替补，但曼城未能攻破挣扎中的埃弗顿防线；阿森纳有机会将领先优势扩大到六分。",
+      "category": "体育",
+      "regions": [
+        "英国"
+      ],
+      "heat": {
+        "score": 56,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-29T23:52:07.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "titleZh": "Spotify头部AI艺人六个月内流失68%听众",
+      "summaryZh": "据Hacker News上发布的内容，Spotify上最大的AI艺人群体在六个月内流失了68%的听众。该帖获得71点、75条评论。",
+      "category": "科技",
+      "regions": [
+        "全球"
+      ],
+      "heat": {
+        "score": 66,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+      },
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+          "language": "en",
+          "publishedAt": "2026-12-30T02:47:06.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "titleZh": "澳大利亚获奖作家被指用AI 期刊撤下其作品",
+      "summaryZh": "一家期刊表示，因有关获奖澳大利亚作家凯勒姆·格雷夫斯作品由AI生成的“令人不安”的指控，已撤下其故事。该期刊称，撤下作品是由于这些指控。",
+      "category": "科技",
+      "regions": [
+        "澳大利亚"
+      ],
+      "heat": {
+        "score": 63,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
+          "language": "en",
+          "publishedAt": "2026-12-30T05:09:28.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "titleZh": "TechCrunch公布Disrupt创业战场物流与工业等领域入选初创企业",
+      "summaryZh": "TechCrunch公布“Disrupt Startup Battlefield”中18家物流与工业领域入选初创企业，并介绍其特点。同一评选还列出31家企业管理、人力资源与招聘领域入选企业。每年该创业路演竞赛吸引数千份申请。",
+      "category": "科技",
+      "regions": [
+        "美洲"
+      ],
+      "heat": {
+        "score": 62,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+      },
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+          "language": "en",
+          "publishedAt": "2026-12-29T16:00:00.000Z"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
+          "language": "en",
+          "publishedAt": "2026-12-29T15:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "titleZh": "韩国情报机构称朝鲜2026年窃取创纪录70亿美元加密货币",
+      "summaryZh": "韩国情报机构称，朝鲜在2026年窃取创纪录的70亿美元加密货币，其中包括10月的币安盗窃案。该机构还警告明年可能出现由AI驱动的攻击。",
+      "category": "科技",
+      "regions": [
+        "朝鲜",
+        "韩国"
+      ],
+      "heat": {
+        "score": 61,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-30T04:59:25.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "titleZh": "尼日利亚总统候选人承诺恢复燃油补贴",
+      "summaryZh": "尼日利亚总统候选人阿提库·阿布巴卡尔承诺恢复燃油补贴，并支持简化税制、州警察和更严格的安全措施。报道称，80岁的阿布巴卡尔是在尼日利亚选举前作出上述承诺。",
+      "category": "政治",
+      "regions": [
+        "尼日利亚"
+      ],
+      "heat": {
+        "score": 61,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-30T02:19:40.000Z"
         }
       ]
     }
