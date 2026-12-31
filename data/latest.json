@@ -1,158 +1,114 @@
 {
-  "generatedAt": "2026-12-30T06:42:41.025Z",
+  "generatedAt": "2026-12-31T06:39:49.920Z",
   "windowHours": 24,
   "timezone": "Asia/Shanghai",
-  "status": "fresh",
+  "status": "partial",
   "events": [
     {
       "rank": 1,
-      "titleZh": "谷歌称尖端AI代码在圣诞黑客事件中被盗",
-      "summaryZh": "谷歌表示，一起圣诞期间的黑客入侵导致尖端AI代码被盗。半岛电视台报道称，黑客从Gemini AI模型窃取代码，该科技巨头的宣布引发外界要求更清楚说明入侵性质。",
-      "category": "科技",
+      "titleZh": "特朗普签署立法禁止中国汽车进入美国市场",
+      "summaryZh": "特朗普签署一项立法，禁止中国汽车进入美国市场；报道称该措施是华盛顿数十年来在汽车行业最大动作之一，背景涉及国家安全和就业担忧。白宫还宣布签署新立法，扩大对商品期货交易委员会注册预测市场可提供合约的限制，涉及战争与死亡相关投注。",
+      "category": "财经",
       "regions": [
-        "欧洲",
-        "中东"
+        "美国",
+        "中国"
       ],
       "heat": {
         "score": 100,
         "sourceCount": 2,
         "regionCount": 2,
-        "reasonZh": "共有 2 个来源、2 个地区信号，且报道集中在过去 24 小时内。"
+        "reasonZh": "共有2个来源、2个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-12-30T03:43:45.000Z"
+          "publishedAt": "2026-12-31T05:26:06.000Z"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
+          "name": "The Verge",
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
           "language": "en",
-          "publishedAt": "2026-12-30T06:03:52.000Z"
+          "publishedAt": "2026-12-30T18:25:25.000Z"
         }
       ]
     },
     {
       "rank": 2,
-      "titleZh": "联合国安理会就古巴问题召开紧急会议",
-      "summaryZh": "在美国对古巴发动打击后，联合国安理会于纽约召开紧急会议。美国代表迈克·沃尔兹称打击旨在保护美国领土免受日益增长的进攻性军事威胁，俄罗斯则指责华盛顿向主权国家强加新殖民主义命令。联合国秘书长古特雷斯再次谴责美国对古巴的打击，呼吁双方放弃军事行动并保持最大克制。",
+      "titleZh": "乌克兰与俄罗斯第二次48小时停火生效",
+      "summaryZh": "新年停火持续至1月1日晚间，此前双方发生致命打击。报道称该停火由美国斡旋，是三次节日停火中的第二次，双方在停火前还进行了换囚。",
       "category": "国际",
       "regions": [
-        "古巴",
-        "美国",
-        "俄罗斯",
-        "联合国"
+        "乌克兰",
+        "俄罗斯"
       ],
       "heat": {
-        "score": 77,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+        "score": 100,
+        "sourceCount": 3,
+        "regionCount": 2,
+        "reasonZh": "共有3个来源、2个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "France 24 Francais",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-r%C3%A9union-d-urgence-au-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-sur-cuba",
-          "language": "fr",
-          "publishedAt": "2026-12-30T05:05:18.000Z"
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "language": "en",
+          "publishedAt": "2026-12-30T21:03:27.000Z"
         },
         {
-          "name": "France 24 Francais",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261229-cuba-les-%C3%A9tats-unis-se-retrouvent-isol%C3%A9s-devant-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu",
-          "language": "fr",
-          "publishedAt": "2026-12-29T17:36:16.000Z"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-31T02:25:41.000Z"
         },
         {
-          "name": "France 24 Francais",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-replay-r%C3%A9union-du-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-apr%C3%A8s-les-frappes-sur-cuba",
-          "language": "fr",
-          "publishedAt": "2026-12-29T17:20:02.000Z"
+          "name": "DW",
+          "url": "https://www.dw.com/en/ukraine-war-new-year-ceasefire-begins-after-pow-swap/live-80321708?maca=en-rss-en-all-1573-rdf",
+          "language": "en",
+          "publishedAt": "2026-12-30T14:33:00.000Z"
         }
       ]
     },
     {
       "rank": 3,
-      "titleZh": "特朗普暗示伊朗可能向古巴提供武器",
-      "summaryZh": "美国总统试图为周一对古巴的打击辩护，联合国秘书长称该打击违反国际法。特朗普暗示伊朗可能向古巴提供武器。",
+      "titleZh": "以色列总统谴责针对阿拉伯少数群体的种族主义袭击",
+      "summaryZh": "以色列总统赫尔佐格谴责针对以色列巴勒斯坦公民的种族主义袭击，并表示对任何形式的种族主义“零容忍”。",
       "category": "政治",
       "regions": [
-        "美国",
-        "古巴",
-        "伊朗"
+        "以色列"
       ],
       "heat": {
-        "score": 65,
+        "score": 75,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-30T06:20:15.000Z"
+          "publishedAt": "2026-12-31T03:05:58.000Z"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-30T23:29:19.000Z"
         }
       ]
     },
     {
       "rank": 4,
-      "titleZh": "安东尼·戴维斯据报将加盟勇士",
-      "summaryZh": "据报道，华盛顿奇才球星安东尼·戴维斯将在一笔重磅交易中前往金州勇士。33岁的戴维斯五次入选NBA最佳阵容，是联盟最具统治力的大个子之一。",
-      "category": "财经",
-      "regions": [
-        "美国"
-      ],
-      "heat": {
-        "score": 63,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2026/12/30/anthony-davis-golden-state-warriors-trade-washington-wizards-nba?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-30T05:31:31.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "titleZh": "曼城客场战平埃弗顿 英超争冠受挫",
-      "summaryZh": "曼城在英超联赛中客场与埃弗顿战平，争冠步伐受挫。报道称多纳鲁马被安排替补，但曼城未能攻破挣扎中的埃弗顿防线；阿森纳有机会将领先优势扩大到六分。",
-      "category": "体育",
-      "regions": [
-        "英国"
-      ],
-      "heat": {
-        "score": 56,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-29T23:52:07.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "titleZh": "Spotify头部AI艺人六个月内流失68%听众",
-      "summaryZh": "据Hacker News上发布的内容，Spotify上最大的AI艺人群体在六个月内流失了68%的听众。该帖获得71点、75条评论。",
+      "titleZh": "第四条科技要闻",
+      "summaryZh": "自动摘要：该事件已有来源报道。当前保留来源链接供继续阅读。",
       "category": "科技",
       "regions": [
         "全球"
       ],
       "heat": {
-        "score": 66,
+        "score": 63,
         "sourceCount": 1,
         "regionCount": 1,
         "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
@@ -160,108 +116,149 @@
       "sources": [
         {
           "name": "Hacker News",
-          "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
           "language": "en",
-          "publishedAt": "2026-12-30T02:47:06.000Z"
+          "publishedAt": "2026-12-30T18:09:34.000Z"
         }
       ]
     },
     {
-      "rank": 7,
-      "titleZh": "澳大利亚获奖作家被指用AI 期刊撤下其作品",
-      "summaryZh": "一家期刊表示，因有关获奖澳大利亚作家凯勒姆·格雷夫斯作品由AI生成的“令人不安”的指控，已撤下其故事。该期刊称，撤下作品是由于这些指控。",
-      "category": "科技",
+      "rank": 5,
+      "titleZh": "诺里斯与奥运冠军入选英国新年荣誉名单",
+      "summaryZh": "F1车手兰多·诺里斯在2025年随迈凯伦赢得首个F1冠军，因赛车运动和慈善服务获授MBE。英国新年荣誉名单同时表彰奥运冠军。",
+      "category": "体育",
       "regions": [
-        "澳大利亚"
+        "英国"
+      ],
+      "heat": {
+        "score": 60,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/12/31/lando-norris-mclaren-f1-uk-king-charles-new-year-honours-list?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2026-12-31T06:01:34.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "titleZh": "德国2027年：默茨总理的关键一年？",
+      "summaryZh": "德国总理弗里德里希·默茨经历艰难一年，极右翼德国选择党已长期超过其基民盟，2027年还将迎来更多选举，并与社民党的联合政府内部再现争斗。",
+      "category": "政治",
+      "regions": [
+        "德国"
       ],
       "heat": {
         "score": 63,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
+          "name": "DW",
+          "url": "https://www.dw.com/en/germany-2027-a-fateful-year-for-chancellor-merz/a-80320295?maca=en-rss-en-all-1573-rdf",
           "language": "en",
-          "publishedAt": "2026-12-30T05:09:28.000Z"
+          "publishedAt": "2026-12-31T05:52:00.000Z"
         }
       ]
     },
     {
-      "rank": 8,
-      "titleZh": "TechCrunch公布Disrupt创业战场物流与工业等领域入选初创企业",
-      "summaryZh": "TechCrunch公布“Disrupt Startup Battlefield”中18家物流与工业领域入选初创企业，并介绍其特点。同一评选还列出31家企业管理、人力资源与招聘领域入选企业。每年该创业路演竞赛吸引数千份申请。",
+      "rank": 7,
+      "titleZh": "2027年人工智能展望：专家与投资银行预测",
+      "summaryZh": "专家和投资银行预测，2027年人工智能支出将继续激增，更多AI智能体投入工作，同时安全威胁也将更大。",
       "category": "科技",
       "regions": [
-        "美洲"
+        "全球"
       ],
       "heat": {
         "score": 62,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-29T16:00:00.000Z"
-        },
+          "publishedAt": "2026-12-31T05:52:50.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "titleZh": "联合国呼吁就古巴反对派领导人被拘留采取紧急行动",
+      "summaryZh": "在美国打击行动后，人权组织报告古巴政府加强了对异见者的逮捕和监控。联合国呼吁就古巴反对派领导人被拘留采取紧急行动。",
+      "category": "政治",
+      "regions": [
+        "古巴",
+        "美国"
+      ],
+      "heat": {
+        "score": 61,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
         {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-29T15:00:00.000Z"
+          "publishedAt": "2026-12-31T01:25:51.000Z"
         }
       ]
     },
     {
       "rank": 9,
-      "titleZh": "韩国情报机构称朝鲜2026年窃取创纪录70亿美元加密货币",
-      "summaryZh": "韩国情报机构称，朝鲜在2026年窃取创纪录的70亿美元加密货币，其中包括10月的币安盗窃案。该机构还警告明年可能出现由AI驱动的攻击。",
-      "category": "科技",
+      "titleZh": "默茨新年致辞：“相信我们自己”",
+      "summaryZh": "德国总理默茨在新年致辞中表示，尽管面临内外政策挑战，仍对2027年保持乐观，并为其政府路线辩护、呼吁耐心。",
+      "category": "政治",
       "regions": [
-        "朝鲜",
-        "韩国"
+        "德国"
       ],
       "heat": {
         "score": 61,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-30T04:59:25.000Z"
+          "name": "DW Deutsch",
+          "url": "https://www.dw.com/de/merz-zum-jahreswechsel-vertrauen-wir-uns-selbst/a-80320781?maca=de-rss-de-all-1119-rdf",
+          "language": "de",
+          "publishedAt": "2026-12-31T05:03:00.000Z"
         }
       ]
     },
     {
       "rank": 10,
-      "titleZh": "尼日利亚总统候选人承诺恢复燃油补贴",
-      "summaryZh": "尼日利亚总统候选人阿提库·阿布巴卡尔承诺恢复燃油补贴，并支持简化税制、州警察和更严格的安全措施。报道称，80岁的阿布巴卡尔是在尼日利亚选举前作出上述承诺。",
+      "titleZh": "多家媒体称特朗普考虑对伊朗发动新一轮打击",
+      "summaryZh": "据多家媒体和Axios报道，美国总统特朗普不排除对伊朗发动新一轮打击。该议题在特朗普与副总统万斯、国务卿鲁比奥等亲密顾问的会议上被讨论。",
       "category": "政治",
       "regions": [
-        "尼日利亚"
+        "美国",
+        "伊朗"
       ],
       "heat": {
         "score": 61,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-30T02:19:40.000Z"
+          "name": "France 24 Francais",
+          "url": "https://www.france24.com/fr/moyen-orient/20261231-donald-trump-envisage-nouvelle-salve-frappes-sur-iran-selon-plusieurs-medias-axios-reunion",
+          "language": "fr",
+          "publishedAt": "2026-12-31T04:55:53.000Z"
         }
       ]
     }
