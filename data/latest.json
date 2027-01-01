@@ -1,264 +1,256 @@
 {
-  "generatedAt": "2026-12-31T06:39:49.920Z",
+  "generatedAt": "2027-01-01T07:06:59.011Z",
   "windowHours": 24,
   "timezone": "Asia/Shanghai",
-  "status": "partial",
+  "status": "fresh",
   "events": [
     {
       "rank": 1,
-      "titleZh": "特朗普签署立法禁止中国汽车进入美国市场",
-      "summaryZh": "特朗普签署一项立法，禁止中国汽车进入美国市场；报道称该措施是华盛顿数十年来在汽车行业最大动作之一，背景涉及国家安全和就业担忧。白宫还宣布签署新立法，扩大对商品期货交易委员会注册预测市场可提供合约的限制，涉及战争与死亡相关投注。",
+      "titleZh": "伊朗警告“子弹上膛、锁定目标”，特朗普据报权衡对伊大规模动武",
+      "summaryZh": "伊朗外长阿拉格齐警告美国不要再次发动打击，并表示伊朗已做好应对准备。此前有报道称，美国总统特朗普在周三的会议上讨论了是否恢复对伊朗的大规模军事行动。相关报道传出后，国际油价一度上涨超过6%。",
+      "category": "政治",
+      "regions": [
+        "伊朗",
+        "美国",
+        "中东"
+      ],
+      "heat": {
+        "score": 84,
+        "sourceCount": 2,
+        "regionCount": 1,
+        "reasonZh": "该事件由BBC World与DW两个来源报道，共有2个来源、1个地区信号，且报道集中在过去24小时内。"
+      },
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+          "language": "en",
+          "publishedAt": "2026-12-31T12:33:17.000Z"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-all-1573-rdf",
+          "language": "en",
+          "publishedAt": "2026-12-31T10:23:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "titleZh": "特朗普签署法案，禁止中国汽车进入美国市场",
+      "summaryZh": "该法案以国家安全和就业方面的担忧为由，禁止中国汽车进入美国市场，期限延续至2042年。法案获得美国汽车业支持以及两党广泛支持，被视为华盛顿数十年来规模最大的汽车行业举措之一。中国对该措施提出批评，并表示将维护自身利益。",
       "category": "财经",
       "regions": [
         "美国",
         "中国"
       ],
       "heat": {
-        "score": 100,
+        "score": 80,
         "sourceCount": 2,
-        "regionCount": 2,
-        "reasonZh": "共有2个来源、2个地区信号，且报道集中在过去24小时内。"
+        "regionCount": 1,
+        "reasonZh": "该事件由BBC World与DW两个来源报道，共有2个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
           "name": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-12-31T05:26:06.000Z"
-        },
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
-          "language": "en",
-          "publishedAt": "2026-12-30T18:25:25.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "titleZh": "乌克兰与俄罗斯第二次48小时停火生效",
-      "summaryZh": "新年停火持续至1月1日晚间，此前双方发生致命打击。报道称该停火由美国斡旋，是三次节日停火中的第二次，双方在停火前还进行了换囚。",
-      "category": "国际",
-      "regions": [
-        "乌克兰",
-        "俄罗斯"
-      ],
-      "heat": {
-        "score": 100,
-        "sourceCount": 3,
-        "regionCount": 2,
-        "reasonZh": "共有3个来源、2个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-          "language": "en",
-          "publishedAt": "2026-12-30T21:03:27.000Z"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-31T02:25:41.000Z"
+          "publishedAt": "2026-12-31T07:20:23.000Z"
         },
         {
           "name": "DW",
-          "url": "https://www.dw.com/en/ukraine-war-new-year-ceasefire-begins-after-pow-swap/live-80321708?maca=en-rss-en-all-1573-rdf",
+          "url": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-rdf",
           "language": "en",
-          "publishedAt": "2026-12-30T14:33:00.000Z"
+          "publishedAt": "2026-12-31T08:22:00.000Z"
         }
       ]
     },
     {
       "rank": 3,
-      "titleZh": "以色列总统谴责针对阿拉伯少数群体的种族主义袭击",
-      "summaryZh": "以色列总统赫尔佐格谴责针对以色列巴勒斯坦公民的种族主义袭击，并表示对任何形式的种族主义“零容忍”。",
-      "category": "政治",
+      "titleZh": "是无心之失还是造假？人工智能审查科研论文引发诸多疑问",
+      "summaryZh": "Hacker News上关于使用人工智能审查科研论文的讨论获得关注，相关讨论聚焦如何区分诚实错误与学术造假。该话题在Hacker News获得177点、127条评论。",
+      "category": "科技",
       "regions": [
-        "以色列"
+        "全球"
       ],
       "heat": {
-        "score": 75,
+        "score": 63,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+        "reasonZh": "该事件由Hacker News单一来源发布，共有1个来源、1个地区信号，且发布集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
+          "name": "Hacker News",
+          "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
           "language": "en",
-          "publishedAt": "2026-12-31T03:05:58.000Z"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2026-12-30T23:29:19.000Z"
+          "publishedAt": "2026-12-31T22:05:10.000Z"
         }
       ]
     },
     {
       "rank": 4,
-      "titleZh": "第四条科技要闻",
-      "summaryZh": "自动摘要：该事件已有来源报道。当前保留来源链接供继续阅读。",
-      "category": "科技",
+      "titleZh": "2027年重大体育赛事前瞻：非洲杯、板球世界杯等",
+      "summaryZh": "半岛电视台梳理了2027年值得关注的主要体育赛事，包括非洲杯、板球世界杯、国际足联女足世界杯以及世界田径锦标赛等。报道称，该盘点涵盖当年的关键赛事。",
+      "category": "体育",
       "regions": [
         "全球"
       ],
       "heat": {
-        "score": 63,
+        "score": 59,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+        "reasonZh": "该事件由半岛电视台单一来源发布，共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "Hacker News",
-          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-30T18:09:34.000Z"
+          "publishedAt": "2027-01-01T05:00:35.000Z"
         }
       ]
     },
     {
       "rank": 5,
-      "titleZh": "诺里斯与奥运冠军入选英国新年荣誉名单",
-      "summaryZh": "F1车手兰多·诺里斯在2025年随迈凯伦赢得首个F1冠军，因赛车运动和慈善服务获授MBE。英国新年荣誉名单同时表彰奥运冠军。",
-      "category": "体育",
+      "titleZh": "援助削减加剧肯尼亚难民的饥饿问题",
+      "summaryZh": "由于资金短缺，肯尼亚超过625000名难民面临失去食品援助的风险。援助削减正在加剧难民的饥饿问题。",
+      "category": "国际",
       "regions": [
-        "英国"
+        "肯尼亚",
+        "东非"
       ],
       "heat": {
-        "score": 60,
+        "score": 57,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+        "reasonZh": "该事件由半岛电视台单一来源报道，共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2026/12/31/lando-norris-mclaren-f1-uk-king-charles-new-year-honours-list?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-31T06:01:34.000Z"
+          "publishedAt": "2027-01-01T00:32:37.000Z"
         }
       ]
     },
     {
       "rank": 6,
-      "titleZh": "德国2027年：默茨总理的关键一年？",
-      "summaryZh": "德国总理弗里德里希·默茨经历艰难一年，极右翼德国选择党已长期超过其基民盟，2027年还将迎来更多选举，并与社民党的联合政府内部再现争斗。",
+      "titleZh": "普京称赞战争举措，俄罗斯民众却期盼和平",
+      "summaryZh": "俄罗斯总统普京感谢公众对乌克兰战争的支持，并誓言取得胜利。报道同时提到，俄罗斯民众期盼和平。",
       "category": "政治",
       "regions": [
-        "德国"
+        "俄罗斯",
+        "乌克兰"
       ],
       "heat": {
-        "score": 63,
+        "score": 64,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+        "reasonZh": "该事件由半岛电视台单一来源报道，共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "DW",
-          "url": "https://www.dw.com/en/germany-2027-a-fateful-year-for-chancellor-merz/a-80320295?maca=en-rss-en-all-1573-rdf",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-31T05:52:00.000Z"
+          "publishedAt": "2027-01-01T06:01:15.000Z"
         }
       ]
     },
     {
       "rank": 7,
-      "titleZh": "2027年人工智能展望：专家与投资银行预测",
-      "summaryZh": "专家和投资银行预测，2027年人工智能支出将继续激增，更多AI智能体投入工作，同时安全威胁也将更大。",
-      "category": "科技",
+      "titleZh": "乌克兰总统泽连斯基呼吁全国坚强抵御俄罗斯",
+      "summaryZh": "乌克兰总统泽连斯基敦促乌克兰民众继续抗击俄罗斯的入侵。报道称，他呼吁全国保持坚强。",
+      "category": "政治",
       "regions": [
-        "全球"
+        "乌克兰",
+        "俄罗斯"
       ],
       "heat": {
-        "score": 62,
+        "score": 64,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+        "reasonZh": "该事件由半岛电视台单一来源报道，共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict?traffic_source=rss",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2026-12-31T05:52:50.000Z"
+          "publishedAt": "2027-01-01T05:54:42.000Z"
         }
       ]
     },
     {
       "rank": 8,
-      "titleZh": "联合国呼吁就古巴反对派领导人被拘留采取紧急行动",
-      "summaryZh": "在美国打击行动后，人权组织报告古巴政府加强了对异见者的逮捕和监控。联合国呼吁就古巴反对派领导人被拘留采取紧急行动。",
-      "category": "政治",
+      "titleZh": "特朗普提高对加拿大汽车关税，贸易战升级",
+      "summaryZh": "特朗普政府提高了美国对加拿大汽车征收的关税，进一步升级贸易战。专家表示，这些关税可能扰乱北美汽车产业，而该产业规模居全球第二，仅次于中国。",
+      "category": "财经",
       "regions": [
-        "古巴",
-        "美国"
+        "美国",
+        "加拿大",
+        "北美"
       ],
       "heat": {
-        "score": 61,
+        "score": 63,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+        "reasonZh": "该事件由BBC World单一来源报道，共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-12-31T01:25:51.000Z"
+          "publishedAt": "2027-01-01T04:10:27.000Z"
         }
       ]
     },
     {
       "rank": 9,
-      "titleZh": "默茨新年致辞：“相信我们自己”",
-      "summaryZh": "德国总理默茨在新年致辞中表示，尽管面临内外政策挑战，仍对2027年保持乐观，并为其政府路线辩护、呼吁耐心。",
+      "titleZh": "特朗普重启冷战时期反共产主义法律",
+      "summaryZh": "特朗普重启一部很少使用的反共产主义法律，引发外界担忧美国政治异见可能受到限制。批评者称这是对言论自由的攻击，而特朗普则表示这是国家安全问题。",
       "category": "政治",
       "regions": [
-        "德国"
+        "美国"
       ],
       "heat": {
-        "score": 61,
+        "score": 63,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+        "reasonZh": "该事件由DW单一来源报道，共有1个来源、1个地区信号，且报道集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "DW Deutsch",
-          "url": "https://www.dw.com/de/merz-zum-jahreswechsel-vertrauen-wir-uns-selbst/a-80320781?maca=de-rss-de-all-1119-rdf",
-          "language": "de",
-          "publishedAt": "2026-12-31T05:03:00.000Z"
+          "name": "DW",
+          "url": "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law-to/a-80329581?maca=en-rss-en-all-1573-rdf",
+          "language": "en",
+          "publishedAt": "2027-01-01T06:10:00.000Z"
         }
       ]
     },
     {
       "rank": 10,
-      "titleZh": "多家媒体称特朗普考虑对伊朗发动新一轮打击",
-      "summaryZh": "据多家媒体和Axios报道，美国总统特朗普不排除对伊朗发动新一轮打击。该议题在特朗普与副总统万斯、国务卿鲁比奥等亲密顾问的会议上被讨论。",
-      "category": "政治",
+      "titleZh": "Open Game Master：可用于自托管的D&D服务器，由人工智能担任主持人",
+      "summaryZh": "Hacker News上出现一个名为Open Game Master的自托管《龙与地下城》服务器项目，由人工智能担任游戏主持人。该讨论获得32点、26条评论。",
+      "category": "科技",
       "regions": [
-        "美国",
-        "伊朗"
+        "全球"
       ],
       "heat": {
-        "score": 61,
+        "score": 63,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+        "reasonZh": "该事件由Hacker News单一来源发布，共有1个来源、1个地区信号，且发布集中在过去24小时内。"
       },
       "sources": [
         {
-          "name": "France 24 Francais",
-          "url": "https://www.france24.com/fr/moyen-orient/20261231-donald-trump-envisage-nouvelle-salve-frappes-sur-iran-selon-plusieurs-medias-axios-reunion",
-          "language": "fr",
-          "publishedAt": "2026-12-31T04:55:53.000Z"
+          "name": "Hacker News",
+          "url": "https://opengamemaster.com/",
+          "language": "en",
+          "publishedAt": "2027-01-01T01:22:38.000Z"
         }
       ]
     }
