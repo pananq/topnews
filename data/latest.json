@@ -1,256 +1,249 @@
 {
-  "generatedAt": "2027-01-01T07:06:59.011Z",
+  "generatedAt": "2027-01-02T06:38:10.488Z",
   "windowHours": 24,
   "timezone": "Asia/Shanghai",
   "status": "fresh",
   "events": [
     {
       "rank": 1,
-      "titleZh": "伊朗警告“子弹上膛、锁定目标”，特朗普据报权衡对伊大规模动武",
-      "summaryZh": "伊朗外长阿拉格齐警告美国不要再次发动打击，并表示伊朗已做好应对准备。此前有报道称，美国总统特朗普在周三的会议上讨论了是否恢复对伊朗的大规模军事行动。相关报道传出后，国际油价一度上涨超过6%。",
-      "category": "政治",
+      "titleZh": "Hacker News 热议：如何避免 AI 锁定及开发者被 AI 取代后的转行",
+      "summaryZh": "Hacker News 上出现两个相关讨论：一个询问避免 AI 锁定的工具，另一个询问当 AI 取代开发者时将转向何种职业。前者获得 455 分、414 条评论，后者获得 500 分、992 条评论。",
+      "category": "科技",
       "regions": [
-        "伊朗",
-        "美国",
-        "中东"
+        "全球"
       ],
       "heat": {
         "score": 84,
-        "sourceCount": 2,
+        "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "该事件由BBC World与DW两个来源报道，共有2个来源、1个地区信号，且报道集中在过去24小时内。"
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
       },
       "sources": [
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51147014",
           "language": "en",
-          "publishedAt": "2026-12-31T12:33:17.000Z"
+          "publishedAt": "2027-01-01T14:12:19.000Z"
         },
         {
-          "name": "DW",
-          "url": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-all-1573-rdf",
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51146328",
           "language": "en",
-          "publishedAt": "2026-12-31T10:23:00.000Z"
+          "publishedAt": "2027-01-01T13:04:49.000Z"
         }
       ]
     },
     {
       "rank": 2,
-      "titleZh": "特朗普签署法案，禁止中国汽车进入美国市场",
-      "summaryZh": "该法案以国家安全和就业方面的担忧为由，禁止中国汽车进入美国市场，期限延续至2042年。法案获得美国汽车业支持以及两党广泛支持，被视为华盛顿数十年来规模最大的汽车行业举措之一。中国对该措施提出批评，并表示将维护自身利益。",
-      "category": "财经",
+      "titleZh": "分析：特朗普重启伊朗战争并准备与国会交锋",
+      "summaryZh": "BBC 分析文章称，美国总统在民主党即将掌控国会前数日，对古巴和伊朗采取了重大军事行动。文章认为特朗普正重启伊朗战争，并准备与国会展开较量。",
+      "category": "政治",
       "regions": [
         "美国",
-        "中国"
+        "伊朗",
+        "古巴"
       ],
       "heat": {
-        "score": 80,
-        "sourceCount": 2,
+        "score": 63,
+        "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "该事件由BBC World与DW两个来源报道，共有2个来源、1个地区信号，且报道集中在过去24小时内。"
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
       },
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-12-31T07:20:23.000Z"
-        },
-        {
-          "name": "DW",
-          "url": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-rdf",
-          "language": "en",
-          "publishedAt": "2026-12-31T08:22:00.000Z"
+          "publishedAt": "2027-01-02T03:28:53.000Z"
         }
       ]
     },
     {
       "rank": 3,
-      "titleZh": "是无心之失还是造假？人工智能审查科研论文引发诸多疑问",
-      "summaryZh": "Hacker News上关于使用人工智能审查科研论文的讨论获得关注，相关讨论聚焦如何区分诚实错误与学术造假。该话题在Hacker News获得177点、127条评论。",
-      "category": "科技",
+      "titleZh": "大卫·米利班德称 2027 年将成“危险生活之年”",
+      "summaryZh": "前英国外交大臣表示“没有人真正在负责”，并提到美国对古巴的打击以及俄罗斯入侵乌克兰。他指出 2027 年“正变成危险生活的一年”。",
+      "category": "国际",
       "regions": [
-        "全球"
+        "英国",
+        "美国",
+        "古巴",
+        "俄罗斯",
+        "乌克兰"
       ],
       "heat": {
-        "score": 63,
+        "score": 62,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "该事件由Hacker News单一来源发布，共有1个来源、1个地区信号，且发布集中在过去24小时内。"
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
       },
       "sources": [
         {
-          "name": "Hacker News",
-          "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2026-12-31T22:05:10.000Z"
+          "publishedAt": "2027-01-02T06:01:22.000Z"
         }
       ]
     },
     {
       "rank": 4,
-      "titleZh": "2027年重大体育赛事前瞻：非洲杯、板球世界杯等",
-      "summaryZh": "半岛电视台梳理了2027年值得关注的主要体育赛事，包括非洲杯、板球世界杯、国际足联女足世界杯以及世界田径锦标赛等。报道称，该盘点涵盖当年的关键赛事。",
-      "category": "体育",
+      "titleZh": "古巴革命纪念日：庆祝与恐惧交织",
+      "summaryZh": "古巴人在经济困难、美国制裁以及担心进一步袭击的背景下，纪念 1959 年革命周年。报道称庆祝活动与恐惧情绪相互交织。",
+      "category": "财经",
       "regions": [
-        "全球"
+        "古巴",
+        "美国"
       ],
       "heat": {
         "score": 59,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "该事件由半岛电视台单一来源发布，共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
       },
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2027-01-01T05:00:35.000Z"
+          "publishedAt": "2027-01-01T23:32:57.000Z"
         }
       ]
     },
     {
       "rank": 5,
-      "titleZh": "援助削减加剧肯尼亚难民的饥饿问题",
-      "summaryZh": "由于资金短缺，肯尼亚超过625000名难民面临失去食品援助的风险。援助削减正在加剧难民的饥饿问题。",
-      "category": "国际",
+      "titleZh": "布莱顿对阵曼联：英超球队、预测与阵容",
+      "summaryZh": "曼联在连续取得英超胜利后客场挑战布莱顿，希望延续势头。布莱顿则正瞄准出人意料的争冠。报道介绍了双方球队、预测与阵容信息。",
+      "category": "体育",
       "regions": [
-        "肯尼亚",
-        "东非"
+        "英国"
       ],
       "heat": {
-        "score": 57,
+        "score": 58,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "该事件由半岛电视台单一来源报道，共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
       },
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
+          "url": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
           "language": "en",
-          "publishedAt": "2027-01-01T00:32:37.000Z"
+          "publishedAt": "2027-01-02T02:43:38.000Z"
         }
       ]
     },
     {
       "rank": 6,
-      "titleZh": "普京称赞战争举措，俄罗斯民众却期盼和平",
-      "summaryZh": "俄罗斯总统普京感谢公众对乌克兰战争的支持，并誓言取得胜利。报道同时提到，俄罗斯民众期盼和平。",
+      "titleZh": "缅甸以 Rain 演出迎接新年：政变以来最大 K-pop 艺人",
+      "summaryZh": "缅甸新年迎来 K-pop 艺人 Rain 演出，这是政变以来最大规模的 K-pop 演出。该演出引发争议，因为缅甸政府多年来基本被回避。",
       "category": "政治",
       "regions": [
-        "俄罗斯",
-        "乌克兰"
+        "缅甸"
       ],
       "heat": {
-        "score": 64,
+        "score": 63,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "该事件由半岛电视台单一来源报道，共有1个来源、1个地区信号，且报道集中在过去24小时内。"
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
       },
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
           "language": "en",
-          "publishedAt": "2027-01-01T06:01:15.000Z"
+          "publishedAt": "2027-01-02T02:33:52.000Z"
         }
       ]
     },
     {
       "rank": 7,
-      "titleZh": "乌克兰总统泽连斯基呼吁全国坚强抵御俄罗斯",
-      "summaryZh": "乌克兰总统泽连斯基敦促乌克兰民众继续抗击俄罗斯的入侵。报道称，他呼吁全国保持坚强。",
-      "category": "政治",
-      "regions": [
-        "乌克兰",
-        "俄罗斯"
-      ],
-      "heat": {
-        "score": 64,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "该事件由半岛电视台单一来源报道，共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
-          "language": "en",
-          "publishedAt": "2027-01-01T05:54:42.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "titleZh": "特朗普提高对加拿大汽车关税，贸易战升级",
-      "summaryZh": "特朗普政府提高了美国对加拿大汽车征收的关税，进一步升级贸易战。专家表示，这些关税可能扰乱北美汽车产业，而该产业规模居全球第二，仅次于中国。",
-      "category": "财经",
-      "regions": [
-        "美国",
-        "加拿大",
-        "北美"
-      ],
-      "heat": {
-        "score": 63,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "该事件由BBC World单一来源报道，共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-          "language": "en",
-          "publishedAt": "2027-01-01T04:10:27.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "titleZh": "特朗普重启冷战时期反共产主义法律",
-      "summaryZh": "特朗普重启一部很少使用的反共产主义法律，引发外界担忧美国政治异见可能受到限制。批评者称这是对言论自由的攻击，而特朗普则表示这是国家安全问题。",
-      "category": "政治",
-      "regions": [
-        "美国"
-      ],
-      "heat": {
-        "score": 63,
-        "sourceCount": 1,
-        "regionCount": 1,
-        "reasonZh": "该事件由DW单一来源报道，共有1个来源、1个地区信号，且报道集中在过去24小时内。"
-      },
-      "sources": [
-        {
-          "name": "DW",
-          "url": "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law-to/a-80329581?maca=en-rss-en-all-1573-rdf",
-          "language": "en",
-          "publishedAt": "2027-01-01T06:10:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "titleZh": "Open Game Master：可用于自托管的D&D服务器，由人工智能担任主持人",
-      "summaryZh": "Hacker News上出现一个名为Open Game Master的自托管《龙与地下城》服务器项目，由人工智能担任游戏主持人。该讨论获得32点、26条评论。",
+      "titleZh": "瓶颈是否是软件需求而非供给？",
+      "summaryZh": "Hacker News 上一篇讨论提出，软件行业的瓶颈可能在于需求而非供给。该帖获得 553 分、496 条评论。",
       "category": "科技",
       "regions": [
         "全球"
       ],
       "heat": {
-        "score": 63,
+        "score": 62,
         "sourceCount": 1,
         "regionCount": 1,
-        "reasonZh": "该事件由Hacker News单一来源发布，共有1个来源、1个地区信号，且发布集中在过去24小时内。"
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
       },
       "sources": [
         {
           "name": "Hacker News",
-          "url": "https://opengamemaster.com/",
+          "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
           "language": "en",
-          "publishedAt": "2027-01-01T01:22:38.000Z"
+          "publishedAt": "2027-01-01T15:43:02.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "titleZh": "仅用 18 KiB C 代码实现无 AI 语音检测",
+      "summaryZh": "一篇 Hacker News 讨论介绍在不使用 AI 的情况下、仅用 18 KiB 的 C 代码进行语音检测。该帖获得 199 分、32 条评论。",
+      "category": "科技",
+      "regions": [
+        "全球"
+      ],
+      "heat": {
+        "score": 62,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+      },
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://arxiv.org/abs/2612.49265",
+          "language": "en",
+          "publishedAt": "2027-01-01T20:54:03.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "titleZh": "乌干达埃尔贡山家庭争取保留土地",
+      "summaryZh": "因滑坡风险面临搬迁的居民表示，政府补偿太少，难以重新开始。报道关注乌干达埃尔贡山家庭为保住土地而进行的抗争。",
+      "category": "政治",
+      "regions": [
+        "乌干达"
+      ],
+      "heat": {
+        "score": 61,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
+          "language": "en",
+          "publishedAt": "2027-01-02T00:55:24.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "titleZh": "硅谷对 AI 的痴迷很像宗教（2024）",
+      "summaryZh": "Hacker News 上一篇 2024 年文章认为，硅谷对人工智能的痴迷看起来很像宗教。该帖获得 447 分、393 条评论。",
+      "category": "科技",
+      "regions": [
+        "美国"
+      ],
+      "heat": {
+        "score": 61,
+        "sourceCount": 1,
+        "regionCount": 1,
+        "reasonZh": "共有 1 个来源、1 个地区信号，且报道集中在过去 24 小时内。"
+      },
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+          "language": "en",
+          "publishedAt": "2027-01-01T15:04:49.000Z"
         }
       ]
     }
